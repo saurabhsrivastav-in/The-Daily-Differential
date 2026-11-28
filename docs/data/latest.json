@@ -2,10 +2,10 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-11-28",
-    "date_long": "Saturday, 28 November 2026",
+    "date": "2026-11-29",
+    "date_long": "Sunday, 29 November 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-11-28T21:13+05:30",
+    "generated_at": "2026-11-29T05:18+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -25,22 +25,14 @@
     "keywords": [
       {
         "term": "health",
-        "count": 10
+        "count": 11
       },
       {
         "term": "disease",
         "count": 7
       },
       {
-        "term": "drug",
-        "count": 6
-      },
-      {
         "term": "people",
-        "count": 5
-      },
-      {
-        "term": "patients",
         "count": 5
       },
       {
@@ -48,19 +40,27 @@
         "count": 5
       },
       {
-        "term": "risk",
+        "term": "patients",
         "count": 5
       },
       {
-        "term": "online november",
-        "count": 4
+        "term": "drug",
+        "count": 5
+      },
+      {
+        "term": "risk",
+        "count": 5
       },
       {
         "term": "published online",
         "count": 4
       },
       {
-        "term": "clinical",
+        "term": "online november",
+        "count": 4
+      },
+      {
+        "term": "nature",
         "count": 4
       },
       {
@@ -104,24 +104,24 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "59,245.00",
-        "change_pct": -1.22,
+        "display": "59,334.00",
+        "change_pct": -0.81,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,644.58",
-        "change_pct": -1.54,
+        "display": "1,646.06",
+        "change_pct": -0.8,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Telesurgery",
+    "term": "Xenotransplantation",
     "pos": "noun",
-    "domain": "Surgery",
-    "definition": "Surgery performed by a surgeon who is geographically distant from the patient, using robotic systems and low-latency networks.",
+    "domain": "Transplant medicine",
+    "definition": "Transplanting living cells, tissues or organs from one species into another, such as gene-edited pig kidneys into humans.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -727,18 +727,46 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "8dd67e6c49e6",
+          "title": "Investigation under way into E.coli outbreak linked to nursery",
+          "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-11-28T23:41:19+00:00",
+          "summary": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
           "id": "50db1820f538",
           "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
           "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-11-28T14:43:12+00:00",
+          "published": "2026-11-28T18:02:35+00:00",
           "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 19
+        },
+        {
+          "id": "4368ae26f971",
+          "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+          "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Phillip Inman",
+          "published": "2026-11-28T16:00:43+00:00",
+          "summary": "Solely targeting GDP is the road to ruin.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 8
         },
         {
           "id": "87ff2f93521e",
@@ -753,34 +781,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "13cee4157322",
-          "title": "‘I thought I could outsmart biology’: more and more women are freezing their eggs – but what happens next?",
-          "url": "https://www.theguardian.com/society/2026/nov/28/more-women-freezing-eggs-ivf-what-happens-next",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Wendy Syfret",
-          "published": "2026-11-28T12:00:38+00:00",
-          "summary": "The procedure has never been more popular, with high-profile women such as Alexandria Ocasio-Cortez publicly getting in on the act. But outcomes vary.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "705773d0c2f9",
-          "title": "Pharmacies get new powers to swap prescriptions during shortages",
-          "url": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-11-28T06:00:11+00:00",
-          "summary": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
         },
         {
           "id": "5f46bc8e8eae",
