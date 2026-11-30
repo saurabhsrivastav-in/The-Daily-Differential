@@ -1,0 +1,1077 @@
+{
+  "edition": {
+    "name": "The Daily Differential",
+    "tagline": "Think deep. Diagnose wide.",
+    "date": "2026-12-01",
+    "date_long": "Tuesday, 1 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-01T01:03+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 49,
+    "reading_minutes": 8,
+    "source_count": 27,
+    "full_text_count": 1,
+    "per_section": {
+      "vertical-thinking": 10,
+      "medicine": 7,
+      "surgery": 7,
+      "gastroenterology": 8,
+      "medical-trends": 8,
+      "lectures": 1,
+      "related-articles": 8
+    },
+    "keywords": [
+      {
+        "term": "health",
+        "count": 13
+      },
+      {
+        "term": "disease",
+        "count": 11
+      },
+      {
+        "term": "cancer",
+        "count": 10
+      },
+      {
+        "term": "people",
+        "count": 6
+      },
+      {
+        "term": "treatment",
+        "count": 6
+      },
+      {
+        "term": "clinical",
+        "count": 6
+      },
+      {
+        "term": "study",
+        "count": 5
+      },
+      {
+        "term": "challenges",
+        "count": 5
+      },
+      {
+        "term": "online november",
+        "count": 4
+      },
+      {
+        "term": "published online",
+        "count": 4
+      },
+      {
+        "term": "nature medicine",
+        "count": 2
+      },
+      {
+        "term": "medicine published",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9179",
+        "change_pct": 0.58,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7664",
+        "change_pct": 0.56,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.31",
+        "change_pct": -0.74,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "159.64",
+        "change_pct": 0.06,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "58,182.00",
+        "change_pct": -3.6,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,627.58",
+        "change_pct": -2.4,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Epigenetic clock",
+    "pos": "noun",
+    "domain": "Geroscience",
+    "definition": "A biomarker that estimates biological age from chemical (methylation) patterns on DNA rather than from years lived.",
+    "source": "The Daily Differential glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for November 30",
+    "definition": "edit · refresh · view Word of the day for November 30 clachan n (Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261130000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "vertical-thinking",
+      "title": "Vertical Thinking in Medical Science",
+      "kicker": "Depth Over Breadth",
+      "articles": [
+        {
+          "id": "154b778755dd",
+          "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+          "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Associated Press",
+          "published": "2026-11-30T16:30:16+00:00",
+          "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "39162c824b06",
+          "title": "World Health Organization etiology-specific estimates of the global, regional, and national burden of diarrheal diseases transmissible via food from 2000 to 2021: A systematic review and meta-analytical modeling study",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005307",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Margaret N. Kosek",
+          "published": "2026-11-30T14:00:00+00:00",
+          "summary": "by Josh M. Colston, Brecht Devleesschauwer, Thomas Flynn, Francesca Schiaffino, Adhvikaa Ambikapathi Revathi, Nasif Hossain, Yen Ting Chen, Danielle Meister, Ava Bagherian, Olivia Binggeli, Emily Zheng, Nhiya David, Elaine Scallan Walter, Martyn D. Kirk, Carlotta Di Bari, Robin Lake, Arie H. Havelaar, Sara M.",
+          "full_html": "<p>by Josh M. Colston, Brecht Devleesschauwer, Thomas Flynn, Francesca Schiaffino, Adhvikaa Ambikapathi Revathi, Nasif Hossain, Yen Ting Chen, Danielle Meister, Ava Bagherian, Olivia Binggeli, Emily Zheng, Nhiya David, Elaine Scallan Walter, Martyn D. Kirk, Carlotta Di Bari, Robin Lake, Arie H. Havelaar, Sara M. Pires, Lucy J. Robertson, Yuki Minato, Shannon E. Majowicz, Margaret N. Kosek</p>\nBackground <p>Diarrheal disease is caused by diverse species of viruses, bacteria, and protozoa transmitted from different sources, including contaminated food. Further reducing diarrheal illnesses and deaths may require interventions targeting specific pathogens. In 2015, the World Health Organization (WHO) published global and regional estimates of the 2010 burden of diarrheal diseases caused by 11 pathogens. Since then, much new evidence has been published about the epidemiology of diarrhea-causing pathogens. This study aims to update estimates to the year 2021 with the addition of Rotavirus, <i>Cyclospora cayetanensis</i>, and Enteroaggregative <i>Escherichia coli</i>.</p> Methods and findings <p>For low- and middle-income countries, a systematic review was conducted of publications in PubMed, Embase, and Web of Science (May 25th, 2023) reporting the prevalence of pathogens diagnosed in stool samples from asymptomatic subjects, community-detected, outpatient, and inpatient diarrhea cases. Hierarchical, mixed-effects models were fitted to prevalence data from studies meeting prespecified inclusion criteria. Population attributable fractions (PAF) were calculated from the model parameter estimates, adjusting for asymptomatic transmission where appropriate and were applied to all-cause diarrhea incidence and mortality estimates by other groups. A separate, parallel systematic review for high-income countries searched PubMed for studies estimating diarrhea incidence and mortality due to specific etiologies from surveillance data. Meta-analytical models were fitted to data extracted from these. Findings from 324 studies published between 1990 and 2023, representing diagnostic results from up to 540,000 samples were used. Globally, the 14 pathogens caused 2.2 billion diarrheal disease cases (95% uncertainty interval, UI [1.7, 2.7 billion]) and 881,400 deaths (95% UI [716,900, 1,081,300]) in 2021, with the largest number of cases occurring in South-East Asia, the largest number of deaths in sub-Saharan Africa, and Europe being the region with the lowest burden by both measures. The leading causes of diarrhea morbidity were bacterial—<i>Shigella</i>, with 426.4 million cases in 2021 (95% UI [234, 711 million]), <i>Campylobacter</i>, with 291.4 million (95% UI [169, 458.6 million]), and Enterotoxigenic <i>Escherichia coli</i>, with 259.7 million (95% UI [151.7, 423.4 million]) contrasting with previous studies that have ranked rotavirus and norovirus highest. In addition to several other methodological limitations, our approach yields implausibly small PAFs for pathogens that elicit prolonged residual post-symptomatic shedding (e.g., norovirus, <i>Campylobacter</i>, and <i>Giardia</i>).</p> Conclusions <p>Our estimates support a much higher morbidity burden for <i>Shigella</i> than previously estimated with an incidence rate for 2021 of 5,400 per 100,000 (95% UI [2,900, 9,000]). This is due to its high PAF in outpatients aged ≥5 years. As causes of diarrhea mortality, our estimates rank rotavirus first with 214,700 deaths in 2021 (95% UI [162,100, 275,300), <i>Shigella</i> second with 152,500 (95% UI [85,300, 242,300]), and <i>V. cholerae</i> third with 94,100 (95% UI [34,200, 186,100), due to the latter’s large PAF in inpatients aged ≥5 years. These findings, derived from rigorous systematic review and statistical methodologies and the largest database yet compiled of pathogen detection rates, serve as inputs for WHO’s broader estimates of hazard-specific foodborne disease burden and are made publicly available to inform targeted control strategies by researchers and policymakers.Study Registration: PROSPERO protocol CRD42023427998.</p>",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 556
+        },
+        {
+          "id": "273263377ffe",
+          "title": "Why it’s harder than ever to see a primary care doctor",
+          "url": "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Amanda Erickson",
+          "published": "2026-11-30T13:18:30+00:00",
+          "summary": "Why primary care is such a mess in the United States, even when \"everything is on your side\":",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "dda8ade1132d",
+          "title": "Preparing health systems for the next El Niño.",
+          "url": "https://www.nature.com/articles/s41591-026-04805-9",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "David Rojas-Rueda",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 30 November 2026; doi:10.1038/s41591-026-04805-9 A global analysis links very strong El Niño years to more heat-related deaths in the tropics; no two events are alike, but the health decisions they call for can be agreed in advance.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "9542c53c6aeb",
+          "title": "New technologies for One Health surveillance",
+          "url": "https://www.nature.com/articles/s41591-026-04773-0",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Frederic Bartumeus",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 30 November 2026; doi:10.1038/s41591-026-04773-0 The authors argue that surveillance should shift from monitoring pathogens and outbreaks towards anticipating the ecological changes that underpin disease transmission and outline the technological opportunities and implementation challenges to be overcome.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "25fb096b22f4",
+          "title": "[Editorial] COPD as a life-course disorder: possibilities and practicalities",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02407-4/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "The Lancet",
+          "published": "2026-11-28T00:00:00+00:00",
+          "summary": "Chronic obstructive pulmonary disease (COPD) is predicted to affect an estimated 600 million people worldwide by 2050, an increase of 23% compared with 2020.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "90ed7fadcef7",
+          "title": "[Comment] Izalontamab brengitecan in metastatic breast cancer: is innovation all innovative?",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02160-4/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Elisabeth G E de Vries, Madeline Pe, Dario Trapani",
+          "published": "2026-11-28T00:00:00+00:00",
+          "summary": "Approximately two-thirds of patients with breast cancer have hormone receptor-positive, human epidermal growth factor receptor 2-negative (HR+/HER2–) disease, for which chemotherapy is generally used in the metastatic setting after endocrine-based treatment options, including targeted agents, have been unsuccessful.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "5036ea25adf7",
+          "title": "Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2607848?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Zeinab Bidel Milad Nazarzadeh Borislava Mihaylova Qianqian Yang Johan Sundström Nathalie Conrad Dexter Canoy Guyu Zeng David M. Kent William C. Cushman John Chalmers Koon K. Teo Carl J. Pepine Barry R. Davis Mark Woodward and Kazem Rahimithe Blood Pressure Lowering Treatment Trialists’ Collaboration*",
+          "published": "2026-11-25T10:00:01+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 21, Page 2121-2132, November 26, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "7e8a2c574485",
+          "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
+          "url": "https://elifesciences.org/articles/113568",
+          "source": "eLife – Medicine",
+          "section": "vertical-thinking",
+          "author": "albert-c.ludolph@uni-ulm.de (Liubov Novikova)",
+          "published": "2026-11-23T00:00:00+00:00",
+          "summary": "A new primate model offers a promising first step towards reproducing the spread of ALS pathology across synapses, although important differences from the stereotyped patterns observed in human disease remain to be addressed.",
+          "full_html": null,
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 33
+        },
+        {
+          "id": "645a9e9f150e",
+          "title": "Catheter-Directed Thrombolysis in Intermediate-High–Risk Pulmonary Embolism",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608012?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Josef Kroupa Martin Radvan Jan Mrozek Martin Sluka Stepan Jirous Ota Hlinomaz Milan Pliva Jan Pudil Hana Voberkova Karolina Bartoskova Martin Poloczek Martin Kamenik Michal Brabec Eva Lichnerova Martin Hutyra Ivo Bernat Martin Novak Johana Horakova Lucie Jelinkova Tomas Knize Petr Tousek Cyril Stechovsky Filip Varhanik Zdenek Coufal Jiri Jarkovsky and Viktor Kocka",
+          "published": "2026-08-31T12:49:00+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 21, Page 2087-2097, November 26, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "title": "Medicine & Therapeutics",
+      "kicker": "The Clinic",
+      "articles": [
+        {
+          "id": "ebf7c38b1984",
+          "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-11-30T12:34:53+00:00",
+          "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "cc1d2284c945",
+          "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-11-30T11:56:34+00:00",
+          "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "36a9d8af016a",
+          "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-11-30T10:59:10+00:00",
+          "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "fb666164e8ac",
+          "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-11-23T18:25:08+00:00",
+          "summary": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "7e91772bad71",
+          "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-11-23T15:55:37+00:00",
+          "summary": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "4e893bdf1830",
+          "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
+          "url": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
+          "source": "Fierce Biotech",
+          "section": "medicine",
+          "author": "James Waldron",
+          "published": null,
+          "summary": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "7028ed810e3a",
+          "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
+          "url": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
+          "source": "Fierce Biotech",
+          "section": "medicine",
+          "author": "Michael Gibney",
+          "published": null,
+          "summary": "A bispecific antibody Johnson & Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        }
+      ]
+    },
+    {
+      "id": "surgery",
+      "title": "Surgery & Operative Innovation",
+      "kicker": "The Theatre",
+      "articles": [
+        {
+          "id": "c7a8b2d89adf",
+          "title": "Yale study links childhood scoliosis to adult heart disease risk",
+          "url": "https://www.news-medical.net/news/20261130/Yale-study-links-childhood-scoliosis-to-adult-heart-disease-risk.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-30T13:14:48+00:00",
+          "summary": "When people think of scoliosis, they typically picture a sideways curvature of the spine. For decades, medical research and clinical follow-ups focused primarily on posture, physical discomfort, and lung capacity.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "6c0adfa2d332",
+          "title": "Partial tonsil surgery relieves chronic symptoms with fewer side effects",
+          "url": "https://www.news-medical.net/news/20261130/Partial-tonsil-surgery-relieves-chronic-symptoms-with-fewer-side-effects.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-30T13:00:39+00:00",
+          "summary": "For people with chronic or recurrent tonsillitis, partial or full surgery can alleviate symptoms compared to treating with pain relievers, mouth rinses, and other nonsurgical approaches, according to a Finnish study in CMAJ.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "4c072212d182",
+          "title": "Routine mammogram letters could help uncover hidden heart disease",
+          "url": "https://www.news-medical.net/news/20261130/Routine-mammogram-letters-could-help-uncover-hidden-heart-disease.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-30T10:46:00+00:00",
+          "summary": "A Mount Sinai Health System randomized clinical trial found that telling women about breast arterial calcification (BAC) detected during routine mammograms increased follow-up consultations and identification of previously undiagnosed coronary artery disease (CAD).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "1ca1c9af87d4",
+          "title": "Study supports shorter pancreatic neuroendocrine tumor follow-up",
+          "url": "https://medicalxpress.com/news/2026-11-shorter-pancreatic-neuroendocrine-tumor.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-25T16:00:01+00:00",
+          "summary": "Five years of follow-up surveillance—rather than the standard 10—may be adequate for some patients who have had surgery to remove pancreatic neuroendocrine tumors, according to a new study led by Cedars-Sinai Health Sciences University investigators.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "187d6987f46f",
+          "title": "'I'm amazed every day': Woman marks one year with a pig kidney",
+          "url": "https://medicalxpress.com/news/2026-11-im-amazed-day-woman-year.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-23T22:20:06+00:00",
+          "summary": "A New Hampshire woman has now lived for one year with a kidney from a gene-edited pig, the longest any patient is known to have done so.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "d2a5a797d17a",
+          "title": "Custom MRI tool could show within weeks if pancreatic cancer treatment is working",
+          "url": "https://medicalxpress.com/news/2026-11-custom-mri-tool-weeks-pancreatic.html",
+          "source": "Medical Xpress – Surgery (Breaking)",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-20T18:40:22+00:00",
+          "summary": "About 60% of people diagnosed with pancreatic cancer don't qualify for surgery because their disease is too advanced.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "736aed261ad0",
+          "title": "Continuing advanced therapies before elective Crohn's surgery may reduce serious complications",
+          "url": "https://medicalxpress.com/news/2026-11-advanced-therapies-elective-crohn-surgery.html",
+          "source": "Medical Xpress – Surgery (Breaking)",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-20T12:07:20+00:00",
+          "summary": "Patients with Crohn's disease who continue advanced therapies, including biologics and small-molecule drugs, in the months before elective colorectal surgery may have a lower risk of two postoperative complications: anastomotic leak and organ space surgical site infection, according to a study published in the Journal…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "gastroenterology",
+      "title": "Gastroenterology & Hepatology",
+      "kicker": "The Gut Instinct",
+      "articles": [
+        {
+          "id": "8e77898b2afe",
+          "title": "[Corrections] Correction to Lancet Gastroenterol Hepatol 2026; 11: 1037–47",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00299-2/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-12-01T00:00:00+00:00",
+          "summary": "Yaqub S, Valberg M, Bjørnbeth BA, et al. Aspirin after curative-intent treatment of colorectal cancer liver metastases (ASAC): a multicentre, phase 3, randomised, double-blind, placebo-controlled trial.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "512a40bbeb26",
+          "title": "Trading Places: From FMT to FPT for recurrent Clostridioides difficile infection",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07878-9/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Alberto Caminero, Premysl Bercik",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "c6211fd6f2b8",
+          "title": "Sofosbuvir–Velpatasvir for Hepatitis C: Is it time to shorten treatment to 8 weeks?",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07875-3/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Sabela Lens",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "b12e3c714df4",
+          "title": "Biomarker assays for risk assessment and early detection of pancreatic cancer: opportunities and challenges",
+          "url": "https://www.nature.com/articles/s41575-026-01281-x",
+          "source": "Nature Reviews Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Johannes F. Fahrmann",
+          "published": "2026-11-26T00:00:00+00:00",
+          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 26 November 2026; doi:10.1038/s41575-026-01281-x In this Review, Fahrmann and colleagues discuss the status of biomarker assays for early detection of pancreatic ductal adenocarcinoma (PDAC) and identification of individuals at increased risk of PDAC.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "cdf15bf2ec09",
+          "title": "Multidisciplinary consensus on ampullary carcinoma: evidence-based clinical recommendations from ENS-CCA",
+          "url": "https://www.nature.com/articles/s41575-026-01264-y",
+          "source": "Nature Reviews Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Angela Lamarca",
+          "published": "2026-11-26T00:00:00+00:00",
+          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 26 November 2026; doi:10.1038/s41575-026-01264-y Ampullary carcinoma is a rare condition that is under-represented in cancer registries and clinical trials.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "f851dbe493af",
+          "title": "Autism symptom severity linked to gastrointestinal problems in children",
+          "url": "https://www.news-medical.net/news/20261124/Autism-symptom-severity-linked-to-gastrointestinal-problems-in-children.aspx",
+          "source": "News-Medical – Gastroenterology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-11-25T03:15:30+00:00",
+          "summary": "Researchers at UTHealth Houston have confirmed that children with autism spectrum disorder who experience greater challenges with social awareness and communication may also be more likely to have severe gastrointestinal symptoms.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "e55a8afafd5e",
+          "title": "CAF-macrophage crosstalk fuels immunotherapy resistance",
+          "url": "http://gut.bmj.com/cgi/content/short/75/12/2301?rss=1",
+          "source": "Gut (BMJ)",
+          "section": "gastroenterology",
+          "author": "Liu, Y., Wang, L.",
+          "published": "2026-11-11T08:09:21+00:00",
+          "summary": "Gastric cancer peritoneal metastasis (GCPM) remains a formidable clinical challenge, characterised by poor prognosis and limited therapeutic options.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "726abc9c55c7",
+          "title": "Gut feeling: extracellular vesicles dictate livers susceptibility to colorectal cancer metastasis",
+          "url": "http://gut.bmj.com/cgi/content/short/75/12/2302?rss=1",
+          "source": "Gut (BMJ)",
+          "section": "gastroenterology",
+          "author": "Fiori, M. E.",
+          "published": "2026-11-11T08:09:21+00:00",
+          "summary": "Colorectal cancer (CRC) represents a major global health issue, ranking as the third most common tumour and the second leading cause of cancer-related mortality worldwide.1 Distant metastasis is the primary cause of fatality for patients with cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "medical-trends",
+      "title": "Emerging Medical Trends & New Vocabulary",
+      "kicker": "Frontiers & Phrases",
+      "articles": [
+        {
+          "id": "0517cdcadbfe",
+          "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
+          "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Bob Herman",
+          "published": "2026-11-30T18:07:18+00:00",
+          "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "193283232115",
+          "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+          "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Andrew Joseph",
+          "published": "2026-11-30T15:05:28+00:00",
+          "summary": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "efb2e4672e13",
+          "title": "Health Systems Are Facing Legal Challenges In Training AI Models",
+          "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Ben Walker",
+          "published": "2026-11-30T14:01:00+00:00",
+          "summary": "Multiple lawsuits raise patient consent and privacy issues if recorded conversations are shared with outside entities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "a30a0489d0b7",
+          "title": "Imagine360 CEO: Alternative Health Plans Can Bend the Cost Curve by Addressing Unit Costs",
+          "url": "https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Stephanie Baum",
+          "published": "2026-11-30T12:45:00+00:00",
+          "summary": "[Sponsored] In an interview with MedCity News Reporter Marissa Plescia, Imagine360 CEO Jeff Bak talked about the company’s advisory service to help self-insured employers with healthcare purchase options.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "d074b96a703a",
+          "title": "Three-dimensional finite element analysis of polyetheretherketone and titanium alloy frameworks for mandibular All-on​-4 prostheses",
+          "url": "https://www.nature.com/articles/s41598-026-82743-9",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "a230536c3533",
+          "title": "Association of regional endometrial and junctional zone shear wave elastography parameters with clinical pregnancy after frozen-thawed embryo transfer",
+          "url": "https://www.nature.com/articles/s41598-026-82848-1",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "a6ce6c799899",
+          "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+          "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+          "source": "World Health Organization",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-10-10T07:49:45+00:00",
+          "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "7a2810effc06",
+          "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+          "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
+          "source": "World Health Organization",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2020-10-06T16:42:38+00:00",
+          "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        }
+      ]
+    },
+    {
+      "id": "lectures",
+      "title": "Thought-Provoking Lectures in Medical Science",
+      "kicker": "The Lecture Hall",
+      "articles": [
+        {
+          "id": "ed4b299ba199",
+          "title": "How gratitude rewires your brain | Christina Costa (re-release)",
+          "url": "https://audiocollective.ted.com/",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-11-27T09:04:00+00:00",
+          "summary": "When a psychologist who studies well-being ends up with a brain tumor, what happens when she puts her own research into practice?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        }
+      ]
+    },
+    {
+      "id": "related-articles",
+      "title": "Related Articles",
+      "kicker": "Further Reading",
+      "articles": [
+        {
+          "id": "ef7426948faa",
+          "title": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Francine Prose",
+          "published": "2026-11-30T19:00:01+00:00",
+          "summary": "We’ve seen once again how little those currently in power consider the wellbeing and safety of Americans Any Republican who still wonders why they lost the midterm elections might consider what happened at 9am on 25 November, when the US army detonated 10,000lbs of degraded…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "9f66d4ed9fbc",
+          "title": "Surgeons involved in 'avoidable deaths' still working in Aberdeen",
+          "url": "https://www.bbc.co.uk/news/videos/cjx2rdl64vkeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-11-30T18:12:54+00:00",
+          "summary": "Laura Skaife-Knight told the BBC some of the staff involved were carrying out \"lower complexity\" surgeries.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "97561f6f2834",
+          "title": "Family calls for clinical trials 'sooner' after son's brain tumour death",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4gq9vxe21o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-11-30T17:13:11+00:00",
+          "summary": "Robbie Frew from Larkhall died in October after being diagnosed with an ependymoma in 2021.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "963a21ada03a",
+          "title": "The Spanish left had a successful, viral online campaign. They still lost the election",
+          "url": "https://theconversation.com/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-the-election-296902",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Sara García Santamaría, Assistant Professor in Journalism Studies, Universitat de València",
+          "published": "2026-11-30T16:15:55+00:00",
+          "summary": "Spain’s election shows the limits of virality – millions of views weren’t enough to keep Pedro Sánchez in power.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "1715ae354fe3",
+          "title": "Doctors Struggle To Save Babies After Parents Refuse Vitamin K",
+          "url": "https://kffhealthnews.org/public-health/doctors-struggle-to-save-babies-from-bleeding-out-after-parents-refuse-vitamin-k/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Kate Wells",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "Doctors are fighting an uphill battle against disinformation about routine vitamin K shots given to newborn babies to spare them a rare but devastating bleeding disorder.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "3d33f478d7d4",
+          "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Olivia Aldridge",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "4110d19eb987",
+          "title": "A Little Extra Weight May Benefit Older People",
+          "url": "https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Paula Span",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "Even in the age of obesity drugs, researchers say many seniors don’t need to shed pounds.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "7274a96a1384",
+          "title": "A simple sleep hack could improve your health",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Will Stone",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC News – Health",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "FDA – Press Announcements",
+      "site": "https://www.fda.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fierce Biotech",
+      "site": "https://www.fiercebiotech.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Gastroenterology (AGA)",
+      "site": "https://www.gastrojournal.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Gut (BMJ)",
+      "site": "https://gut.bmj.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "KFF Health News",
+      "site": "https://kffhealthnews.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "MedCity News",
+      "site": "https://medcitynews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery (Breaking)",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "NEJM",
+      "site": "https://www.nejm.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "NPR – Health",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Medicine",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Reviews Gastroenterology & Hepatology",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature – Medical Research",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "News-Medical – Gastroenterology",
+      "site": "https://www.news-medical.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "News-Medical – Surgery",
+      "site": "https://www.news-medical.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "PLOS Medicine",
+      "site": "https://journals.plos.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
+    },
+    {
+      "name": "STAT",
+      "site": "https://www.statnews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "STAT – Research",
+      "site": "https://www.statnews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "ScienceDaily – Health & Medicine",
+      "site": "https://www.sciencedaily.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TED Talks (health & science)",
+      "site": "https://www.ted.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Health",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Lancet",
+      "site": "https://www.thelancet.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Lancet Gastroenterology & Hepatology",
+      "site": "https://www.thelancet.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "World Health Organization",
+      "site": "https://www.who.int",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "eLife – Medicine",
+      "site": "https://elifesciences.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
+    }
+  ],
+  "errors": [
+    "The BMJ: 404 Client Error: Not Found for url: https://www.bmj.com/rss/recent.xml",
+    "NIH – News Releases: 404 Client Error: Not Found for url: https://www.nih.gov/news-events/news-releases/rss.xml",
+    "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
+    "ScienceDaily – Surgery: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/surgery.xml",
+    "Fierce Biotech – Medtech: 404 Client Error: Not Found for url: https://www.fiercebiotech.com/medtech/rss/xml",
+    "BMC Surgery: feed contained no entries",
+    "ScienceDaily – Digestive Disorders: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/digestive_disorders.xml",
+    "Healthcare IT News: 403 Client Error: Forbidden for url: https://www.healthcareitnews.com/feed",
+    "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
+    "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
+    "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}

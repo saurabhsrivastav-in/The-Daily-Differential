@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-11-30",
-    "date_long": "Monday, 30 November 2026",
+    "date": "2026-12-01",
+    "date_long": "Tuesday, 1 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-11-30T06:02+05:30",
+    "generated_at": "2026-12-01T01:03+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 48,
-    "reading_minutes": 6,
+    "total_articles": 49,
+    "reading_minutes": 8,
     "source_count": 27,
-    "full_text_count": 0,
+    "full_text_count": 1,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 7,
-      "surgery": 6,
+      "surgery": 7,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 1,
@@ -25,50 +25,50 @@
     "keywords": [
       {
         "term": "health",
-        "count": 10
+        "count": 13
       },
       {
         "term": "disease",
-        "count": 9
+        "count": 11
       },
       {
-        "term": "patients",
-        "count": 8
+        "term": "cancer",
+        "count": 10
+      },
+      {
+        "term": "people",
+        "count": 6
       },
       {
         "term": "treatment",
-        "count": 7
+        "count": 6
       },
       {
-        "term": "drug",
+        "term": "clinical",
+        "count": 6
+      },
+      {
+        "term": "study",
         "count": 5
       },
       {
-        "term": "surgery",
+        "term": "challenges",
         "count": 5
-      },
-      {
-        "term": "published online",
-        "count": 4
       },
       {
         "term": "online november",
         "count": 4
       },
       {
-        "term": "people",
+        "term": "published online",
         "count": 4
-      },
-      {
-        "term": "clinical",
-        "count": 4
-      },
-      {
-        "term": "breast cancer",
-        "count": 2
       },
       {
         "term": "nature medicine",
+        "count": 2
+      },
+      {
+        "term": "medicine published",
         "count": 2
       }
     ],
@@ -76,52 +76,52 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9127",
-        "change_pct": 0.16,
+        "display": "0.9179",
+        "change_pct": 0.58,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7621",
-        "change_pct": -0.13,
+        "display": "0.7664",
+        "change_pct": 0.56,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "93.00",
-        "change_pct": 0.59,
+        "display": "92.31",
+        "change_pct": -0.74,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "159.54",
-        "change_pct": 0.18,
+        "display": "159.64",
+        "change_pct": 0.06,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "59,962.00",
-        "change_pct": 1.35,
+        "display": "58,182.00",
+        "change_pct": -3.6,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,655.10",
-        "change_pct": 0.98,
+        "display": "1,627.58",
+        "change_pct": -2.4,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Senolytic",
+    "term": "Epigenetic clock",
     "pos": "noun",
     "domain": "Geroscience",
-    "definition": "A compound that selectively clears senescent ('zombie') cells, investigated as a way to delay age-related disease.",
+    "definition": "A biomarker that estimates biological age from chemical (methylation) patterns on DNA rather than from years lived.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -138,6 +138,76 @@
       "title": "Vertical Thinking in Medical Science",
       "kicker": "Depth Over Breadth",
       "articles": [
+        {
+          "id": "154b778755dd",
+          "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+          "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Associated Press",
+          "published": "2026-11-30T16:30:16+00:00",
+          "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "39162c824b06",
+          "title": "World Health Organization etiology-specific estimates of the global, regional, and national burden of diarrheal diseases transmissible via food from 2000 to 2021: A systematic review and meta-analytical modeling study",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005307",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Margaret N. Kosek",
+          "published": "2026-11-30T14:00:00+00:00",
+          "summary": "by Josh M. Colston, Brecht Devleesschauwer, Thomas Flynn, Francesca Schiaffino, Adhvikaa Ambikapathi Revathi, Nasif Hossain, Yen Ting Chen, Danielle Meister, Ava Bagherian, Olivia Binggeli, Emily Zheng, Nhiya David, Elaine Scallan Walter, Martyn D. Kirk, Carlotta Di Bari, Robin Lake, Arie H. Havelaar, Sara M.",
+          "full_html": "<p>by Josh M. Colston, Brecht Devleesschauwer, Thomas Flynn, Francesca Schiaffino, Adhvikaa Ambikapathi Revathi, Nasif Hossain, Yen Ting Chen, Danielle Meister, Ava Bagherian, Olivia Binggeli, Emily Zheng, Nhiya David, Elaine Scallan Walter, Martyn D. Kirk, Carlotta Di Bari, Robin Lake, Arie H. Havelaar, Sara M. Pires, Lucy J. Robertson, Yuki Minato, Shannon E. Majowicz, Margaret N. Kosek</p>\nBackground <p>Diarrheal disease is caused by diverse species of viruses, bacteria, and protozoa transmitted from different sources, including contaminated food. Further reducing diarrheal illnesses and deaths may require interventions targeting specific pathogens. In 2015, the World Health Organization (WHO) published global and regional estimates of the 2010 burden of diarrheal diseases caused by 11 pathogens. Since then, much new evidence has been published about the epidemiology of diarrhea-causing pathogens. This study aims to update estimates to the year 2021 with the addition of Rotavirus, <i>Cyclospora cayetanensis</i>, and Enteroaggregative <i>Escherichia coli</i>.</p> Methods and findings <p>For low- and middle-income countries, a systematic review was conducted of publications in PubMed, Embase, and Web of Science (May 25th, 2023) reporting the prevalence of pathogens diagnosed in stool samples from asymptomatic subjects, community-detected, outpatient, and inpatient diarrhea cases. Hierarchical, mixed-effects models were fitted to prevalence data from studies meeting prespecified inclusion criteria. Population attributable fractions (PAF) were calculated from the model parameter estimates, adjusting for asymptomatic transmission where appropriate and were applied to all-cause diarrhea incidence and mortality estimates by other groups. A separate, parallel systematic review for high-income countries searched PubMed for studies estimating diarrhea incidence and mortality due to specific etiologies from surveillance data. Meta-analytical models were fitted to data extracted from these. Findings from 324 studies published between 1990 and 2023, representing diagnostic results from up to 540,000 samples were used. Globally, the 14 pathogens caused 2.2 billion diarrheal disease cases (95% uncertainty interval, UI [1.7, 2.7 billion]) and 881,400 deaths (95% UI [716,900, 1,081,300]) in 2021, with the largest number of cases occurring in South-East Asia, the largest number of deaths in sub-Saharan Africa, and Europe being the region with the lowest burden by both measures. The leading causes of diarrhea morbidity were bacterial—<i>Shigella</i>, with 426.4 million cases in 2021 (95% UI [234, 711 million]), <i>Campylobacter</i>, with 291.4 million (95% UI [169, 458.6 million]), and Enterotoxigenic <i>Escherichia coli</i>, with 259.7 million (95% UI [151.7, 423.4 million]) contrasting with previous studies that have ranked rotavirus and norovirus highest. In addition to several other methodological limitations, our approach yields implausibly small PAFs for pathogens that elicit prolonged residual post-symptomatic shedding (e.g., norovirus, <i>Campylobacter</i>, and <i>Giardia</i>).</p> Conclusions <p>Our estimates support a much higher morbidity burden for <i>Shigella</i> than previously estimated with an incidence rate for 2021 of 5,400 per 100,000 (95% UI [2,900, 9,000]). This is due to its high PAF in outpatients aged ≥5 years. As causes of diarrhea mortality, our estimates rank rotavirus first with 214,700 deaths in 2021 (95% UI [162,100, 275,300), <i>Shigella</i> second with 152,500 (95% UI [85,300, 242,300]), and <i>V. cholerae</i> third with 94,100 (95% UI [34,200, 186,100), due to the latter’s large PAF in inpatients aged ≥5 years. These findings, derived from rigorous systematic review and statistical methodologies and the largest database yet compiled of pathogen detection rates, serve as inputs for WHO’s broader estimates of hazard-specific foodborne disease burden and are made publicly available to inform targeted control strategies by researchers and policymakers.Study Registration: PROSPERO protocol CRD42023427998.</p>",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 556
+        },
+        {
+          "id": "273263377ffe",
+          "title": "Why it’s harder than ever to see a primary care doctor",
+          "url": "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Amanda Erickson",
+          "published": "2026-11-30T13:18:30+00:00",
+          "summary": "Why primary care is such a mess in the United States, even when \"everything is on your side\":",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "dda8ade1132d",
+          "title": "Preparing health systems for the next El Niño.",
+          "url": "https://www.nature.com/articles/s41591-026-04805-9",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "David Rojas-Rueda",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 30 November 2026; doi:10.1038/s41591-026-04805-9 A global analysis links very strong El Niño years to more heat-related deaths in the tropics; no two events are alike, but the health decisions they call for can be agreed in advance.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "9542c53c6aeb",
+          "title": "New technologies for One Health surveillance",
+          "url": "https://www.nature.com/articles/s41591-026-04773-0",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Frederic Bartumeus",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 30 November 2026; doi:10.1038/s41591-026-04773-0 The authors argue that surveillance should shift from monitoring pathogens and outbreaks towards anticipating the ecological changes that underpin disease transmission and outline the technological opportunities and implementation challenges to be overcome.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
         {
           "id": "25fb096b22f4",
           "title": "[Editorial] COPD as a life-course disorder: possibilities and practicalities",
@@ -165,76 +235,6 @@
           "license": "",
           "license_url": "",
           "words": 38
-        },
-        {
-          "id": "3a661da4f0ef",
-          "title": "The stories we’re grateful for this year",
-          "url": "https://www.statnews.com/2026/11/27/favorite-stat-stories-health-news-morning-rounds/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "O. Rose Broderick",
-          "published": "2026-11-27T15:49:05+00:00",
-          "summary": "STAT staffers have put together a list of the stories we’re thankful for this year — check out our favorites.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "a088a1f649c7",
-          "title": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
-          "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Gabriela Galvin",
-          "published": "2026-11-27T09:30:00+00:00",
-          "summary": "Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. health care system.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "7f3a718f1531",
-          "title": "New drugs for tuberculosis are put to the test",
-          "url": "https://www.nature.com/articles/d41591-026-00060-0",
-          "source": "Nature Medicine",
-          "section": "vertical-thinking",
-          "author": "Karen O’Leary",
-          "published": "2026-11-27T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 27 November 2026; doi:10.1038/d41591-026-00060-0 A phase 2 platform trial tests a plethora of drug combinations that incorporate new agents ganfeborole and BTZ-043 and identifies two regimens for further clinical development.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
-          "id": "441a2146f94d",
-          "title": "Wastewater sequencing enables scalable measles surveillance",
-          "url": "https://www.nature.com/articles/s41591-026-04761-4",
-          "source": "Nature Medicine",
-          "section": "vertical-thinking",
-          "author": "",
-          "published": "2026-11-27T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 27 November 2026; doi:10.1038/s41591-026-04761-4 Integrated clinical and wastewater monitoring during the 2024–2025 outbreaks of measles in South Africa enabled high-resolution tracking of virus spread and evolution.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "91e31718767d",
-          "title": "Pre-eclampsia: Time to focus on delivery rather than discovery",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005306",
-          "source": "PLOS Medicine",
-          "section": "vertical-thinking",
-          "author": "Andrew H. Shennan",
-          "published": "2026-11-25T14:00:00+00:00",
-          "summary": "by Alice Beardmore-Gray, Catherine A. Cluver, Andrew H. Shennan Efforts to reduce maternal mortality have stagnated in the past 5 years and pre-eclampsia remains a leading cause of death.",
-          "full_html": null,
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 29
         },
         {
           "id": "5036ea25adf7",
@@ -286,46 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "596c928c4856",
-          "title": "A single injection could lubricate joints and fight osteoarthritis for weeks",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+          "id": "ebf7c38b1984",
+          "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-11-29T13:26:57+00:00",
-          "summary": "Researchers at the University at Buffalo have developed an innovative injectable hydrogel that could transform the treatment of osteoarthritis by simultaneously lubricating damaged joints and delivering medication for weeks at a time.",
+          "published": "2026-11-30T12:34:53+00:00",
+          "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 43
         },
         {
-          "id": "b642ccb0d12b",
-          "title": "Memory loss may not be the first warning sign of Alzheimer’s",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+          "id": "cc1d2284c945",
+          "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-11-29T13:17:14+00:00",
-          "summary": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment.",
+          "published": "2026-11-30T11:56:34+00:00",
+          "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 43
         },
         {
-          "id": "ee86de2a480b",
-          "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+          "id": "36a9d8af016a",
+          "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-11-29T09:13:43+00:00",
-          "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized.",
+          "published": "2026-11-30T10:59:10+00:00",
+          "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 22
         },
         {
           "id": "fb666164e8ac",
@@ -356,32 +356,32 @@
           "words": 26
         },
         {
-          "id": "abdefc56b7d6",
-          "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-          "url": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
+          "id": "4e893bdf1830",
+          "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
+          "url": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
           "source": "Fierce Biotech",
           "section": "medicine",
           "author": "James Waldron",
           "published": null,
-          "summary": "Bayer has become the latest drug giant to turn to Hansoh Pharma for its antibody-drug conjugate expertise.",
+          "summary": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 22
         },
         {
-          "id": "9c8577dde76d",
-          "title": "Schrödinger signs €22M biologics collab with sequencing automation outfit Enpicom",
-          "url": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
+          "id": "7028ed810e3a",
+          "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
+          "url": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
           "source": "Fierce Biotech",
           "section": "medicine",
           "author": "Michael Gibney",
           "published": null,
-          "summary": "Computational discovery biotech Schrödinger has finalized a collaboration with sequencing automation company Enpicom in an all-cash deal worth €22 million.",
+          "summary": "A bispecific antibody Johnson & Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 23
         }
       ]
     },
@@ -391,32 +391,46 @@
       "kicker": "The Theatre",
       "articles": [
         {
-          "id": "821e35728c0d",
-          "title": "Records broken as the industry comes together at Lab Innovations 2026",
-          "url": "https://www.news-medical.net/news/20261127/Records-broken-as-the-industry-comes-together-at-Lab-Innovations-2026.aspx",
+          "id": "c7a8b2d89adf",
+          "title": "Yale study links childhood scoliosis to adult heart disease risk",
+          "url": "https://www.news-medical.net/news/20261130/Yale-study-links-childhood-scoliosis-to-adult-heart-disease-risk.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-11-27T06:26:00+00:00",
-          "summary": "The UK and Ireland’s laboratory community came together in record numbers at the NEC, Birmingham, on November 4 and 5 to hear from the industry’s leading experts, learn about the newest innovations and discuss the defining scientific challenges of the day.",
+          "published": "2026-11-30T13:14:48+00:00",
+          "summary": "When people think of scoliosis, they typically picture a sideways curvature of the spine. For decades, medical research and clinical follow-ups focused primarily on posture, physical discomfort, and lung capacity.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 41
+          "words": 30
         },
         {
-          "id": "ef80c79cfd29",
-          "title": "Mother and three children undergo life-saving heart surgeries within months",
-          "url": "https://www.news-medical.net/news/20261126/Mother-and-three-children-undergo-life-saving-heart-surgeries-within-months.aspx",
+          "id": "6c0adfa2d332",
+          "title": "Partial tonsil surgery relieves chronic symptoms with fewer side effects",
+          "url": "https://www.news-medical.net/news/20261130/Partial-tonsil-surgery-relieves-chronic-symptoms-with-fewer-side-effects.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-11-26T14:34:28+00:00",
-          "summary": "Annette Wagner and three of her six children share a bond unlike most families: matching six-inch scars from open-heart surgery.",
+          "published": "2026-11-30T13:00:39+00:00",
+          "summary": "For people with chronic or recurrent tonsillitis, partial or full surgery can alleviate symptoms compared to treating with pain relievers, mouth rinses, and other nonsurgical approaches, according to a Finnish study in CMAJ.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 33
+        },
+        {
+          "id": "4c072212d182",
+          "title": "Routine mammogram letters could help uncover hidden heart disease",
+          "url": "https://www.news-medical.net/news/20261130/Routine-mammogram-letters-could-help-uncover-hidden-heart-disease.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-30T10:46:00+00:00",
+          "summary": "A Mount Sinai Health System randomized clinical trial found that telling women about breast arterial calcification (BAC) detected during routine mammograms increased follow-up consultations and identification of previously undiagnosed coronary artery disease (CAD).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
         },
         {
           "id": "1ca1c9af87d4",
@@ -496,13 +510,27 @@
           "words": 26
         },
         {
-          "id": "661763885170",
-          "title": "Fast-tracking Elastography for MASLD Screening: Should the Gatekeeper Stay?",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07869-8/fulltext?rss=yes",
+          "id": "512a40bbeb26",
+          "title": "Trading Places: From FMT to FPT for recurrent Clostridioides difficile infection",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07878-9/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "W. Ray Kim, John B. Wong",
-          "published": "2026-11-26T00:00:00+00:00",
+          "author": "Alberto Caminero, Premysl Bercik",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "c6211fd6f2b8",
+          "title": "Sofosbuvir–Velpatasvir for Hepatitis C: Is it time to shorten treatment to 8 weeks?",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07875-3/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Sabela Lens",
+          "published": "2026-11-30T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -522,20 +550,6 @@
           "license": "",
           "license_url": "",
           "words": 40
-        },
-        {
-          "id": "d10e393bc142",
-          "title": "Uncertainty in the extraction of the primary dichotomous outcome may affect the conclusion on FMT for IBS",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07868-6/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Shufa Tan, Shuwen Ning, Chen Xu",
-          "published": "2026-11-26T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "cdf15bf2ec09",
@@ -601,88 +615,88 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "5ec3e53a1a7d",
-          "title": "4 Notable Health Tech Funding Announcements in November",
-          "url": "https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Marissa Plescia",
-          "published": "2026-11-29T16:08:00+00:00",
-          "summary": "Health tech companies made several major funding announcements in November. Here is a list of some of the biggest funding rounds.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "2155f40bf7e6",
-          "title": "Age Is More Than a Number — And Blood Vessels May Prove It",
-          "url": "https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Dr. Xzabia A. Caliste",
-          "published": "2026-11-29T14:25:08+00:00",
-          "summary": "Vascular health is a valuable source of information about how well our patients’ organ systems are functioning, and we can do our part as clinicians to know the signs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
-        },
-        {
-          "id": "69ccca239544",
-          "title": "Do We Have a Choice But to Ensure the Success of VBC? Part 2",
-          "url": "https://medcitynews.com/2026/11/do-we-have-a-choice-but-to-ensure-the-success-of-vbc-part-2/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Arundhati Parmar",
-          "published": "2026-11-29T13:30:00+00:00",
-          "summary": "Part 2 of this series delves into the perspectives of healthcare organizations that are invested in the success of value-based care, be they health systems or companies that work with primary care, health plans and hospitals.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "94c7d6282505",
-          "title": "Patterns and causes of drug recalls in Iran: a retrospective cross-sectional study (2021–2023)",
-          "url": "https://www.nature.com/articles/s41598-026-82940-6",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-11-29T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "23024d626b2f",
-          "title": "A preliminary investigation of a Type-2 fuzzy enhanced CNN for MRI-based brain tumor segmentation",
-          "url": "https://www.nature.com/articles/s41598-026-83194-y",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-11-29T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "aa1ae8a767b8",
-          "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+          "id": "0517cdcadbfe",
+          "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
+          "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Elaine Chen",
-          "published": "2026-11-27T16:00:54+00:00",
-          "summary": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns.",
+          "author": "Bob Herman",
+          "published": "2026-11-30T18:07:18+00:00",
+          "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 12
+        },
+        {
+          "id": "193283232115",
+          "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+          "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Andrew Joseph",
+          "published": "2026-11-30T15:05:28+00:00",
+          "summary": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "efb2e4672e13",
+          "title": "Health Systems Are Facing Legal Challenges In Training AI Models",
+          "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Ben Walker",
+          "published": "2026-11-30T14:01:00+00:00",
+          "summary": "Multiple lawsuits raise patient consent and privacy issues if recorded conversations are shared with outside entities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "a30a0489d0b7",
+          "title": "Imagine360 CEO: Alternative Health Plans Can Bend the Cost Curve by Addressing Unit Costs",
+          "url": "https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Stephanie Baum",
+          "published": "2026-11-30T12:45:00+00:00",
+          "summary": "[Sponsored] In an interview with MedCity News Reporter Marissa Plescia, Imagine360 CEO Jeff Bak talked about the company’s advisory service to help self-insured employers with healthcare purchase options.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "d074b96a703a",
+          "title": "Three-dimensional finite element analysis of polyetheretherketone and titanium alloy frameworks for mandibular All-on​-4 prostheses",
+          "url": "https://www.nature.com/articles/s41598-026-82743-9",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "a230536c3533",
+          "title": "Association of regional endometrial and junctional zone shear wave elastography parameters with clinical pregnancy after frozen-thawed embryo transfer",
+          "url": "https://www.nature.com/articles/s41598-026-82848-1",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
         },
         {
           "id": "a6ce6c799899",
@@ -741,116 +755,116 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "dfb17f0970b6",
-          "title": "Cancer-finding blood tests for patients with baffling disease",
-          "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
+          "id": "ef7426948faa",
+          "title": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Francine Prose",
+          "published": "2026-11-30T19:00:01+00:00",
+          "summary": "We’ve seen once again how little those currently in power consider the wellbeing and safety of Americans Any Republican who still wonders why they lost the midterm elections might consider what happened at 9am on 25 November, when the US army detonated 10,000lbs of degraded…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "9f66d4ed9fbc",
+          "title": "Surgeons involved in 'avoidable deaths' still working in Aberdeen",
+          "url": "https://www.bbc.co.uk/news/videos/cjx2rdl64vkeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-11-30T00:10:40+00:00",
-          "summary": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
+          "published": "2026-11-30T18:12:54+00:00",
+          "summary": "Laura Skaife-Knight told the BBC some of the staff involved were carrying out \"lower complexity\" surgeries.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "41d7dac4b82b",
-          "title": "I've been in pain for years, but dentists won't touch my Turkey teeth",
-          "url": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo?at_medium=RSS&at_campaign=rss",
+          "id": "97561f6f2834",
+          "title": "Family calls for clinical trials 'sooner' after son's brain tumour death",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4gq9vxe21o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-11-30T00:00:38+00:00",
-          "summary": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
+          "published": "2026-11-30T17:13:11+00:00",
+          "summary": "Robbie Frew from Larkhall died in October after being diagnosed with an ependymoma in 2021.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 15
         },
         {
-          "id": "ac7a03bb1ad4",
-          "title": "Social media algorithms turn insecurities into profit. Young people deserve agency over what’s on their screens | Chanel Contos",
-          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/social-media-algorithms-turn-insecurities-into-profit-young-people-deserve-agency-over-whats-on-their-screens",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Chanel Contos",
-          "published": "2026-11-29T22:00:20+00:00",
-          "summary": "Misogyny is at the heart of the business model that exploits men and boys – but adding an off switch would have far-reaching benefits Australia just legislated an “on and off switch” for social media algorithms, partly in response to our #FixOurFeeds campaign.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "9ecf4e26c5ac",
-          "title": "Here's how to safely store and eat your holiday leftovers",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Emily Feng",
-          "published": "2026-11-29T13:31:12+00:00",
-          "summary": "NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "c9684ed29379",
-          "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Angela Hart",
-          "published": "2026-11-29T12:00:00+00:00",
-          "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "5f988667e680",
-          "title": "Russia wants to build a new security framework to end the war. This is why it won’t work",
-          "url": "https://theconversation.com/russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-it-wont-work-296813",
+          "id": "963a21ada03a",
+          "title": "The Spanish left had a successful, viral online campaign. They still lost the election",
+          "url": "https://theconversation.com/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-the-election-296902",
           "source": "The Conversation",
           "section": "related-articles",
-          "author": "Dilnoza Ubaydullaeva, Lecturer - National Security College, Australian National University",
-          "published": "2026-11-27T01:19:26+00:00",
-          "summary": "Vladimir Putin wants to counter NATO with his own security pact, but there are reasons to be sceptical.",
+          "author": "Sara García Santamaría, Assistant Professor in Journalism Studies, Universitat de València",
+          "published": "2026-11-30T16:15:55+00:00",
+          "summary": "Spain’s election shows the limits of virality – millions of views weren’t enough to keep Pedro Sánchez in power.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 19
         },
         {
-          "id": "70297038444c",
-          "title": "Listen to the Latest ‘KFF Health News Minute’",
-          "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+          "id": "1715ae354fe3",
+          "title": "Doctors Struggle To Save Babies After Parents Refuse Vitamin K",
+          "url": "https://kffhealthnews.org/public-health/doctors-struggle-to-save-babies-from-bleeding-out-after-parents-refuse-vitamin-k/",
           "source": "KFF Health News",
           "section": "related-articles",
-          "author": "",
-          "published": "2026-11-25T10:00:30+00:00",
-          "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
+          "author": "Kate Wells",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "Doctors are fighting an uphill battle against disinformation about routine vitamin K shots given to newborn babies to spare them a rare but devastating bleeding disorder.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 26
         },
         {
-          "id": "acbf9d325e86",
-          "title": "Sticker Shock Looms as a Major Challenge in Push for Single-Payer Healthcare",
-          "url": "https://kffhealthnews.org/health-industry/universal-healthcare-single-payer-medicare-for-all-costs-oregon-midterm-election/",
-          "source": "KFF Health News",
+          "id": "3d33f478d7d4",
+          "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+          "source": "NPR – Health",
           "section": "related-articles",
-          "author": "Markian Hawryluk",
-          "published": "2026-11-25T10:00:00+00:00",
-          "summary": "Any discussion of a universal health plan in the U.S. always comes with concerns about massive costs. The challenge for proponents is to explain to voters that Americans already spend more than $5 trillion on healthcare each year.",
+          "author": "Olivia Aldridge",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 38
+          "words": 31
+        },
+        {
+          "id": "4110d19eb987",
+          "title": "A Little Extra Weight May Benefit Older People",
+          "url": "https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Paula Span",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "Even in the age of obesity drugs, researchers say many seniors don’t need to shed pounds.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "7274a96a1384",
+          "title": "A simple sleep hack could improve your health",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Will Stone",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
         }
       ]
     }
