@@ -2,17 +2,17 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-11-29",
-    "date_long": "Sunday, 29 November 2026",
+    "date": "2026-11-30",
+    "date_long": "Monday, 30 November 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-11-29T21:13+05:30",
+    "generated_at": "2026-11-30T06:02+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 48,
-    "reading_minutes": 7,
+    "reading_minutes": 6,
     "source_count": 27,
-    "full_text_count": 1,
+    "full_text_count": 0,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 7,
@@ -29,22 +29,18 @@
       },
       {
         "term": "disease",
-        "count": 8
+        "count": 9
       },
       {
         "term": "patients",
-        "count": 7
+        "count": 8
       },
       {
         "term": "treatment",
-        "count": 6
+        "count": 7
       },
       {
         "term": "drug",
-        "count": 5
-      },
-      {
-        "term": "study",
         "count": 5
       },
       {
@@ -57,6 +53,10 @@
       },
       {
         "term": "online november",
+        "count": 4
+      },
+      {
+        "term": "people",
         "count": 4
       },
       {
@@ -104,30 +104,30 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "59,978.00",
-        "change_pct": 1.22,
+        "display": "59,962.00",
+        "change_pct": 1.35,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,661.44",
-        "change_pct": 1.02,
+        "display": "1,655.10",
+        "change_pct": 0.98,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Xenotransplantation",
+    "term": "Senolytic",
     "pos": "noun",
-    "domain": "Transplant medicine",
-    "definition": "Transplanting living cells, tissues or organs from one species into another, such as gene-edited pig kidneys into humans.",
+    "domain": "Geroscience",
+    "definition": "A compound that selectively clears senescent ('zombie') cells, investigated as a way to delay age-related disease.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for November 29",
-    "definition": "edit · refresh · view Word of the day for November 29 exodist n (archaic, rare, also attributive) A member of an exodus (“a sudden departure of a large number of people”); specifically (biblical), a Hebrew slave who departed from…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261129000000/en",
+    "word": "Word of the day for November 30",
+    "definition": "edit · refresh · view Word of the day for November 30 clachan n (Ireland, Isle of Man, Scotland (especially Highlands and western)) A small hamlet or village.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261130000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -179,6 +179,20 @@
           "license": "",
           "license_url": "",
           "words": 20
+        },
+        {
+          "id": "a088a1f649c7",
+          "title": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
+          "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Gabriela Galvin",
+          "published": "2026-11-27T09:30:00+00:00",
+          "summary": "Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. health care system.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
         },
         {
           "id": "7f3a718f1531",
@@ -235,20 +249,6 @@
           "license": "",
           "license_url": "",
           "words": 14
-        },
-        {
-          "id": "f85beff2894b",
-          "title": "Season of sampling and the relationship of serum 25-hydroxyvitamin D3 with mortality and fracture: A population-based cohort study",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005080",
-          "source": "PLOS Medicine",
-          "section": "vertical-thinking",
-          "author": "Hannah L. Brooke",
-          "published": "2026-11-24T14:00:00+00:00",
-          "summary": "by Karl Michaëlsson, Jonas Höijer, Rikard Landberg, Liisa Byberg, Susanna C. Larsson, Bodil Svennblad, Håkan Melhus, Hannah L. Brooke Background Vitamin D supplementation is widespread, yet randomized trials have not demonstrated convincing benefits for future health.",
-          "full_html": "<p>by Karl Michaëlsson, Jonas Höijer, Rikard Landberg, Liisa Byberg, Susanna C. Larsson, Bodil Svennblad, Håkan Melhus, Hannah L. Brooke</p>\nBackground <p>Vitamin D supplementation is widespread, yet randomized trials have not demonstrated convincing benefits for future health. We need to better identify individuals with true vitamin D deficiency. We aimed to determine how the season of blood draw affects the relationship of serum 25-hydroxyvitamin D3 (S-25OHD3) with mortality, any fracture, and hip fracture risk to identify target groups for vitamin D supplementation.</p> Methods and findings <p>Our analyses utilized two Swedish population-based cohorts: one comprising 5,010 women (average age 68 years) and another including 7,291 women and men (average age 75 years). Baseline S-25OHD3 concentrations were measured using liquid chromatography-tandem mass spectrometry. We ascertained information on fractures and death from nationwide registers. We used proportional hazards regression, by season, to estimate multivariable-adjusted (for age, sex, body mass index, renal and liver function, previous fracture, exercise, bone-specific drug use, calcium intake, comorbidities, and smoking) hazard ratios (HRs) with 95% confidence intervals (CI) for mortality and fractures across S-25OHD3 categories. Over an average follow-up of 11 years, 3,573 participants died, and 3,134 experienced fractures (886 hip fractures). The association of S-25OHD3 with death and fractures differed markedly by season of blood draw. For death, the HR in the lowest (&lt;40 nmol/L) versus highest (&gt;80 nmol/L) S-25OHD3 category was 2.86 (95% CI 2.05,3.99) for individuals with blood draws July–September, but 1.36 (95% CI 1.05,1.77) for individuals with blood draws January–March. The corresponding HRs for any fracture were 1.97 (95% CI 1.35,2.89) (July-September) and 1.16 (95% CI 0.89,1.50) (January-March), and for hip fracture were 2.82 (95% CI 1.40,5.71) (July–September) and 1.47 (95% CI 0.88,2.45) (January–March). These patterns were independent of cohort and sex. The main limitation of the study is the observational design, which precludes direct application of the findings into clinical practice.</p> Conclusions <p>Our findings suggest that low S‑25OHD3 levels may be clinically significant only when measured during the sunny season, consistent with a season‑dependent meaning of vitamin D deficiency. These findings raise the possibility that we should consider clinical assessment of vitamin D in summer, offer a potential explanation for null results in supplementation trials, and may guide the targeting of future interventions.</p>",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 369
         },
         {
           "id": "7e8a2c574485",
@@ -601,6 +601,20 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "5ec3e53a1a7d",
+          "title": "4 Notable Health Tech Funding Announcements in November",
+          "url": "https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Marissa Plescia",
+          "published": "2026-11-29T16:08:00+00:00",
+          "summary": "Health tech companies made several major funding announcements in November. Here is a list of some of the biggest funding rounds.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
           "id": "2155f40bf7e6",
           "title": "Age Is More Than a Number — And Blood Vessels May Prove It",
           "url": "https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/",
@@ -646,20 +660,6 @@
           "id": "23024d626b2f",
           "title": "A preliminary investigation of a Type-2 fuzzy enhanced CNN for MRI-based brain tumor segmentation",
           "url": "https://www.nature.com/articles/s41598-026-83194-y",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-11-29T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "2a13303ae695",
-          "title": "Maternal sildenafil administration prevents long-term vascular dysfunction in the offspring of a mouse model of prenatal dietary restriction",
-          "url": "https://www.nature.com/articles/s41598-026-83140-y",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -741,18 +741,46 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "224ca0e3af2b",
-          "title": "Why solo dining is a rising self-care trend",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+          "id": "dfb17f0970b6",
+          "title": "Cancer-finding blood tests for patients with baffling disease",
+          "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-11-29T14:37:52+00:00",
-          "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+          "published": "2026-11-30T00:10:40+00:00",
+          "summary": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 16
+        },
+        {
+          "id": "41d7dac4b82b",
+          "title": "I've been in pain for years, but dentists won't touch my Turkey teeth",
+          "url": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-11-30T00:00:38+00:00",
+          "summary": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "ac7a03bb1ad4",
+          "title": "Social media algorithms turn insecurities into profit. Young people deserve agency over what’s on their screens | Chanel Contos",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/social-media-algorithms-turn-insecurities-into-profit-young-people-deserve-agency-over-whats-on-their-screens",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Chanel Contos",
+          "published": "2026-11-29T22:00:20+00:00",
+          "summary": "Misogyny is at the heart of the business model that exploits men and boys – but adding an off switch would have far-reaching benefits Australia just legislated an “on and off switch” for social media algorithms, partly in response to our #FixOurFeeds campaign.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
         },
         {
           "id": "9ecf4e26c5ac",
@@ -769,20 +797,6 @@
           "words": 28
         },
         {
-          "id": "344e004c4e32",
-          "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
-          "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Melody Schreiber",
-          "published": "2026-11-29T13:00:11+00:00",
-          "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
           "id": "c9684ed29379",
           "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
           "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
@@ -795,20 +809,6 @@
           "license": "",
           "license_url": "",
           "words": 30
-        },
-        {
-          "id": "8dd67e6c49e6",
-          "title": "Investigation under way into E.coli outbreak linked to nursery",
-          "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-11-28T23:41:19+00:00",
-          "summary": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "5f988667e680",
