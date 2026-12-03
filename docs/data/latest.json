@@ -2,73 +2,73 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-02",
-    "date_long": "Wednesday, 2 December 2026",
+    "date": "2026-12-03",
+    "date_long": "Thursday, 3 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-02T08:41+05:30",
+    "generated_at": "2026-12-03T13:25+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 48,
-    "reading_minutes": 8,
+    "reading_minutes": 6,
     "source_count": 27,
-    "full_text_count": 1,
+    "full_text_count": 0,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 7,
-      "surgery": 7,
-      "gastroenterology": 7,
+      "surgery": 6,
+      "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 1,
       "related-articles": 8
     },
     "keywords": [
       {
-        "term": "health",
+        "term": "disease",
         "count": 12
       },
       {
-        "term": "disease",
+        "term": "patients",
+        "count": 9
+      },
+      {
+        "term": "health",
+        "count": 9
+      },
+      {
+        "term": "medicine",
         "count": 7
       },
       {
         "term": "treatment",
-        "count": 7
+        "count": 6
+      },
+      {
+        "term": "breast cancer",
+        "count": 5
+      },
+      {
+        "term": "risk",
+        "count": 5
       },
       {
         "term": "surgery",
-        "count": 7
-      },
-      {
-        "term": "study",
-        "count": 6
-      },
-      {
-        "term": "patients",
-        "count": 6
-      },
-      {
-        "term": "england",
         "count": 5
       },
       {
-        "term": "clinical",
-        "count": 5
+        "term": "research",
+        "count": 4
       },
       {
         "term": "published online",
         "count": 3
       },
       {
-        "term": "breast cancer",
-        "count": 3
-      },
-      {
-        "term": "hormone therapy",
+        "term": "united states",
         "count": 2
       },
       {
-        "term": "cardiovascular risk",
+        "term": "trump administration",
         "count": 2
       }
     ],
@@ -76,58 +76,58 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9168",
-        "change_pct": -0.12,
+        "display": "0.9212",
+        "change_pct": 0.47,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7660",
-        "change_pct": -0.06,
+        "display": "0.7681",
+        "change_pct": 0.28,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.50",
-        "change_pct": 0.21,
+        "display": "92.99",
+        "change_pct": 0.53,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "159.87",
-        "change_pct": 0.14,
+        "display": "161.36",
+        "change_pct": 0.93,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "59,771.00",
-        "change_pct": -0.94,
+        "display": "56,086.00",
+        "change_pct": -6.66,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,663.65",
-        "change_pct": -2.09,
+        "display": "1,573.05",
+        "change_pct": -6.14,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Number needed to treat (NNT)",
+    "term": "Anchoring bias",
     "pos": "noun",
-    "domain": "Biostatistics",
-    "definition": "The number of patients who must receive an intervention for one additional patient to benefit, compared with control.",
+    "domain": "Clinical reasoning",
+    "definition": "The tendency to lock onto an early diagnostic impression and under-weight evidence that contradicts it.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 2",
-    "definition": "edit · refresh · view Word of the day for December 2 degomble v (chiefly Antarctica) (transitive) To remove gomble (“accreted or accumulated snow”) from (someone or something), for example, before entering a building. (intransitive) To remove gomble.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261202000000/en",
+    "word": "Word of the day for December 3",
+    "definition": "edit · refresh · view Word of the day for December 3 grax n (often Antarctica, hunting (whaling), historical) The waste left after boiling whales for oil. On 1 December 1959, the Antarctic Treaty was signed.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261203000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,74 +139,74 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "c893a0ae52d8",
-          "title": "Dengue fever infections have jumped since 2000, new report shows",
-          "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+          "id": "17db0e454fb7",
+          "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
+          "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Lenny Bernstein",
-          "published": "2026-12-01T23:30:00+00:00",
-          "summary": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend.",
+          "author": "Daniel Payne",
+          "published": "2026-12-02T22:59:42+00:00",
+          "summary": "The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 21
         },
         {
-          "id": "022bd42ed1a6",
-          "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
-          "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
+          "id": "3cb71774aa1d",
+          "title": "Kennedy’s definition of ultra-processed foods is here at last",
+          "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "John Wilkerson",
-          "published": "2026-12-01T15:27:42+00:00",
-          "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems.",
+          "author": "Sarah Todd and Margaret Manto",
+          "published": "2026-12-02T22:08:36+00:00",
+          "summary": "After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 22
         },
         {
-          "id": "08c34d993bb0",
-          "title": "Untangling the influences of menopause and hormone therapy on women’s dementia risk",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005302",
+          "id": "8828d607fa2f",
+          "title": "Updated PLOS Medicine policies on the use of artificial intelligence",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005305",
           "source": "PLOS Medicine",
           "section": "vertical-thinking",
-          "author": "Aimee Spector",
-          "published": "2026-12-01T14:00:00+00:00",
-          "summary": "by Melissa Melville, Martha Hickey, Aimee Spector Menopause may represent an important window for women’s brain health, but the influence of Menopause Hormone Therapy (MHT) continues to be debated.",
+          "author": "on behalf of the PLOS Medicine Staff Editors",
+          "published": "2026-12-02T14:00:00+00:00",
+          "summary": "by Daniel Routledge, on behalf of the PLOS Medicine Staff Editors Artificial intelligence (AI) is increasingly being utilised in scientific research, manuscript preparation and peer review.",
           "full_html": null,
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 29
+          "words": 26
         },
         {
-          "id": "dc62faa02598",
-          "title": "Association between hypertensive disorders of pregnancy and long-term cardiovascular risk by ethnic group: A cohort study using linked electronic health records in England",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005298",
-          "source": "PLOS Medicine",
-          "section": "vertical-thinking",
-          "author": "Jennifer E. Jardine",
-          "published": "2026-12-01T14:00:00+00:00",
-          "summary": "by Fabiola Eto, Rebecca Lissmann, Julia Zöllner, Miriam Samuel, Oyinlola Oyebode, Rohini Mathur, Stamatina Iliodromiti, Jennifer E. Jardine Background Hypertensive disorders of pregnancy are associated with increased cardiovascular risk, but whether this risk differs by ethnic group in a contemporary healthcare system is unknown.",
-          "full_html": "<p>by Fabiola Eto, Rebecca Lissmann, Julia Zöllner, Miriam Samuel, Oyinlola Oyebode, Rohini Mathur, Stamatina Iliodromiti, Jennifer E. Jardine</p>\nBackground <p>Hypertensive disorders of pregnancy are associated with increased cardiovascular risk, but whether this risk differs by ethnic group in a contemporary healthcare system is unknown.</p> Methods and findings <p>We conducted an observational cohort study using linked Hospital Episode Statistics, CPRD Aurum, and ONS mortality data from England. We included 3,694,284 women with a first recorded birth between 2001 and 2021. Women with pre-existing hypertension or cardiovascular disease were excluded. Cox models with an HDP×ethnicity interaction term estimated stratum-specific adjusted hazard ratios (aHRs), adjusted for maternal age and time-varying subsequent pregnancy status. The models were stratified by ethnicity. Of 3,694,284 women, 286,629 (7.8%) had HDP. Over a median follow-up of 10.1 years (IQR [5.5,14.6]), 126,280 (3.4%) developed hypertension, 9,148 (0.2%) experienced a major adverse cardiovascular event (MACE), and 3,463 (0.1%) died recorded as due to cardiovascular causes. Women with HDP were at substantially increased risk of hypertension (aHR 3.70 (95% CI [3.65, 3.76])), MACE (aHR 1.97 (95% CI [1.85, 2.10])), and cardiovascular mortality (aHR 1.38 (95% CI [1.23, 1.55])) compared to women without HDP. The magnitude of this risk differed significantly by ethnic group (LR test for HDP×ethnicity interaction: hypertension <i>p</i> &lt; 0.001, MACE <i>p</i> &lt; 0.001, cardiovascular mortality <i>p</i> = 0.043). The risk of hypertension following HDP ranged from 3.24 (95% CI [3.11, 3.37]) in Black African/Caribbean women to 4.14 (95% CI [3.94, 4.35]) in South Asian women, with White women at an intermediate risk (aHR 3.71 (95% CI [3.64, 3.77])). The risk of MACE was highest in South Asian women (aHR 2.86 (95% CI [2.36, 3.48])) and Black African/Caribbean women (aHR 2.30 (95% CI [1.90, 2.80])), compared to White women (aHR 1.82 (95% CI [1.69, 1.95])). The risk of cardiovascular mortality was elevated in South Asian women (aHR 2.68 (95% CI [1.74, 4.13])) but not in Black African/Caribbean women (aHR 1.18 (95% CI [0.82, 1.69])), compared to women of the same ethnicity without HDP. Key limitations include incomplete BMI data, inability to account for blood pressure severity in pregnancy, and potential residual confounding by unmeasured health, socioeconomic and behavioural factors.</p> Conclusion <p>HDP is associated with increased long-term cardiovascular risk across all ethnic groups, with the pattern and magnitude differing by ethnicity. Interventions and monitoring targeted at ethnic minority women following HDP have the potential to reduce lifelong inequalities in cardiovascular morbidity and mortality.</p>",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 403
-        },
-        {
-          "id": "9941412a7a4d",
-          "title": "Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China",
-          "url": "https://www.nature.com/articles/s41591-026-04794-9",
+          "id": "02e0a53099de",
+          "title": "Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial",
+          "url": "https://www.nature.com/articles/s41591-026-04797-6",
           "source": "Nature Medicine",
           "section": "vertical-thinking",
-          "author": "Shenglan Tang",
-          "published": "2026-12-01T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 01 December 2026; doi:10.1038/s41591-026-04794-9 In low- and middle-income countries where insurance coverage and digital health infrastructure expand together, health-insurance claims — as China’s experience shows — offer a more pragmatic and less costly route to cancer surveillance than extending cancer registration…",
+          "author": "Antonio Llombart-Cussac",
+          "published": "2026-12-02T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 02 December 2026; doi:10.1038/s41591-026-04797-6 Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 33
+        },
+        {
+          "id": "6f65f0e84495",
+          "title": "Eleven clinical trials that will shape medicine in 2027",
+          "url": "https://www.nature.com/articles/s41591-026-04791-y",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Mike May",
+          "published": "2026-12-02T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 02 December 2026; doi:10.1038/s41591-026-04791-y Nature Medicine asked leading researchers to name the clinical trials they will be watching most closely in 2027, from outbreak treatments and artificial intelligence-supported diagnostics to personalized cancer immunotherapy and prevention of Alzheimer’s disease.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
         },
         {
           "id": "25fb096b22f4",
@@ -286,46 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "ec9194669bd6",
-          "title": "New drug burns fat even on a diet packed with fat and sugar",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+          "id": "2bb885681679",
+          "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-01T12:56:20+00:00",
-          "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat.",
+          "published": "2026-12-03T05:41:43+00:00",
+          "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 44
         },
         {
-          "id": "f7f8a66a3957",
-          "title": "Turmeric supplements may not relieve arthritis pain after all",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
+          "id": "1eccd50726d7",
+          "title": "Low vitamin D levels may be costing you sleep every night",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-01T12:01:33+00:00",
-          "summary": "Turmeric supplements may offer far less relief from knee osteoarthritis pain than previously believed, according to a new Cochrane review. Researchers also uncovered concerns about the trustworthiness of several clinical trials, raising questions about earlier claims of turmeric’s effectiveness.",
+          "published": "2026-12-03T00:43:46+00:00",
+          "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 39
+          "words": 19
         },
         {
-          "id": "9dc4c8d31f40",
-          "title": "Why some keto diets fuel inflammation instead of fighting it",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
+          "id": "3b4576a656f5",
+          "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-01T10:46:09+00:00",
-          "summary": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it.",
+          "published": "2026-12-02T12:25:20+00:00",
+          "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
+          "words": 40
         },
         {
           "id": "fb666164e8ac",
@@ -356,32 +356,32 @@
           "words": 26
         },
         {
-          "id": "879e3f298126",
-          "title": "IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes",
-          "url": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
+          "id": "2f25f776147e",
+          "title": "Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo",
+          "url": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo",
           "source": "Fierce Biotech",
           "section": "medicine",
-          "author": "Marissa Russo",
+          "author": "Patrick McGuire",
           "published": null,
-          "summary": "IQVIA recently launched a new platform to help predict clinical trial outcomes.",
+          "summary": "Illumina has been handed an FDA approval for its TruSight Oncology Comprehensive technology as a companion diagnostic for Eli Lilly's cancer drug Retevmo.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 12
+          "words": 23
         },
         {
-          "id": "7850d3e5e6ee",
-          "title": "Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design",
-          "url": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
+          "id": "e634e67e79fb",
+          "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device",
+          "url": "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device",
           "source": "Fierce Biotech",
           "section": "medicine",
-          "author": "Nick Paul Taylor",
+          "author": "Patrick McGuire",
           "published": null,
-          "summary": "Eli Lilly has struck a multispecific antibody discovery and development deal with Biolojic Design, betting more than $1 billion in biobucks to rekindle its relationship with the biotech.",
+          "summary": "The FDA has approved Abbott’s Amulet 360 Left Atrial Appendage Occluder. The next-generation device designed to reduce the risk of stroke in patients with atrial fibrillation (AFib) not caused by a heart valve issue.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 28
+          "words": 34
         }
       ]
     },
@@ -391,46 +391,46 @@
       "kicker": "The Theatre",
       "articles": [
         {
-          "id": "e5bf259ca2c7",
-          "title": "New breath test could detect early-stage lung cancer before bloodwork",
-          "url": "https://www.news-medical.net/news/20261201/New-breath-test-could-detect-early-stage-lung-cancer-before-bloodwork.aspx",
+          "id": "ca1756523a00",
+          "title": "Patient navigators help reduce missed radiation sessions in cancer care",
+          "url": "https://www.news-medical.net/news/20261202/Patient-navigators-help-reduce-missed-radiation-sessions-in-cancer-care.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-01T19:30:28+00:00",
-          "summary": "More than 250,000 new cases of lung cancer are expected in the U.S. in 2026, and roughly half of those will be fatal — that makes it the leading cause of cancer deaths in the nation.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "32d851cdaaf3",
-          "title": "American College of Surgeons partners with OpenEvidence on clinical AI to advance surgical care",
-          "url": "https://www.news-medical.net/news/20261201/American-College-of-Surgeons-partners-with-OpenEvidence-on-clinical-AI-to-advance-surgical-care.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-01T19:22:51+00:00",
-          "summary": "The American College of Surgeons (ACS), the world's largest organization of surgeons, and OpenEvidence, the most popular artificial intelligence (AI) platform for doctors in the United States, today announced a landmark collaboration to bring ACS surgical knowledge and resources into OpenEvidence and advance surgical care…",
+          "published": "2026-12-03T02:57:00+00:00",
+          "summary": "Cancer programs that used patient navigators to help patients overcome barriers to radiation therapy saw a 47% decline in the percentage of patients missing three or more treatments during an American College of Surgeons (ACS) quality improvement project, according to a study published in the…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "a25dfa3c8d51",
-          "title": "Rising e-scooter and e-bike use drives surge in severe injuries",
-          "url": "https://www.news-medical.net/news/20261201/Rising-e-scooter-and-e-bike-use-drives-surge-in-severe-injuries.aspx",
+          "id": "639908f22389",
+          "title": "Handheld bioprinter advances real-time bioink engineering for tissue regeneration",
+          "url": "https://www.news-medical.net/news/20261202/Handheld-bioprinter-advances-real-time-bioink-engineering-for-tissue-regeneration.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-01T17:54:51+00:00",
-          "summary": "As the use of e-scooters and e-bikes has sharply risen, injuries requiring imaging and surgery have also increased, according to a new study presented today at the annual meeting of the Radiological Society of North America (RSNA).",
+          "published": "2026-12-03T02:40:58+00:00",
+          "summary": "Three-dimensional (3D) bioprinting uses bioinks containing living cells in 3D networked hydrogels to build tissues layer by layer, offering potential for tissue engineering, organoid development, and regenerative medicine, including bone reconstruction.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 37
+          "words": 31
+        },
+        {
+          "id": "c73abc8ac347",
+          "title": "GLP-1 drugs show potential benefits beyond weight loss for breast cancer survivors",
+          "url": "https://www.news-medical.net/news/20261202/GLP-1-drugs-show-potential-benefits-beyond-weight-loss-for-breast-cancer-survivors.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-02T22:58:00+00:00",
+          "summary": "A retrospective study found that starting GLP-1 receptor agonist treatment after breast cancer surgery was associated with a 26% lower hazard of cancer recurrence and a 23% lower hazard of death from any cause among survivors with weight-related indications.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
         },
         {
           "id": "84a169c1424c",
@@ -445,20 +445,6 @@
           "license": "",
           "license_url": "",
           "words": 39
-        },
-        {
-          "id": "053e76b28aa6",
-          "title": "Study reveals improving trends for treatment of opioid use disorder before surgery",
-          "url": "https://medicalxpress.com/news/2026-11-reveals-trends-treatment-opioid-disorder.html",
-          "source": "Medical Xpress – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-11-30T20:20:01+00:00",
-          "summary": "A recent study published in JAMA Health Forum points to good news surrounding the use of medications to treat opioid use disorder (OUD) in some of the most vulnerable patients—even when confronted with the need for surgery.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         },
         {
           "id": "d2a5a797d17a",
@@ -496,32 +482,18 @@
       "kicker": "The Gut Instinct",
       "articles": [
         {
-          "id": "db832dad3cdd",
-          "title": "Teplizumab expands treatment options across stages of childhood type 1 diabetes",
-          "url": "https://www.news-medical.net/news/20261130/Teplizumab-expands-treatment-options-across-stages-of-childhood-type-1-diabetes.aspx",
+          "id": "d050d57e16ae",
+          "title": "Seaweed dietary fiber promotes intestinal repair via gut bacteria pathway",
+          "url": "https://www.news-medical.net/news/20261202/Seaweed-dietary-fiber-promotes-intestinal-repair-via-gut-bacteria-pathway.aspx",
           "source": "News-Medical – Gastroenterology",
           "section": "gastroenterology",
           "author": "",
-          "published": "2026-12-01T03:32:00+00:00",
-          "summary": "For the first time, disease-modifying therapy is becoming part of the treatment landscape for children across multiple stages of Type 1 diabetes.",
+          "published": "2026-12-02T19:50:09+00:00",
+          "summary": "Dietary fiber supports gut health partly because intestinal bacteria break it down into compounds that influence the gut environment.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
-        },
-        {
-          "id": "8e77898b2afe",
-          "title": "[Corrections] Correction to Lancet Gastroenterol Hepatol 2026; 11: 1037–47",
-          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00299-2/fulltext?rss=yes",
-          "source": "The Lancet Gastroenterology & Hepatology",
-          "section": "gastroenterology",
-          "author": "",
-          "published": "2026-12-01T00:00:00+00:00",
-          "summary": "Yaqub S, Valberg M, Bjørnbeth BA, et al. Aspirin after curative-intent treatment of colorectal cancer liver metastases (ASAC): a multicentre, phase 3, randomised, double-blind, placebo-controlled trial.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
+          "words": 19
         },
         {
           "id": "0d10ef604afb",
@@ -531,6 +503,20 @@
           "section": "gastroenterology",
           "author": "Evandros Kaklamanos, Kristjana Kristinsdottir, Rajesh N. Keswani, Dustin A. Carlson, Mozziyar Etemadi, John E. Pandolfino",
           "published": "2026-12-01T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "512a40bbeb26",
+          "title": "Trading Places: From FMT to FPT for recurrent Clostridioides difficile infection",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07878-9/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Alberto Caminero, Premysl Bercik",
+          "published": "2026-11-30T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -550,20 +536,6 @@
           "license": "",
           "license_url": "",
           "words": 40
-        },
-        {
-          "id": "cdf15bf2ec09",
-          "title": "Multidisciplinary consensus on ampullary carcinoma: evidence-based clinical recommendations from ENS-CCA",
-          "url": "https://www.nature.com/articles/s41575-026-01264-y",
-          "source": "Nature Reviews Gastroenterology & Hepatology",
-          "section": "gastroenterology",
-          "author": "Angela Lamarca",
-          "published": "2026-11-26T00:00:00+00:00",
-          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 26 November 2026; doi:10.1038/s41575-026-01264-y Ampullary carcinoma is a rare condition that is under-represented in cancer registries and clinical trials.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
         },
         {
           "id": "e55a8afafd5e",
@@ -592,6 +564,34 @@
           "license": "",
           "license_url": "",
           "words": 37
+        },
+        {
+          "id": "7b797554de4b",
+          "title": "[Editorial] Guinea-Bissau HepB birth-dose vaccine trial: still unethical",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00306-7/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "The Lancet Gastroenterology & Hepatology",
+          "published": "2026-10-21T22:30:01+00:00",
+          "summary": "A controversial trial in which a birth dose of hepatitis B vaccine would be withheld from half the enrolled newborn children has been given ethical approval, according to the Center for Infectious Disease Research and Policy (CIDRAP).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "7851ad85e892",
+          "title": "[Comment] Lessons from the European LiverScreen and Chinese LiverHealth projects",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00269-4/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Laurens A van Kleef, Willem Pieter Brouwer",
+          "published": "2026-09-22T22:30:02+00:00",
+          "summary": "China bears the world's largest absolute burden of chronic liver disease, which was incompletely characterised until the LiverHealth project, with data being either retrospective, from selected populations, lacking elastography, or not using the new steatotic liver disease criteria.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
         }
       ]
     },
@@ -601,27 +601,27 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "fd5c8e7f6d70",
-          "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
-          "url": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
+          "id": "729daeca976a",
+          "title": "Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn’t?",
+          "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
           "source": "MedCity News",
           "section": "medical-trends",
-          "author": "Jenna Congdon",
-          "published": "2026-12-02T00:04:28+00:00",
-          "summary": "Aidoc’s blinded, peer-review-style evaluation of First Read looked at more than 20,000 CT and chest X-ray images.",
+          "author": "Arundhati Parmar",
+          "published": "2026-12-03T00:31:05+00:00",
+          "summary": "In an in-depth interview, Nikhil Buduma, CEO of Ambience, explained why the company is different from its competitors and how its deep integration with Epic, along with AI heft will make it thrive in health systems.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 36
         },
         {
-          "id": "27c50bef636c",
-          "title": "Cardiac magnetic resonance markers of recurrence after atrial fibrillation ablation with preserved ejection fraction",
-          "url": "https://www.nature.com/articles/s44325-026-00164-z",
+          "id": "d9c88d40eccc",
+          "title": "TRL without SRL is not enough: why societal readiness is the missing condition for clinical AI deployment",
+          "url": "https://www.nature.com/articles/s41746-026-03499-0",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
-          "published": "2026-12-02T00:00:00+00:00",
+          "published": "2026-12-03T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -629,13 +629,13 @@
           "words": 0
         },
         {
-          "id": "65d4b9bf4095",
-          "title": "The association between healthcare costs and weight status in Australian children: does cultural and language background matter?",
-          "url": "https://www.nature.com/articles/s41366-026-02255-4",
+          "id": "aa35a9bd5190",
+          "title": "Reliability of locally deployed language model scoring of automatic speech recognition transcripts in Parkinson’s disease",
+          "url": "https://www.nature.com/articles/s41598-026-82455-0",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
-          "published": "2026-12-02T00:00:00+00:00",
+          "published": "2026-12-03T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -643,46 +643,46 @@
           "words": 0
         },
         {
-          "id": "52bb509d0c74",
-          "title": "MedCity FemFwd: What the Midterm Results Mean for Women’s Health",
-          "url": "https://medcitynews.com/2026/12/medcity-femfwd-what-the-midterm-results-mean-for-womens-health/",
+          "id": "f76046a13d96",
+          "title": "Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers",
+          "url": "https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/",
           "source": "MedCity News",
           "section": "medical-trends",
           "author": "Marissa Plescia",
-          "published": "2026-12-01T23:26:08+00:00",
-          "summary": "In this episode, we’re joined by Kathryn Schubert, president and CEO of the Society for Women’s Health Research. We discuss the recent midterm election results and what they mean for women’s health.",
+          "published": "2026-12-02T22:46:23+00:00",
+          "summary": "OS BENEFiTS’ $3.3 million seed round was led by The Artemis Fund, with participation from 1834 Ventures, Emmeline Ventures, ResilienceVC, Symphonic Capital, Benson Capital, The Idea Village’s Momentum Fund and Boot64.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 31
         },
         {
-          "id": "75ed6c321c18",
-          "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
-          "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
+          "id": "be8a99dfe4eb",
+          "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+          "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Margaret Manto and Anil Oza",
-          "published": "2026-12-01T22:31:54+00:00",
-          "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
+          "author": "Katie Palmer",
+          "published": "2026-12-02T20:23:44+00:00",
+          "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 24
         },
         {
-          "id": "b5215e9655b0",
-          "title": "Opinion: Our new research shows there is a path out of distrust in public health",
-          "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-          "source": "STAT",
+          "id": "60b3c9dc925c",
+          "title": "Why a Mother on Medicaid Takes Her Kids to the ER Just for Tylenol",
+          "url": "https://medcitynews.com/2026/12/why-a-mother-on-medicaid-takes-her-kids-to-the-er-just-for-tylenol/",
+          "source": "MedCity News",
           "section": "medical-trends",
-          "author": "Patrick Ruffini and J. Stephen Morrison",
-          "published": "2026-12-01T20:00:00+00:00",
-          "summary": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
+          "author": "Dr. Caesar Djavaherian",
+          "published": "2026-12-02T14:21:00+00:00",
+          "summary": "Patients who wait hours in an ER for something this simpl are protecting every dollar they have. Health systems didn’t build the maze these patients have to fight their way through for care but they are tasked with fixing it.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 40
         },
         {
           "id": "a6ce6c799899",
@@ -720,18 +720,18 @@
       "kicker": "The Lecture Hall",
       "articles": [
         {
-          "id": "ed4b299ba199",
-          "title": "How gratitude rewires your brain | Christina Costa (re-release)",
-          "url": "https://audiocollective.ted.com/",
+          "id": "35fe57e14984",
+          "title": "How to build your support network | Raj Panjabi",
+          "url": "http://go.ted.com/rajpanjabi26",
           "source": "TED Talks (health & science)",
           "section": "lectures",
           "author": "",
-          "published": "2026-11-27T09:04:00+00:00",
-          "summary": "When a psychologist who studies well-being ends up with a brain tumor, what happens when she puts her own research into practice?",
+          "published": "2026-12-02T16:00:00+00:00",
+          "summary": "Physician Raj Panjabi knows a thing or two about navigating crises: he fled civil war as a child and, later in life, helped guide the United States’ pandemic response when he was senior director for global health security.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 38
         }
       ]
     },
@@ -741,116 +741,116 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "33807b71ccb3",
-          "title": "Thousands of one-year-olds invited for flu vaccine across England",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+          "id": "ab2c3613b658",
+          "title": "Nurses begin industrial action over pay",
+          "url": "https://www.bbc.co.uk/news/articles/c39w97xwk1vzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-02T01:24:37+00:00",
-          "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
+          "published": "2026-12-03T06:22:08+00:00",
+          "summary": "The RCN say the action is the result of a failure to implement the 2026-27 pay award.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 17
         },
         {
-          "id": "e6c67c5dc5f7",
-          "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
-          "url": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
+          "id": "828dc93562f6",
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "The Associated Press",
+          "published": "2026-12-03T04:32:36+00:00",
+          "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "1db1cda977e3",
+          "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+          "url": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
           "source": "The Conversation",
           "section": "related-articles",
-          "author": "Angel Zhong, Professor of Finance, RMIT University",
-          "published": "2026-12-01T23:22:32+00:00",
-          "summary": "Buffett showed that success rests on discipline and trust. His death marks the end of an era in capitalism.",
+          "author": "Martijn Boersma, Associate Professor, University of Sydney Business School, University of Sydney",
+          "published": "2026-12-03T02:47:59+00:00",
+          "summary": "New research shows how climate change is making already poor conditions worse for the factory workers who make our clothes.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 19
+          "words": 20
         },
         {
-          "id": "da892e12202f",
-          "title": "New children's hospital now £130m over budget, says whistleblower",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
+          "id": "652158198dcf",
+          "title": "Got the winter itch? Here's why - and how to treat it",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-01T18:02:08+00:00",
-          "summary": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
+          "published": "2026-12-03T00:57:45+00:00",
+          "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 24
         },
         {
-          "id": "6da91cd90724",
-          "title": "A dangerous gap in the law on cosmetic surgery | Letter",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/a-dangerous-gap-in-the-law-on-cosmetic-surgery",
+          "id": "0add2dd9eccc",
+          "title": "NHS could offer Wegovy to patients in England with serious fatty liver disease",
+          "url": "https://www.theguardian.com/science/2026/dec/03/nhs-wegovy-england-fatty-liver-disease-mash",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Guardian Staff",
-          "published": "2026-12-01T17:47:17+00:00",
-          "summary": "People should not have to be experts to know who is operating on them, writes Tim Lane, the president of the Royal College of Surgeons of England Your investigation into backstreet cosmetic surgeons is a stark reminder of the dangers that patients face when cosmetic…",
+          "author": "Anna Bawden Health and social affairs correspondent",
+          "published": "2026-12-03T00:01:35+00:00",
+          "summary": "GLP-1 approved for metabolic dysfunction-associated steatohepatitis (MASH) and could be used to treat 60,000 patients a year More than 60,000 patients a year in England with serious fatty liver disease could be treated with Wegovy on the NHS, officials announced.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "cd33ea4a972e",
+          "title": "Pennsylvania measles cases continue to climb amid worst US outbreak in decades",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Lucy Campbell",
+          "published": "2026-12-02T22:11:53+00:00",
+          "summary": "State now reports 1,771 measles cases including nine measles-related deaths and 370 hospitalizations Pennsylvania’s health department reported 1,771 measles cases ⁠in the state on Wednesday, an increase of 64 since the ⁠last update two days prior, as ⁠the state finds itself the most severely affected…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "59ca98bd9c7b",
-          "title": "ICE Detention of Parents Threatens Health of Their Children With Disabilities",
-          "url": "https://kffhealthnews.org/mental-health/disabled-disabilities-children-health-impacts-immigrant-parents-detention-ice/",
+          "id": "2c0596d0f70e",
+          "title": "Many IVF Clinics Set Age Limits. Doctors and Policymakers Are Pushing Back.",
+          "url": "https://kffhealthnews.org/health-industry/ivf-clinics-age-limits-doctors-policymakers-push-back/",
           "source": "KFF Health News",
           "section": "related-articles",
-          "author": "Claudia Boyd-Barrett, Maia Rosenfeld, Rae Ellen Bichell and Bram Sable-Smith",
-          "published": "2026-12-01T10:00:00+00:00",
-          "summary": "Parents detained by Immigration and Customs Enforcement have been separated from children with chronic health conditions who rely on them for care. Medical providers say that these disruptions can have lifelong impacts on the children’s well-being.",
+          "author": "Jamie Ducharme",
+          "published": "2026-12-02T10:00:00+00:00",
+          "summary": "Patients older than 45 often can’t use their own eggs for IVF. Those in their 50s may be turned away altogether. Even someone younger may be rejected if doctors aren’t convinced the procedure will succeed or fear it may lead to complications.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 36
+          "words": 42
         },
         {
-          "id": "1218268852ae",
-          "title": "The Calculated Risk of Going Without Health Insurance",
-          "url": "https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/",
+          "id": "f5888ab1492a",
+          "title": "Gavin Newsom Took On Homelessness. As He Exits, California’s Crisis Remains.",
+          "url": "https://kffhealthnews.org/health-industry/gavin-newsom-homelessness-crisis-promises-affordable-housing-california-governor/",
           "source": "KFF Health News",
           "section": "related-articles",
-          "author": "Cara Anthony and Blake Farmer, Nashville Public Radio",
-          "published": "2026-12-01T10:00:00+00:00",
-          "summary": "Weighing the cost of health coverage against the risk of going without it? Here’s what to consider before making that call.",
+          "author": "Angela Hart",
+          "published": "2026-12-02T10:00:00+00:00",
+          "summary": "The Democratic governor and likely White House hopeful has dedicated unprecedented taxpayer money to tackling homelessness. His ambitious agenda has moved thousands of people indoors, yet the crisis has gotten worse during his eight years in office.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "3d33f478d7d4",
-          "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Olivia Aldridge",
-          "published": "2026-11-30T10:00:00+00:00",
-          "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "7274a96a1384",
-          "title": "A simple sleep hack could improve your health",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Will Stone",
-          "published": "2026-11-30T10:00:00+00:00",
-          "summary": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
+          "words": 37
         }
       ]
     }
