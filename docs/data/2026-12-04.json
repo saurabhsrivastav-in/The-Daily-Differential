@@ -1,0 +1,1063 @@
+{
+  "edition": {
+    "name": "The Daily Differential",
+    "tagline": "Think deep. Diagnose wide.",
+    "date": "2026-12-04",
+    "date_long": "Friday, 4 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-04T15:16+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 48,
+    "reading_minutes": 8,
+    "source_count": 27,
+    "full_text_count": 2,
+    "per_section": {
+      "vertical-thinking": 10,
+      "medicine": 6,
+      "surgery": 7,
+      "gastroenterology": 8,
+      "medical-trends": 8,
+      "lectures": 1,
+      "related-articles": 8
+    },
+    "keywords": [
+      {
+        "term": "health",
+        "count": 10
+      },
+      {
+        "term": "research",
+        "count": 5
+      },
+      {
+        "term": "medicine",
+        "count": 5
+      },
+      {
+        "term": "surgery",
+        "count": 5
+      },
+      {
+        "term": "risk",
+        "count": 5
+      },
+      {
+        "term": "patients",
+        "count": 5
+      },
+      {
+        "term": "study",
+        "count": 4
+      },
+      {
+        "term": "approach",
+        "count": 4
+      },
+      {
+        "term": "pancreatic cancer",
+        "count": 3
+      },
+      {
+        "term": "published online",
+        "count": 3
+      },
+      {
+        "term": "online december",
+        "count": 2
+      },
+      {
+        "term": "artificial intelligence",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9236",
+        "change_pct": 0.27,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7703",
+        "change_pct": 0.29,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.97",
+        "change_pct": -0.02,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "160.35",
+        "change_pct": -0.63,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "50,767.00",
+        "change_pct": -5.98,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,547.71",
+        "change_pct": 0.47,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Premature closure",
+    "pos": "noun",
+    "domain": "Clinical reasoning",
+    "definition": "Accepting a diagnosis before it has been fully verified, so that other possibilities are never considered.",
+    "source": "The Daily Differential glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 4",
+    "definition": "edit · refresh · view Word of the day for December 4 hang, draw and quarter v (transitive) (criminal law, historical) To execute (someone) by hanging until nearly dead, followed by drawing (“disembowelling”) (and often castration as well), and quartering…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261204000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "vertical-thinking",
+      "title": "Vertical Thinking in Medical Science",
+      "kicker": "Depth Over Breadth",
+      "articles": [
+        {
+          "id": "abf76e5e5d12",
+          "title": "[Comment] Offline: Why the Ottawa Charter still matters",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02443-8/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Richard Horton",
+          "published": "2026-12-05T00:00:00+00:00",
+          "summary": "Who remembers the Ottawa Charter today? Written at the first International Conference on Health Promotion on Nov 21, 1986, the Charter sought to describe how to achieve the goal of Health for All—the inspirational outcome of the Declaration of Alma-Ata, published in 1978.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "f8bdd821eb32",
+          "title": "[World Report] New tuberculosis vaccines: preparations and pitfalls",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02446-3/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Kat Lay",
+          "published": "2026-12-05T00:00:00+00:00",
+          "summary": "Clinical studies are under way for several promising new tuberculosis vaccines but getting them to the people who most need them will not be easy. Kat Lay reports.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "8c3393c9ecec",
+          "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+          "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Meghana Keshavan",
+          "published": "2026-12-04T09:30:00+00:00",
+          "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "46c56ceb7bb4",
+          "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+          "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Elizabeth Cooney",
+          "published": "2026-12-04T09:30:00+00:00",
+          "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "f1d18e11fbc4",
+          "title": "Intravitreal VEGF-inhibitor use and cardiorenal adverse events: An active-comparator, new-user cohort study",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005137",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Laurie A. Tomlinson",
+          "published": "2026-12-03T14:00:00+00:00",
+          "summary": "by Ruth E. Costello, Jennifer S. Lees, John C. Buchan, Ninian N. Lang, James E. Neffendorf, Fred Martineau, Bang Zheng, Ian J. Douglas, Patrick B. Mark, Laurie A.",
+          "full_html": "<p>by Ruth E. Costello, Jennifer S. Lees, John C. Buchan, Ninian N. Lang, James E. Neffendorf, Fred Martineau, Bang Zheng, Ian J. Douglas, Patrick B. Mark, Laurie A. Tomlinson</p>\nBackground <p>Intravitreal anti-VEGF injections are widely used for retinal diseases, but their potential systemic effects remain uncertain. We examine whether intravitreal anti-VEGF injections for eye disease are associated with kidney, cardiovascular, and mortality outcomes.</p> Methods and findings <p>In this new-user, active-comparator observational cohort study in people with and without diabetes, we used electronic health records for English primary care practices contributing to CPRD Aurum, linked to Hospital Episode Statistics, 1 March 2013–1 March 2020. Among people with diabetes, initiators of intravitreal anti-VEGF were compared with those receiving laser photocoagulation; among people without diabetes, intravitreal anti-VEGF initiators were compared with those undergoing cataract surgery. The primary outcome was a ≥40% reduction in estimated glomerular filtration rate (eGFR). Associations were estimated using propensity score-weighted Cox regression. The study included 8,033 adults with diabetes (4,650 initiating intravitreal anti-VEGF and 3,383 laser photocoagulation) and 185,355 adults without diabetes (4,491 initiating intravitreal anti-VEGF and 180,864 cataract surgery). Mean follow-up was approximately three years in both cohorts. There was no overall association between intravitreal anti-VEGF initiation and ≥40% eGFR decline in people with diabetes (hazard ratio (HR) 1.09, 95% confidence interval (CI) [0.94,1.26]) or without diabetes (HR: 1.08, 95% CI: [0.95, 1.23]). However, time-stratified analyses showed an increased risk of albuminuria progression among people with diabetes, over the first year after treatment initiation. In stratified analyses, initiation of intravitreal anti-VEGF was associated with greater risk of eGFR decline among both people with and without diabetes with raised baseline albuminuria. Among people without diabetes, an increased risk of incident hypertension compared with cataract surgery was observed (HR 1.32, 95% CI: [1.14,1.51]), strongest in the first six months. No consistent associations were observed for myocardial infarction, stroke, heart failure, or cardiovascular death. Limitations included potential residual confounding, particularly by treatment indication and diabetes severity, and lack of information on anti-VEGF agent and dose. Although outcomes were prespecified, the number of outcomes and additional stratified and time-specific analyses increased the possibility of chance findings. As an observational study, causal effects cannot be established.</p> Conclusions <p>In routine care, initiation of intravitreal anti-VEGF was not associated with adverse kidney outcomes but was associated with an increased risk of incident hypertension for people without diabetes. There were signals of adverse kidney outcomes early after initiating treatment, and for those with raised baseline albuminuria. These findings are not conclusive but support further prospective research and that cardiovascular and renal monitoring should be considered for high-risk patients initiating intravitreal anti-VEGF.</p>",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 435
+        },
+        {
+          "id": "a1024ca3222a",
+          "title": "Notable advances 2026",
+          "url": "https://www.nature.com/articles/s41591-026-04790-z",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Karen O’Leary",
+          "published": "2026-12-03T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 03 December 2026; doi:10.1038/s41591-026-04790-z Hyper-speed growth of artificial intelligence, pancreatic cancer breakthroughs and big wins for vaccines, to name but a few — here is our selection of advances that moved medicine forward in 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "e365f8620aeb",
+          "title": "A targeted bispecific TGFBR2 antagonist antibody demonstrates cell selectivity and enhanced potency on human fibroblasts",
+          "url": "https://elifesciences.org/articles/112654",
+          "source": "eLife – Medicine",
+          "section": "vertical-thinking",
+          "author": "yang@surrozen.com (Yorick Post)",
+          "published": "2026-12-03T00:00:00+00:00",
+          "summary": "Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis.",
+          "full_html": "Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis. Although blocking TGFβ signaling has great therapeutic potential for cancer and fibrotic diseases such as idiopathic pulmonary fibrosis (IPF), preclinical and clinical studies revealed that non-specific alteration of the pathway can have severe adverse consequences; therefore, inhibiting TGFβ signaling in a cell-type-specific manner may avoid systemic toxic effects while preserving potential therapeutic effects. The parasitic helminth <i>Heligmosomoides polygyrus</i> has evolved cell-type-targeted modulators of TGFβ signaling. With insights from the development of other targeted signaling modulators and using the worm proteins as a guide, we sought to develop a human-fibroblast-targeted TGFBR2 antagonist. Here, we report mechanistic insights into the targeted worm TGFBR2 antagonist TGM6 and fusion proteins containing the TGM6 targeting domains. We created a bispecific antibody TGFBR2 antagonist that binds PDGFRA as a targeting receptor and demonstrates cell selectivity and enhanced potency in fibroblasts. Our findings suggest a viable path for developing targeted TGFβ signaling antagonists as therapeutics for cancer and tissue fibrosis.",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 177
+        },
+        {
+          "id": "4ad7d92bf0eb",
+          "title": "Is medicine ready for agentic AI?",
+          "url": "https://www.nature.com/articles/s41591-026-04795-8",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "David Adam",
+          "published": "2026-12-03T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 03 December 2026; doi:10.1038/s41591-026-04795-8 Autonomous artificial intelligence (AI) systems are moving from drug discovery into hospital workflows.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "d8ab404574fe",
+          "title": "Comprehensive Cancer Pain Management",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2514107?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Craig D. Blinderman and Amitabh Gulati",
+          "published": "2026-12-02T10:00:02+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2240-2254, December 3, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "35f092aea786",
+          "title": "IVUS or Angiography to Guide Complex High-Risk PCI",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2609390?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "",
+          "published": "2026-12-02T10:00:02+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2276-2279, December 3, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "title": "Medicine & Therapeutics",
+      "kicker": "The Clinic",
+      "articles": [
+        {
+          "id": "81bc99e15c77",
+          "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-04T07:36:17+00:00",
+          "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "66bafd6bed76",
+          "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-04T07:33:12+00:00",
+          "summary": "An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "a5df1120c738",
+          "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-12-03T16:11:03+00:00",
+          "summary": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "1a56c74bfaad",
+          "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-03T10:50:49+00:00",
+          "summary": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activated an immune alarm system that worsened outcomes and increased mortality.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "30ec2d2d51a2",
+          "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
+          "url": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
+          "source": "Fierce Biotech",
+          "section": "medicine",
+          "author": "Michael Gibney",
+          "published": null,
+          "summary": "JeYou Pharmaceuticals has secured 1.7 billion yuan ($255 million) in a series B financing round, marking the Shanghai biopharma's second raise of the year.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "c6deb28525eb",
+          "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
+          "url": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
+          "source": "Fierce Biotech",
+          "section": "medicine",
+          "author": "Michael Gibney",
+          "published": null,
+          "summary": "Lemba Therapeutics has emerged from stealth with a platform approach designed to fight \"trained immunity\" and a spinout called Maruva Therapeutics.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        }
+      ]
+    },
+    {
+      "id": "surgery",
+      "title": "Surgery & Operative Innovation",
+      "kicker": "The Theatre",
+      "articles": [
+        {
+          "id": "94d5fccfb9bd",
+          "title": "New risk calculator estimates long-term survival after lung cancer surgery",
+          "url": "https://www.news-medical.net/news/20261203/New-risk-calculator-estimates-long-term-survival-after-lung-cancer-surgery.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-03T19:40:57+00:00",
+          "summary": "The Society of Thoracic Surgeons (STS) announced the release of a new risk calculator tool that estimates long-term survival prognosis after lung cancer resection.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "d0f21cccf07b",
+          "title": "ASMBS launches COMPASS tool to compare personalized obesity treatment options",
+          "url": "https://www.news-medical.net/news/20261203/ASMBS-launches-COMPASS-tool-to-compare-personalized-obesity-treatment-options.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-03T18:20:52+00:00",
+          "summary": "The American Society for Metabolic and Bariatric Surgery (ASMBS) has launched COMPASS, a free online tool that allows patients and healthcare providers to compare GLP-1 medications, weight-loss surgery, lifestyle and behavioral programs and other obesity treatments, side by side, to help determine which options may…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "5097fd0f9808",
+          "title": "Recovering at home after vascular surgery? There's an app for that",
+          "url": "https://medicalxpress.com/news/2026-12-recovering-home-vascular-surgery-app.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-03T15:20:05+00:00",
+          "summary": "Researchers at the University of Missouri have created a smartphone app that helps doctors monitor patients recovering from vascular surgery, allowing them to spot potential problems before they become serious.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "9ca8ce4aa4ab",
+          "title": "Emergency department visits related to cannabis use raise subsequent fall risk in older adults",
+          "url": "https://www.news-medical.net/news/20261203/Emergency-department-visits-related-to-cannabis-use-raise-subsequent-fall-risk-in-older-adults.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-03T14:24:56+00:00",
+          "summary": "Emergency department visits related to cannabis use among older adults are associated with an increased risk of subsequent visits for falls, regardless of age or underlying conditions, finds a large study from Canada published by The BMJ today.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "97762fd1338e",
+          "title": "Virus coatings could help keep drug-resistant bacteria off hernia mesh, review explores",
+          "url": "https://medicalxpress.com/news/2026-12-virus-coatings-drug-resistant-bacteria.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-03T12:30:02+00:00",
+          "summary": "With antimicrobial-resistant superbugs on the rise, infection risks associated with hernia repair and other surgeries are leading scientists around the world to investigate new ways to fight infections and reduce reliance on antibiotics.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "d2a5a797d17a",
+          "title": "Custom MRI tool could show within weeks if pancreatic cancer treatment is working",
+          "url": "https://medicalxpress.com/news/2026-11-custom-mri-tool-weeks-pancreatic.html",
+          "source": "Medical Xpress – Surgery (Breaking)",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-20T18:40:22+00:00",
+          "summary": "About 60% of people diagnosed with pancreatic cancer don't qualify for surgery because their disease is too advanced.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "736aed261ad0",
+          "title": "Continuing advanced therapies before elective Crohn's surgery may reduce serious complications",
+          "url": "https://medicalxpress.com/news/2026-11-advanced-therapies-elective-crohn-surgery.html",
+          "source": "Medical Xpress – Surgery (Breaking)",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-11-20T12:07:20+00:00",
+          "summary": "Patients with Crohn's disease who continue advanced therapies, including biologics and small-molecule drugs, in the months before elective colorectal surgery may have a lower risk of two postoperative complications: anastomotic leak and organ space surgical site infection, according to a study published in the Journal…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "gastroenterology",
+      "title": "Gastroenterology & Hepatology",
+      "kicker": "The Gut Instinct",
+      "articles": [
+        {
+          "id": "d050d57e16ae",
+          "title": "Seaweed dietary fiber promotes intestinal repair via gut bacteria pathway",
+          "url": "https://www.news-medical.net/news/20261202/Seaweed-dietary-fiber-promotes-intestinal-repair-via-gut-bacteria-pathway.aspx",
+          "source": "News-Medical – Gastroenterology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-12-02T19:50:09+00:00",
+          "summary": "Dietary fiber supports gut health partly because intestinal bacteria break it down into compounds that influence the gut environment.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "0d10ef604afb",
+          "title": "Video-Based Deep Learning for EoE Detection and EREFS Scoring",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07831-5/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Evandros Kaklamanos, Kristjana Kristinsdottir, Rajesh N. Keswani, Dustin A. Carlson, Mozziyar Etemadi, John E. Pandolfino",
+          "published": "2026-12-01T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "512a40bbeb26",
+          "title": "Trading Places: From FMT to FPT for recurrent Clostridioides difficile infection",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07878-9/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Alberto Caminero, Premysl Bercik",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "b12e3c714df4",
+          "title": "Biomarker assays for risk assessment and early detection of pancreatic cancer: opportunities and challenges",
+          "url": "https://www.nature.com/articles/s41575-026-01281-x",
+          "source": "Nature Reviews Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Johannes F. Fahrmann",
+          "published": "2026-11-26T00:00:00+00:00",
+          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 26 November 2026; doi:10.1038/s41575-026-01281-x In this Review, Fahrmann and colleagues discuss the status of biomarker assays for early detection of pancreatic ductal adenocarcinoma (PDAC) and identification of individuals at increased risk of PDAC.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "e55a8afafd5e",
+          "title": "CAF-macrophage crosstalk fuels immunotherapy resistance",
+          "url": "http://gut.bmj.com/cgi/content/short/75/12/2301?rss=1",
+          "source": "Gut (BMJ)",
+          "section": "gastroenterology",
+          "author": "Liu, Y., Wang, L.",
+          "published": "2026-11-11T08:09:21+00:00",
+          "summary": "Gastric cancer peritoneal metastasis (GCPM) remains a formidable clinical challenge, characterised by poor prognosis and limited therapeutic options.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "726abc9c55c7",
+          "title": "Gut feeling: extracellular vesicles dictate livers susceptibility to colorectal cancer metastasis",
+          "url": "http://gut.bmj.com/cgi/content/short/75/12/2302?rss=1",
+          "source": "Gut (BMJ)",
+          "section": "gastroenterology",
+          "author": "Fiori, M. E.",
+          "published": "2026-11-11T08:09:21+00:00",
+          "summary": "Colorectal cancer (CRC) represents a major global health issue, ranking as the third most common tumour and the second leading cause of cancer-related mortality worldwide.1 Distant metastasis is the primary cause of fatality for patients with cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "7b797554de4b",
+          "title": "[Editorial] Guinea-Bissau HepB birth-dose vaccine trial: still unethical",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00306-7/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "The Lancet Gastroenterology & Hepatology",
+          "published": "2026-10-21T22:30:01+00:00",
+          "summary": "A controversial trial in which a birth dose of hepatitis B vaccine would be withheld from half the enrolled newborn children has been given ethical approval, according to the Center for Infectious Disease Research and Policy (CIDRAP).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "7851ad85e892",
+          "title": "[Comment] Lessons from the European LiverScreen and Chinese LiverHealth projects",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00269-4/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Laurens A van Kleef, Willem Pieter Brouwer",
+          "published": "2026-09-22T22:30:02+00:00",
+          "summary": "China bears the world's largest absolute burden of chronic liver disease, which was incompletely characterised until the LiverHealth project, with data being either retrospective, from selected populations, lacking elastography, or not using the new steatotic liver disease criteria.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "medical-trends",
+      "title": "Emerging Medical Trends & New Vocabulary",
+      "kicker": "Frontiers & Phrases",
+      "articles": [
+        {
+          "id": "df4560540ebe",
+          "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
+          "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Anil Oza",
+          "published": "2026-12-04T09:30:00+00:00",
+          "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "a636ca8f3034",
+          "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+          "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Adriann Begay and Sriram Shamasunder",
+          "published": "2026-12-04T09:30:00+00:00",
+          "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "722e18c729a1",
+          "title": "Thrive Mobile, MD Ally Partner to Offer a One-Tap Alternative to the ER",
+          "url": "https://medcitynews.com/2026/12/thrive-mobile-md-ally-partner-to-offer-a-one-tap-alternative-to-the-er/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Jenna Congdon",
+          "published": "2026-12-04T00:22:43+00:00",
+          "summary": "Thrive Mobile and MD Ally announced a partnership on Thursday aimed at reducing unnecessary emergency department visits and getting care for minor needs to directly to those who need it most.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "8b4d59f4e3f4",
+          "title": "Asymmetry analysis of eye features in normal and abnormal individuals",
+          "url": "https://www.nature.com/articles/s41598-026-83086-1",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-04T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "91081524f82b",
+          "title": "Prolonged cognitive enhancement and anxiolytic-like effects of repeated psilocin microdosing in middle-aged rats",
+          "url": "https://www.nature.com/articles/s41598-026-82956-y",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-04T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "26212bca1aaf",
+          "title": "Flo Health Acquires Elektra Health, Partners with Hello Alpha",
+          "url": "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Marissa Plescia",
+          "published": "2026-12-03T22:50:42+00:00",
+          "summary": "Flo Health acquired Elektra Health and partnered with Hello Alpha to expand into virtual care through its new Flo Clinic.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "a6ce6c799899",
+          "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+          "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+          "source": "World Health Organization",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-10-10T07:49:45+00:00",
+          "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "7a2810effc06",
+          "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+          "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
+          "source": "World Health Organization",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2020-10-06T16:42:38+00:00",
+          "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        }
+      ]
+    },
+    {
+      "id": "lectures",
+      "title": "Thought-Provoking Lectures in Medical Science",
+      "kicker": "The Lecture Hall",
+      "articles": [
+        {
+          "id": "35fe57e14984",
+          "title": "How to build your support network | Raj Panjabi",
+          "url": "http://go.ted.com/rajpanjabi26",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-12-02T16:00:00+00:00",
+          "summary": "Physician Raj Panjabi knows a thing or two about navigating crises: he fled civil war as a child and, later in life, helped guide the United States’ pandemic response when he was senior director for global health security.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "related-articles",
+      "title": "Related Articles",
+      "kicker": "Further Reading",
+      "articles": [
+        {
+          "id": "e8bcd02a083e",
+          "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+          "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-04T08:02:54+00:00",
+          "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "279b45da0097",
+          "title": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds",
+          "url": "https://www.theguardian.com/society/2026/dec/04/gps-in-rich-parts-of-england-get-15-times-more-money-to-boost-child-vaccination-than-poorest-areas-study-finds",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Tobi Thomas Health and inequalities correspondent",
+          "published": "2026-12-04T07:00:38+00:00",
+          "summary": "Exclusive: NHS scheme to improve immunisation rates risks making health inequalities worse, says doctors’ chief GP practices in the richest areas of England receive 15 times more funding to improve vaccination rates than their counterparts in the poorest, analysis has revealed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "fb0dab1bbea9",
+          "title": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
+          "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-04T06:07:31+00:00",
+          "summary": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "1f41f64b649c",
+          "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
+          "url": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Samuel Bashfield, Research Fellow, Global Security, La Trobe University",
+          "published": "2026-12-03T23:24:34+00:00",
+          "summary": "The US military base on Diego Garcia has been key to Trump’s war on Iran. Now, the British islands in the Indian Ocean face an uncertain future.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "5227c425fd2f",
+          "title": "There's a better way to FaceTime with your grandkids",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Malaka Gharib",
+          "published": "2026-12-03T15:28:16+00:00",
+          "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "fd24846df6b8",
+          "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Allison Aubrey",
+          "published": "2026-12-03T12:01:00+00:00",
+          "summary": "If you're looking for a new direction in midlife, try this no-pressure approach to finding your passion.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "70297038444c",
+          "title": "Listen to the Latest ‘KFF Health News Minute’",
+          "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-03T10:00:03+00:00",
+          "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "fc4e8df87d57",
+          "title": "Hidden Risk: How Alcohol Contributes to the US Suicide Crisis",
+          "url": "https://kffhealthnews.org/mental-health/suicide-prevention-alcohol-eleven-minutes/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-03T10:00:00+00:00",
+          "summary": "Alcohol is rarely mentioned in relation to suicide. But research shows it is involved in about a third of such deaths.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC News – Health",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "FDA – Press Announcements",
+      "site": "https://www.fda.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Fierce Biotech",
+      "site": "https://www.fiercebiotech.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Gastroenterology (AGA)",
+      "site": "https://www.gastrojournal.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Gut (BMJ)",
+      "site": "https://gut.bmj.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "KFF Health News",
+      "site": "https://kffhealthnews.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "MedCity News",
+      "site": "https://medcitynews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery (Breaking)",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "NEJM",
+      "site": "https://www.nejm.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "NPR – Health",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Medicine",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Reviews Gastroenterology & Hepatology",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature – Medical Research",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "News-Medical – Gastroenterology",
+      "site": "https://www.news-medical.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "News-Medical – Surgery",
+      "site": "https://www.news-medical.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "PLOS Medicine",
+      "site": "https://journals.plos.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
+    },
+    {
+      "name": "STAT",
+      "site": "https://www.statnews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "STAT – Research",
+      "site": "https://www.statnews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "ScienceDaily – Health & Medicine",
+      "site": "https://www.sciencedaily.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TED Talks (health & science)",
+      "site": "https://www.ted.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Health",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Lancet",
+      "site": "https://www.thelancet.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Lancet Gastroenterology & Hepatology",
+      "site": "https://www.thelancet.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "World Health Organization",
+      "site": "https://www.who.int",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "eLife – Medicine",
+      "site": "https://elifesciences.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
+    }
+  ],
+  "errors": [
+    "The BMJ: 404 Client Error: Not Found for url: https://www.bmj.com/rss/recent.xml",
+    "NIH – News Releases: 404 Client Error: Not Found for url: https://www.nih.gov/news-events/news-releases/rss.xml",
+    "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
+    "ScienceDaily – Surgery: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/surgery.xml",
+    "Fierce Biotech – Medtech: 404 Client Error: Not Found for url: https://www.fiercebiotech.com/medtech/rss/xml",
+    "BMC Surgery: feed contained no entries",
+    "ScienceDaily – Digestive Disorders: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/digestive_disorders.xml",
+    "Healthcare IT News: 403 Client Error: Forbidden for url: https://www.healthcareitnews.com/feed",
+    "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
+    "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
+    "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
