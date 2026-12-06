@@ -2,20 +2,20 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-05",
-    "date_long": "Saturday, 5 December 2026",
+    "date": "2026-12-06",
+    "date_long": "Sunday, 6 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-05T21:19+05:30",
+    "generated_at": "2026-12-06T05:49+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 49,
+    "total_articles": 50,
     "reading_minutes": 9,
     "source_count": 27,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 6,
+      "medicine": 7,
       "surgery": 7,
       "gastroenterology": 8,
       "medical-trends": 8,
@@ -25,7 +25,7 @@
     "keywords": [
       {
         "term": "health",
-        "count": 11
+        "count": 12
       },
       {
         "term": "cancer",
@@ -37,38 +37,38 @@
       },
       {
         "term": "treatment",
-        "count": 6
-      },
-      {
-        "term": "brain",
-        "count": 6
+        "count": 7
       },
       {
         "term": "disease",
-        "count": 6
-      },
-      {
-        "term": "clinical",
-        "count": 4
+        "count": 7
       },
       {
         "term": "people",
-        "count": 4
+        "count": 5
+      },
+      {
+        "term": "medicine",
+        "count": 5
+      },
+      {
+        "term": "brain",
+        "count": 5
       },
       {
         "term": "published online",
         "count": 3
       },
       {
-        "term": "nervous system",
-        "count": 3
-      },
-      {
-        "term": "central nervous",
+        "term": "system lymphoma",
         "count": 3
       },
       {
         "term": "primary central",
+        "count": 3
+      },
+      {
+        "term": "nervous system",
         "count": 3
       }
     ],
@@ -104,30 +104,31 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "42,517.00",
-        "change_pct": -16.58,
+        "display": "43,250.00",
+        "change_pct": -4.05,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,295.45",
-        "change_pct": -16.73,
+        "display": "1,336.32",
+        "change_pct": -5.48,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Intraoperative neuromonitoring",
+    "term": "Vertical thinking",
     "pos": "noun",
-    "domain": "Surgery",
-    "definition": "Real-time electrophysiological monitoring of nerves and the spinal cord during an operation to prevent injury.",
+    "domain": "Cognition",
+    "definition": "Sequential, depth-first reasoning in which each inference is justified by the last - the discipline behind a rigorous differential diagnosis - as opposed to lateral thinking, which sidesteps to new frames.",
+    "example": "Working vertically from raised troponin to mechanism, she ruled out each alternative before widening the search.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 5",
-    "definition": "edit · refresh · view Word of the day for December 5 hanukkiah n (Judaism) A nine-branched menorah holding eight candles and a shamash (“candle for lighting the other candles”), used during Hanukkah.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261205000000/en",
+    "word": "Word of the day for December 6",
+    "definition": "edit · refresh · view Word of the day for December 6 shamash n (Judaism) A sexton or warden of a synagogue. (by extension) An attendant; specifically, an official of a beth din (“rabbinical court which regulates certain parts of…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261206000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -286,6 +287,34 @@
       "kicker": "The Clinic",
       "articles": [
         {
+          "id": "37f4fb655184",
+          "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-05T17:50:11+00:00",
+          "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "db7615077324",
+          "title": "Scientists discover a hidden backup power system inside the heart",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-05T06:02:48+00:00",
+          "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
           "id": "7ac549db0765",
           "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
           "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
@@ -300,34 +329,6 @@
           "words": 26
         },
         {
-          "id": "e186c4d9e05b",
-          "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-04T16:48:15+00:00",
-          "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "81bc99e15c77",
-          "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-04T07:36:17+00:00",
-          "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
           "id": "a5df1120c738",
           "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
           "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
@@ -340,6 +341,20 @@
           "license": "US Government work (public domain)",
           "license_url": "",
           "words": 28
+        },
+        {
+          "id": "fb666164e8ac",
+          "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-11-23T18:25:08+00:00",
+          "summary": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 34
         },
         {
           "id": "994037f8ecc1",
@@ -601,9 +616,9 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "ed9e34110ef1",
-          "title": "The association between regular winter swimming and morphometric characteristics of retinal microcirculation – a prospective controlled study",
-          "url": "https://www.nature.com/articles/s41598-026-78708-7",
+          "id": "2f44a1fac016",
+          "title": "Finite element analysis of simultaneous maxillary molar distalization using a novel palatal temporary anchorage device-supported appliance",
+          "url": "https://www.nature.com/articles/s41598-026-83253-4",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -615,9 +630,9 @@
           "words": 0
         },
         {
-          "id": "11bdb29ca934",
-          "title": "Association between early red blood cell transfusion and mortality in emergency department patients with acute pulmonary embolism",
-          "url": "https://www.nature.com/articles/s41598-026-83320-w",
+          "id": "ed9e34110ef1",
+          "title": "The association between regular winter swimming and morphometric characteristics of retinal microcirculation – a prospective controlled study",
+          "url": "https://www.nature.com/articles/s41598-026-78708-7",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -755,18 +770,18 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "1d630da5f0b3",
-          "title": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
-          "url": "https://www.theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths",
+          "id": "09255cb206bd",
+          "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Nadeem Badshah",
-          "published": "2026-12-05T15:37:33+00:00",
-          "summary": "Investigation found Karen Booth made serious clinical errors and performed operations beyond her abilities, BBC reports A heart surgeon linked to the deaths of seven patients at a hospital has reportedly been dismissed by her NHS trust.",
+          "author": "Anna Betts",
+          "published": "2026-12-05T18:58:52+00:00",
+          "summary": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancy Health officials in Indiana have reported the state’s first measles-related death connected to an ongoing outbreak there.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 37
+          "words": 33
         },
         {
           "id": "2413c226ebb8",
