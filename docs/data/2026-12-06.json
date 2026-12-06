@@ -5,7 +5,7 @@
     "date": "2026-12-06",
     "date_long": "Sunday, 6 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-06T05:49+05:30",
+    "generated_at": "2026-12-06T21:20+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -25,7 +25,7 @@
     "keywords": [
       {
         "term": "health",
-        "count": 12
+        "count": 9
       },
       {
         "term": "cancer",
@@ -33,10 +33,6 @@
       },
       {
         "term": "patients",
-        "count": 8
-      },
-      {
-        "term": "treatment",
         "count": 7
       },
       {
@@ -44,32 +40,36 @@
         "count": 7
       },
       {
+        "term": "treatment",
+        "count": 6
+      },
+      {
         "term": "people",
         "count": 5
       },
       {
-        "term": "medicine",
-        "count": 5
+        "term": "world",
+        "count": 4
       },
       {
-        "term": "brain",
-        "count": 5
+        "term": "primary",
+        "count": 4
       },
       {
         "term": "published online",
         "count": 3
       },
       {
-        "term": "system lymphoma",
-        "count": 3
+        "term": "nature medicine",
+        "count": 2
       },
       {
-        "term": "primary central",
-        "count": 3
+        "term": "medicine published",
+        "count": 2
       },
       {
-        "term": "nervous system",
-        "count": 3
+        "term": "online december",
+        "count": 2
       }
     ],
     "markets": [
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "43,250.00",
-        "change_pct": -4.05,
+        "display": "46,563.00",
+        "change_pct": 9.79,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,336.32",
-        "change_pct": -5.48,
+        "display": "1,436.83",
+        "change_pct": 11.0,
         "source": "CoinGecko"
       }
     ]
@@ -287,42 +287,42 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "37f4fb655184",
-          "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+          "id": "6c8d8f380d5e",
+          "title": "One in five cancers may share the same hidden weakness",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-05T17:50:11+00:00",
-          "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis.",
+          "published": "2026-12-06T12:31:54+00:00",
+          "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 40
         },
         {
-          "id": "db7615077324",
-          "title": "Scientists discover a hidden backup power system inside the heart",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+          "id": "ed2d73e737cc",
+          "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-05T06:02:48+00:00",
-          "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energy supply flowing when it needs it most.",
+          "published": "2026-12-05T23:50:41+00:00",
+          "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 41
+          "words": 45
         },
         {
-          "id": "7ac549db0765",
-          "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+          "id": "db6630f1deb5",
+          "title": "Scientists discover a hidden world of microbial activity on your skin",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-04T18:28:02+00:00",
-          "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia.",
+          "published": "2026-12-05T23:42:20+00:00",
+          "summary": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds.",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -357,6 +357,20 @@
           "words": 34
         },
         {
+          "id": "f90905db25bd",
+          "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+          "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+          "source": "Fierce Biotech",
+          "section": "medicine",
+          "author": "Patrick McGuire",
+          "published": null,
+          "summary": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
           "id": "994037f8ecc1",
           "title": "'The Top Line': What went down at London Life Sciences Week?",
           "url": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
@@ -369,20 +383,6 @@
           "license": "",
           "license_url": "",
           "words": 27
-        },
-        {
-          "id": "82bc0f511b1e",
-          "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
-          "url": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
-          "source": "Fierce Biotech",
-          "section": "medicine",
-          "author": "Michael Gibney",
-          "published": null,
-          "summary": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
         }
       ]
     },
@@ -616,46 +616,74 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "2f44a1fac016",
-          "title": "Finite element analysis of simultaneous maxillary molar distalization using a novel palatal temporary anchorage device-supported appliance",
-          "url": "https://www.nature.com/articles/s41598-026-83253-4",
-          "source": "Nature – Medical Research",
+          "id": "649d5b621460",
+          "title": "Employer Group Releases New Toolkit to Strengthen PBM Contracts",
+          "url": "https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/",
+          "source": "MedCity News",
           "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-05T00:00:00+00:00",
-          "summary": "",
+          "author": "Marissa Plescia",
+          "published": "2026-12-06T15:43:00+00:00",
+          "summary": "The National Alliance of Healthcare Purchaser Coalitions released a toolkit to help employers evaluate PBMs and demand transparency.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 18
         },
         {
-          "id": "ed9e34110ef1",
-          "title": "The association between regular winter swimming and morphometric characteristics of retinal microcirculation – a prospective controlled study",
-          "url": "https://www.nature.com/articles/s41598-026-78708-7",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-05T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "f3679d18c94c",
-          "title": "Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer",
-          "url": "https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/",
+          "id": "be431cef0d84",
+          "title": "CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug",
+          "url": "https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/",
           "source": "MedCity News",
           "section": "medical-trends",
           "author": "Frank Vinluan",
-          "published": "2026-12-04T20:18:01+00:00",
-          "summary": "Ono Pharmaceutical’s BTK inhibitor Velexbru may now be used as a second-line treatment for primary central nervous system lymphoma (PCNSL). Regulatory approval of the drug gives Ono its third product for the U.S. market, joining two from its 2024 acquisition of Deciphera Pharmaceuticals.",
+          "published": "2026-12-06T15:11:28+00:00",
+          "summary": "Cancer drug developer CatalYm plans multiple mid-stage studies for its cachexia drug candidate, visugromab. The antibody is designed to neutralize GDF-15, a protein that suppresses the immune system and drives the severe weight loss characteristic of cachexia.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 43
+          "words": 37
+        },
+        {
+          "id": "b02f5fb666f4",
+          "title": "The AI Era Calls for New Leadership Competencies",
+          "url": "https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Dr. Priya E. Mammen",
+          "published": "2026-12-06T14:44:00+00:00",
+          "summary": "AI will give leaders access to more information and answers than any generation before them. That makes the capacity to question those answers – not merely generate them – a core leadership competency.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "a9ce959bf021",
+          "title": "Conditional utility of LLM-generated data augmentation for binary sentiment classification across multiple languages",
+          "url": "https://www.nature.com/articles/s41598-026-83420-7",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-06T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "bc9b97374556",
+          "title": "Formulation and exploration of physicomechanical and biological properties of a dual-molecular-weight hyaluronic acid-based periodontal wound dressing",
+          "url": "https://www.nature.com/articles/s41598-026-81822-1",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-06T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
         },
         {
           "id": "f2d73cd51587",
@@ -666,34 +694,6 @@
           "author": "Meghana Keshavan",
           "published": "2026-12-04T17:17:37+00:00",
           "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "031fa2c41823",
-          "title": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support",
-          "url": "https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Marissa Plescia",
-          "published": "2026-12-04T16:17:48+00:00",
-          "summary": "The Series B round was led by Questa Capital, with participation from New Markets Venture Partners, Frist Cressey Ventures, Define Ventures and Frank Williams.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "87d080744cc0",
-          "title": "Access, Coverage, and Patient Experience: Telehealth Predictions for 2027",
-          "url": "https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Amber Gill",
-          "published": "2026-12-04T14:38:00+00:00",
-          "summary": "In order to stay on pace with that predicted growth, here are four things that will likely be emphasized in 2027",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -770,18 +770,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "09255cb206bd",
-          "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
+          "id": "33c4f059b1c2",
+          "title": "‘I was hallucinating. I’d live on antibiotics’: the awful reality of tonsillitis",
+          "url": "https://www.theguardian.com/society/2026/dec/06/awful-reality-of-tonsillitis",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Anna Betts",
-          "published": "2026-12-05T18:58:52+00:00",
-          "summary": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancy Health officials in Indiana have reported the state’s first measles-related death connected to an ongoing outbreak there.",
+          "author": "Emily Retter",
+          "published": "2026-12-06T14:00:58+00:00",
+          "summary": "Often dismissed as a minor childhood ailment, tonsillitis can easily land you in hospital.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 33
+          "words": 14
+        },
+        {
+          "id": "45f509826b5a",
+          "title": "After being stalked, Gemma lived in constant fear. Treatment began with strategies to manage her panic attacks | The Modern Mind",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/trauma-survivor-ptsd-anxiety-mental-health-emdr-therapy",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Ahona Guha",
+          "published": "2026-12-06T14:00:56+00:00",
+          "summary": "Most people with trauma histories try to avoid situations that cause anxiety.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "937ae7681ca2",
+          "title": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Rhitu Chatterjee",
+          "published": "2026-12-06T13:43:00+00:00",
+          "summary": "The advice people with eating disorders may get from AI chatbots could make their conditions worse.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "27f6a59fc8d2",
+          "title": "Mortality gap between Black and white Americans has narrowed, research shows",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Ayesha Rascoe",
+          "published": "2026-12-06T13:35:47+00:00",
+          "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has narrowed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
         },
         {
           "id": "2413c226ebb8",
@@ -812,34 +854,6 @@
           "words": 23
         },
         {
-          "id": "0d6594575a29",
-          "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Will Stone",
-          "published": "2026-12-05T10:00:00+00:00",
-          "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
-          "id": "304a5f6a9c6b",
-          "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Selena Simmons-Duffin",
-          "published": "2026-12-05T10:00:00+00:00",
-          "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
           "id": "d0d3806690da",
           "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
           "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
@@ -866,20 +880,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "f7363374a2f4",
-          "title": "A Billionaire and a Senator Propose Ideas To Fix US Healthcare",
-          "url": "https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-04T10:00:00+00:00",
-          "summary": "Many Americans feel that the U.S. healthcare system is broken. How to fix it?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
         }
       ]
     }
