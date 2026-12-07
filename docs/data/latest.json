@@ -2,16 +2,16 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-06",
-    "date_long": "Sunday, 6 December 2026",
+    "date": "2026-12-07",
+    "date_long": "Monday, 7 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-06T21:20+05:30",
+    "generated_at": "2026-12-07T05:56+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 50,
     "reading_minutes": 9,
-    "source_count": 27,
+    "source_count": 26,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
@@ -25,34 +25,34 @@
     "keywords": [
       {
         "term": "health",
-        "count": 9
+        "count": 11
       },
       {
         "term": "cancer",
-        "count": 9
-      },
-      {
-        "term": "patients",
-        "count": 7
+        "count": 10
       },
       {
         "term": "disease",
         "count": 7
       },
       {
-        "term": "treatment",
+        "term": "patients",
         "count": 6
       },
       {
-        "term": "people",
+        "term": "treatment",
         "count": 5
       },
       {
-        "term": "world",
+        "term": "beyond",
         "count": 4
       },
       {
-        "term": "primary",
+        "term": "people",
+        "count": 4
+      },
+      {
+        "term": "national",
         "count": 4
       },
       {
@@ -104,31 +104,31 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "46,563.00",
-        "change_pct": 9.79,
+        "display": "46,587.00",
+        "change_pct": 7.96,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,436.83",
-        "change_pct": 11.0,
+        "display": "1,433.71",
+        "change_pct": 7.21,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Vertical thinking",
+    "term": "Differential diagnosis",
     "pos": "noun",
-    "domain": "Cognition",
-    "definition": "Sequential, depth-first reasoning in which each inference is justified by the last - the discipline behind a rigorous differential diagnosis - as opposed to lateral thinking, which sidesteps to new frames.",
-    "example": "Working vertically from raised troponin to mechanism, she ruled out each alternative before widening the search.",
+    "domain": "Clinical reasoning",
+    "definition": "A ranked list of the conditions that could explain a patient's findings, narrowed by history, examination and tests.",
+    "example": "Chest pain has a differential that runs from reflux to pulmonary embolism.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 6",
-    "definition": "edit · refresh · view Word of the day for December 6 shamash n (Judaism) A sexton or warden of a synagogue. (by extension) An attendant; specifically, an official of a beth din (“rabbinical court which regulates certain parts of…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261206000000/en",
+    "word": "Word of the day for December 7",
+    "definition": "edit · refresh · view Word of the day for December 7 archisynagogue n (Judaism, obsolete except historical) The head of a synagogue, generally a layperson, who was responsible for various administrative matters such as selecting people to fulfil roles…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261207000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -140,60 +140,32 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "abf76e5e5d12",
-          "title": "[Comment] Offline: Why the Ottawa Charter still matters",
-          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02443-8/fulltext?rss=yes",
-          "source": "The Lancet",
-          "section": "vertical-thinking",
-          "author": "Richard Horton",
-          "published": "2026-12-05T00:00:00+00:00",
-          "summary": "Who remembers the Ottawa Charter today? Written at the first International Conference on Health Promotion on Nov 21, 1986, the Charter sought to describe how to achieve the goal of Health for All—the inspirational outcome of the Declaration of Alma-Ata, published in 1978.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "f8bdd821eb32",
-          "title": "[World Report] New tuberculosis vaccines: preparations and pitfalls",
-          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02446-3/fulltext?rss=yes",
-          "source": "The Lancet",
-          "section": "vertical-thinking",
-          "author": "Kat Lay",
-          "published": "2026-12-05T00:00:00+00:00",
-          "summary": "Clinical studies are under way for several promising new tuberculosis vaccines but getting them to the people who most need them will not be easy. Kat Lay reports.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "0c8962c2da36",
-          "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-          "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Isabella Cueto",
-          "published": "2026-12-04T19:34:27+00:00",
-          "summary": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "a489a57c37bd",
-          "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-          "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+          "id": "cbc54fe6daf7",
+          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+          "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
           "author": "Associated Press",
-          "published": "2026-12-04T18:59:07+00:00",
-          "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
+          "published": "2026-12-06T18:46:57+00:00",
+          "summary": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 19
+        },
+        {
+          "id": "6df35e0c1b6c",
+          "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+          "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Associated Press",
+          "published": "2026-12-06T18:39:07+00:00",
+          "summary": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
         },
         {
           "id": "d12dc2060ff6",
@@ -250,6 +222,34 @@
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "words": 177
+        },
+        {
+          "id": "4519fc256c86",
+          "title": "[Editorial] Sexual and reproductive health: beyond the headlines",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02353-6/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "The Lancet",
+          "published": "2026-11-24T23:30:01+00:00",
+          "summary": "Media reporting on the latest findings from the National Surveys of Sexual Attitudes and Lifestyles (Natsal-4), published today in The Lancet, is likely to focus on one trend: people in Britain, especially young people, are having less sex than they were a decade ago.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "92af10082625",
+          "title": "[Comment] Population surveys reveal generational changes in sexual and reproductive health",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02340-8/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Allison Carter, Rebecca Guy, Erin Ogilvie, Nicola Low",
+          "published": "2026-11-24T23:30:01+00:00",
+          "summary": "Sexual lifestyles and reproductive behaviours are influenced by personal, social, cultural, economic, and political environments.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
         },
         {
           "id": "7e916861193f",
@@ -420,18 +420,18 @@
           "words": 29
         },
         {
-          "id": "bbedc402865e",
-          "title": "New consensus establishes perioperative standards for gouty arthritis surgery",
-          "url": "https://www.news-medical.net/news/20261204/New-consensus-establishes-perioperative-standards-for-gouty-arthritis-surgery.aspx",
+          "id": "f9730d08aee8",
+          "title": "Specialized surgery transforms stage 4 colorectal cancer into manageable disease",
+          "url": "https://www.news-medical.net/news/20261204/Specialized-surgery-transforms-stage-4-colorectal-cancer-into-manageable-disease.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-04T19:06:20+00:00",
-          "summary": "Gouty arthritis is the most common form of inflammatory arthritis. It is driven by hyperuricemia (HUA), in which elevated serum urate promotes the deposition of monosodium urate (MSU) crystals in joints and surrounding tissues, causing severe pain, erythema, and swelling.",
+          "published": "2026-12-05T01:59:00+00:00",
+          "summary": "When Jyoti Joseph looks back on the summer of 2024, she sees patterns of threes.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
+          "words": 15
         },
         {
           "id": "5097fd0f9808",
@@ -686,18 +686,18 @@
           "words": 0
         },
         {
-          "id": "f2d73cd51587",
-          "title": "STAT+: FDA approves first drug for CNS lymphoma",
-          "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
-          "source": "STAT",
+          "id": "1d868a34c973",
+          "title": "Enhancing academic peer review through AI-human hybrid workflows",
+          "url": "https://www.nature.com/articles/s41746-026-03489-2",
+          "source": "Nature – Medical Research",
           "section": "medical-trends",
-          "author": "Meghana Keshavan",
-          "published": "2026-12-04T17:17:37+00:00",
-          "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
+          "author": "",
+          "published": "2026-12-06T00:00:00+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 0
         },
         {
           "id": "a6ce6c799899",
@@ -770,6 +770,62 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "3eee69243a08",
+          "title": "NI Children's Hospice to get £600,000 annual funding boost",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkg10km3m6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-07T00:04:43+00:00",
+          "summary": "Northern Ireland Children's Hospice is to receive an extra £603,000 a year in public funding, Health Minister Robbie Butler has announced.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "e7bdb65aa23d",
+          "title": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+          "url": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
+          "published": "2026-12-06T23:03:16+00:00",
+          "summary": "Despite historic gains for Arab-led parties, almost all Jewish parties have refused to see them as potential partners.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "b86bf90a3bdb",
+          "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+          "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Andrew Gregory Health editor",
+          "published": "2026-12-06T22:30:06+00:00",
+          "summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "0c75a2ff7cd7",
+          "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+          "url": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-06T21:45:07+00:00",
+          "summary": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
           "id": "33c4f059b1c2",
           "title": "‘I was hallucinating. I’d live on antibiotics’: the awful reality of tonsillitis",
           "url": "https://www.theguardian.com/society/2026/dec/06/awful-reality-of-tonsillitis",
@@ -782,20 +838,6 @@
           "license": "",
           "license_url": "",
           "words": 14
-        },
-        {
-          "id": "45f509826b5a",
-          "title": "After being stalked, Gemma lived in constant fear. Treatment began with strategies to manage her panic attacks | The Modern Mind",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/07/trauma-survivor-ptsd-anxiety-mental-health-emdr-therapy",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Ahona Guha",
-          "published": "2026-12-06T14:00:56+00:00",
-          "summary": "Most people with trauma histories try to avoid situations that cause anxiety.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 12
         },
         {
           "id": "937ae7681ca2",
@@ -826,20 +868,6 @@
           "words": 29
         },
         {
-          "id": "2413c226ebb8",
-          "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
-          "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Mireille Rebeiz, Director of Dickinson Program in New Zealand, Dickinson College; University of Otago",
-          "published": "2026-12-05T12:32:36+00:00",
-          "summary": "An investigation into violence by Hezbollah and Israel found reasonable grounds to believe war crimes had taken place.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
           "id": "edafb4b53654",
           "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
           "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
@@ -852,34 +880,6 @@
           "license": "",
           "license_url": "",
           "words": 23
-        },
-        {
-          "id": "d0d3806690da",
-          "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-05T08:53:14+00:00",
-          "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "738193a3c8d8",
-          "title": "I planned to travel and run a marathon - then bowel disease left me fighting for my life",
-          "url": "https://www.bbc.co.uk/news/articles/c6205g33g5w7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-05T07:19:53+00:00",
-          "summary": "Megan Turnpenney was left needing the toilet up to 30 times a day as she battled the condition.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         }
       ]
     }
@@ -1003,13 +1003,6 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "full_text": true
-    },
-    {
-      "name": "STAT",
-      "site": "https://www.statnews.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
     },
     {
       "name": "STAT – Research",
