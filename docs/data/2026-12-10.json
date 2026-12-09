@@ -1,0 +1,1043 @@
+{
+  "edition": {
+    "name": "The Daily Differential",
+    "tagline": "Think deep. Diagnose wide.",
+    "date": "2026-12-10",
+    "date_long": "Thursday, 10 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-10T02:56+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 47,
+    "reading_minutes": 8,
+    "source_count": 26,
+    "full_text_count": 2,
+    "per_section": {
+      "vertical-thinking": 10,
+      "medicine": 5,
+      "surgery": 6,
+      "gastroenterology": 8,
+      "medical-trends": 8,
+      "lectures": 2,
+      "related-articles": 8
+    },
+    "keywords": [
+      {
+        "term": "cancer",
+        "count": 12
+      },
+      {
+        "term": "health",
+        "count": 11
+      },
+      {
+        "term": "disease",
+        "count": 7
+      },
+      {
+        "term": "care",
+        "count": 5
+      },
+      {
+        "term": "patients",
+        "count": 4
+      },
+      {
+        "term": "rare",
+        "count": 4
+      },
+      {
+        "term": "clinical",
+        "count": 4
+      },
+      {
+        "term": "drug",
+        "count": 4
+      },
+      {
+        "term": "published online",
+        "count": 3
+      },
+      {
+        "term": "online december",
+        "count": 3
+      },
+      {
+        "term": "trial nature",
+        "count": 2
+      },
+      {
+        "term": "nature medicine",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9191",
+        "change_pct": -0.31,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7664",
+        "change_pct": -0.43,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.50",
+        "change_pct": -0.04,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.19",
+        "change_pct": 0.33,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "50,171.00",
+        "change_pct": 5.69,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,507.49",
+        "change_pct": 5.18,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Liquid biopsy",
+    "pos": "noun",
+    "domain": "Oncology",
+    "definition": "A blood test that detects tumour-derived DNA or cells, enabling cancer screening and monitoring without surgical tissue sampling.",
+    "source": "The Daily Differential glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 9",
+    "definition": "edit · refresh · view Word of the day for December 9 gelt n (originally UK, especially thieves' cant and Polari, now slang, uncountable) Money; (countable, rare) an amount of money. (historical, uncountable) Pay, salary; specifically, the pay of a…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261209000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "vertical-thinking",
+      "title": "Vertical Thinking in Medical Science",
+      "kicker": "Depth Over Breadth",
+      "articles": [
+        {
+          "id": "7a8f683b5127",
+          "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
+          "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "John Wilkerson",
+          "published": "2026-12-09T19:06:21+00:00",
+          "summary": "Two top Democrats are building the case for Medicare for All as they prepare to take power.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "c2292e4d74e3",
+          "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+          "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Elizabeth Cooney",
+          "published": "2026-12-09T16:00:00+00:00",
+          "summary": "Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "be331cff848e",
+          "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2− early breast cancer: the phase 2 RIBOLARIS trial",
+          "url": "https://www.nature.com/articles/s41591-026-04804-w",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Olivier Arsène",
+          "published": "2026-12-09T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 09 December 2026; doi:10.1038/s41591-026-04804-w In a prespecified interim analysis of the phase 2 RIBOLARIS trial, 6 months of neoadjuvant ribociclib plus endocrine therapy induced substantial molecular and pathological downstaging, enabling 51.8% of evaluable patients to omit adjuvant chemotherapy based on post-treatment…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "20027a10ce37",
+          "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+          "url": "https://www.nature.com/articles/s41591-026-04765-0",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Tien Yin Wong",
+          "published": "2026-12-09T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 09 December 2026; doi:10.1038/s41591-026-04765-0 In a randomized physician-assistance trial, a newly developed large language model for rare-disease diagnosis strongly improved physicians’ diagnostic accuracy compared to the use of internet search alone.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "24932d0856c2",
+          "title": "Clinical and genetic characterization of primary ciliary dyskinesia in a Chinese cohort: An observational cohort study",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005041",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Shanshan Xie",
+          "published": "2026-12-08T14:00:00+00:00",
+          "summary": "by Chunxiao Huo, Yuan Jiang, Ting Luo, Siwei Yang, Junhua Xia, Huixian Li, Feng Yang, Lei Wu, Xiaofen Tao, Zhimin Chen, Youhang Zhou, Lingshu Jia, Weize Xu, Lanfang Tang, Zhigang Liu, Tianhua Zhou, Shanshan Xie Background Primary ciliary dyskinesia (PCD) is a rare inherited disorder…",
+          "full_html": "<p>by Chunxiao Huo, Yuan Jiang, Ting Luo, Siwei Yang, Junhua Xia, Huixian Li, Feng Yang, Lei Wu, Xiaofen Tao, Zhimin Chen, Youhang Zhou, Lingshu Jia, Weize Xu, Lanfang Tang, Zhigang Liu, Tianhua Zhou, Shanshan Xie</p>\nBackground <p>Primary ciliary dyskinesia (PCD) is a rare inherited disorder of motile cilia with marked clinical and genetic heterogeneity. Chinese populations remain underrepresented in PCD cohorts, limiting understanding of population-specific variant spectra and genotype-phenotype associations within the global spectrum of PCD. This study aimed to delineate the clinical and genetic spectrum of PCD in a Chinese referral cohort.</p> Methods and findings <p>We performed a comprehensive clinical, ultrastructural, functional, and genetic analysis of individuals evaluated for clinically suspected PCD in a tertiary referral center in China over 47 months, from February 2022 to December 2025. Diagnostic classification followed the 2025 European Respiratory Society (ERS)/American Thoracic Society (ATS) PCD guidelines and integrated transmission electron microscopy (TEM), high-speed video microscopy analysis (HSVM), and whole-exome sequencing (WES) to assess genotype-phenotype relationships. Among 651 individuals evaluated, 155 met guideline-based diagnostic classifications, including 130 with confirmed PCD, 19 classified as PCD highly likely, and 6 as suspected PCD. An additional 37 patients with high clinical and/or genetic suspicion were categorized as probable PCD, highlighting diagnostic gray zones in clinical practice. Confirmed PCD patients exhibited nearly universal respiratory disease and frequent extrapulmonary involvement, including situs inversus (39.84%) and hearing impairment (39.32%). Fetal ventriculomegaly (45.45%) and maternal miscarriage (27.17%) were recorded among patients with available data. Genetic analysis identified 160 rare variants across 26 PCD-associated genes, including 64 previously unreported variants, with differences in the distribution of affected genes relative to international cohorts. Exploratory genotype-phenotype analyses suggested potential associations between specific genes and laterality defects, airway disease severity, otologic involvement, and neurodevelopmental abnormalities. Ultrastructural and functional analyses showed relationships between genetic categories, ciliary structure, and motility patterns, while also identifying gene-specific exceptions that support the need for integrated diagnostic assessment rather than reliance on TEM alone. This study has several limitations, including its single-center observational design, incomplete data for some variables, and small genotype-defined subgroups, highlighting the need for validation in larger, multicenter studies.</p> Conclusions <p>This Chinese referral cohort expands the documented clinical and genetic spectrum of PCD and highlights diagnostic gray zones under current diagnostic frameworks. The findings support integrated clinical, genetic, ultrastructural, and functional assessment, while the exploratory genotype-phenotype associations and prenatal and reproductive observations require validation in larger, prospective, and multicenter studies.</p>",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 402
+        },
+        {
+          "id": "e365f8620aeb",
+          "title": "A targeted bispecific TGFBR2 antagonist antibody demonstrates cell selectivity and enhanced potency on human fibroblasts",
+          "url": "https://elifesciences.org/articles/112654",
+          "source": "eLife – Medicine",
+          "section": "vertical-thinking",
+          "author": "yang@surrozen.com (Yorick Post)",
+          "published": "2026-12-03T00:00:00+00:00",
+          "summary": "Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis.",
+          "full_html": "Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis. Although blocking TGFβ signaling has great therapeutic potential for cancer and fibrotic diseases such as idiopathic pulmonary fibrosis (IPF), preclinical and clinical studies revealed that non-specific alteration of the pathway can have severe adverse consequences; therefore, inhibiting TGFβ signaling in a cell-type-specific manner may avoid systemic toxic effects while preserving potential therapeutic effects. The parasitic helminth <i>Heligmosomoides polygyrus</i> has evolved cell-type-targeted modulators of TGFβ signaling. With insights from the development of other targeted signaling modulators and using the worm proteins as a guide, we sought to develop a human-fibroblast-targeted TGFBR2 antagonist. Here, we report mechanistic insights into the targeted worm TGFBR2 antagonist TGM6 and fusion proteins containing the TGM6 targeting domains. We created a bispecific antibody TGFBR2 antagonist that binds PDGFRA as a targeting receptor and demonstrates cell selectivity and enhanced potency in fibroblasts. Our findings suggest a viable path for developing targeted TGFβ signaling antagonists as therapeutics for cancer and tissue fibrosis.",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 177
+        },
+        {
+          "id": "4519fc256c86",
+          "title": "[Editorial] Sexual and reproductive health: beyond the headlines",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02353-6/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "The Lancet",
+          "published": "2026-11-24T23:30:01+00:00",
+          "summary": "Media reporting on the latest findings from the National Surveys of Sexual Attitudes and Lifestyles (Natsal-4), published today in The Lancet, is likely to focus on one trend: people in Britain, especially young people, are having less sex than they were a decade ago.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "92af10082625",
+          "title": "[Comment] Population surveys reveal generational changes in sexual and reproductive health",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02340-8/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Allison Carter, Rebecca Guy, Erin Ogilvie, Nicola Low",
+          "published": "2026-11-24T23:30:01+00:00",
+          "summary": "Sexual lifestyles and reproductive behaviours are influenced by personal, social, cultural, economic, and political environments.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "7e916861193f",
+          "title": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2602919?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Dinis Reis Miranda Xavier Moors Samir Ali Iscander M. Maissan Hans L. van Schuppen Lars Mommers Ellen E.M. Weelink Robert-Jan Houmes Fabian O. Kooij Marijn Tacken Manfred J. Hirner Mark van Vledder Patrick R. Schober Cor Slagt Lieneke Venema Christiaan Meuwese Annemarie Engstrom Merijn Kant Sakir Akin Joris van der Heijden Walter M. van den Bergh Judith M.D. van den Brule Erik Scholten Carlos V. Elzo Kraemer Luuk Otterspoor Laurien van Koppenhagen Jesse de Metz Thijs S.R. Delnoij Jeroen J.H. Bunge Paul Wijnandts Rohit M. Oemrawsingh Gabe Bleeker Dirk W. Donker Bas W.J. Bens Robert-Jan M. van Geuns Ineke van de Pol Jose M. Montero-Cabezas Leon Montenij Marijn Kuipers Bas van den Bogaard Roberto Lorusso Robert van Thiel Jose P.S. Henriques Stefan Verstraeten Tim Jansen Adriaan O. Kraaijeveld Maurits H. Renes Krischan D. Sjauw Jeroen A. Janson Ingeborg Harks Henrik Endeman Marcel C.G. van de Poll Dwight Dumay Sanne E. Hoeks Esther van Lieshout Dennis Den Hartog and Diederik Gommers",
+          "published": "2026-11-07T04:45:40+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2189-2200, December 3, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "c0ac9090368c",
+          "title": "Short or Long Antibiotic Regimens in Orthopedics",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2506756?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Martin McNally Maria Dudareva Michelle Kümin Werner Vach Claire L. Scarborough Matthew J. Cichero Ricardo Sousa Jamie Ferguson David A. Stubbs Bridget L. Atkins Alex J. Ramsden Bernadette C. Young Andre D. Carvalho Adrian R. Kendal Abtin Alvand Antony J.R. Palmer Con L. Loizou Ben Kendrick Adrian H. Taylor Amirul Islam Michael J. Riste Anand Pillai Sunil K. Sharma Jonathan Folb Neal Jacobs Simon C. Ellis Aaron B.Y. Ng Daniel Perez-Prieto Irene K. Sigmund Reinhard Windhager Alexis D. Iliadis Andrew J.F. Bing Henry Wynn Jones John Williams Ben J. Ollivere Volker Alt Simon Warren Neil E. Jenkins Andreas Leithner Harriet C. Hughes Steve A. Jones O. Martin Williams and Matthew Scarborough",
+          "published": "2026-09-16T09:00:00+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2201-2212, December 3, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "title": "Medicine & Therapeutics",
+      "kicker": "The Clinic",
+      "articles": [
+        {
+          "id": "bae942c11c57",
+          "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-09T12:10:03+00:00",
+          "summary": "Teenagers who frequently eat salty snacks may face a substantially higher risk of developing inflammatory bowel disease in young adulthood. Meanwhile, diets rich in fruit and fish during certain stages of childhood and adolescence were linked to a dramatically lower risk of Crohn’s disease.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "3102ac83ceca",
+          "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-09T09:46:59+00:00",
+          "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "66823e7d4a80",
+          "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-09T04:48:25+00:00",
+          "summary": "A clinical trial found that chewable fish oil supplements delivered 25% greater overall omega-3 absorption and 50% higher peak blood levels than conventional soft-gel capsules. The findings suggest that a simple change in supplement format could help the body absorb omega-3s faster and more efficiently.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "a5df1120c738",
+          "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-12-03T16:11:03+00:00",
+          "summary": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "fb666164e8ac",
+          "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-11-23T18:25:08+00:00",
+          "summary": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 34
+        }
+      ]
+    },
+    {
+      "id": "surgery",
+      "title": "Surgery & Operative Innovation",
+      "kicker": "The Theatre",
+      "articles": [
+        {
+          "id": "e448f3900ca0",
+          "title": "AI spots cancer in tissue frozen during surgery in hospital tests",
+          "url": "https://medicalxpress.com/news/2026-12-ai-cancer-tissue-frozen-surgery.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-09T21:20:04+00:00",
+          "summary": "During surgery, pathologists often have only a few minutes to examine tissue samples and guide surgeons on whether a tumor has been completely removed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "f2c92b4fc169",
+          "title": "Earlier diagnosis drives decline in Crohn's disease surgery rates",
+          "url": "https://www.news-medical.net/news/20261209/Earlier-diagnosis-drives-decline-in-Crohns-disease-surgery-rates.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-09T14:21:03+00:00",
+          "summary": "Surgical rates for Crohn's disease have declined, but contributing factors remain unclear, particularly in China.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "20e1ce854a3b",
+          "title": "Who controls what AI learns from surgery? Surgeons call for shared oversight",
+          "url": "https://medicalxpress.com/news/2026-12-ai-surgery-surgeons-oversight.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-09T13:00:03+00:00",
+          "summary": "When artificial intelligence (AI) learns from surgical videos and patient outcomes, who controls the knowledge it produces?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "8c67ab692ea9",
+          "title": "Disrupting glucose metabolism offers new targets against aggressive bone cancer",
+          "url": "https://www.news-medical.net/news/20261208/Disrupting-glucose-metabolism-offers-new-targets-against-aggressive-bone-cancer.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-09T02:57:00+00:00",
+          "summary": "Disrupting the way osteosarcoma cells process sugar could create new opportunities to tackle tumor growth, lung metastasis and chemotherapy resistance.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "86011ad521e0",
+          "title": "Microbiota may offer new insights into bladder cancer detection and treatment",
+          "url": "https://www.news-medical.net/news/20261208/Microbiota-may-offer-new-insights-into-bladder-cancer-detection-and-treatment.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-09T02:44:00+00:00",
+          "summary": "Microorganisms living in the gut, urinary tract and bladder tumors could offer new clues to how bladder cancer develops and responds to treatment.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "b40ad7147a4f",
+          "title": "Weight loss and related health benefits can last a decade after bariatric surgery",
+          "url": "https://medicalxpress.com/news/2026-12-weight-loss-health-benefits-decade.html",
+          "source": "Medical Xpress – Surgery (Breaking)",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-08T13:31:18+00:00",
+          "summary": "The extra weight on a person with obesity increases the burden of several comorbidities, including heart disease, type 2 diabetes, high blood pressure and even certain types of cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        }
+      ]
+    },
+    {
+      "id": "gastroenterology",
+      "title": "Gastroenterology & Hepatology",
+      "kicker": "The Gut Instinct",
+      "articles": [
+        {
+          "id": "b259d17203b8",
+          "title": "New review links noncoding RNAs to shared mechanisms of liver injury, scarring and cancer",
+          "url": "https://www.news-medical.net/news/20261209/New-review-links-noncoding-RNAs-to-shared-mechanisms-of-liver-injury-scarring-and-cancer.aspx",
+          "source": "News-Medical – Gastroenterology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-12-09T18:25:15+00:00",
+          "summary": "A review recently published in eGastroenterology links noncoding RNAs to shared mechanisms of liver injury, scarring and cancer, while identifying barriers to clinical use.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "146fa8ab551b",
+          "title": "Liver cancer: translating basic research into transformative care",
+          "url": "https://www.nature.com/articles/s41575-026-01296-4",
+          "source": "Nature Reviews Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Jun Yu",
+          "published": "2026-12-09T00:00:00+00:00",
+          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 09 December 2026; doi:10.1038/s41575-026-01296-4 In 2026, key studies unravelled paradigm-shifting therapeutic opportunities for liver malignancies, including the identification of ATF6α as a druggable target and predictive biomarker, demonstration of the effectiveness of chimeric antigen receptor T cell therapy…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "60ed44cef1d6",
+          "title": "T cells engineered to carry a high-affinity HBV-specific T cell receptor: a potent weapon against advanced HBV-related HCC",
+          "url": "http://gut.bmj.com/cgi/content/short/76/1/1?rss=1",
+          "source": "Gut (BMJ)",
+          "section": "gastroenterology",
+          "author": "Thimme, R., Neumann-Haefelin, C.",
+          "published": "2026-12-08T07:45:52+00:00",
+          "summary": "Hepatocellular carcinoma (HCC) is the sixth most common cancer and the third most common cause of cancer-related death worldwide, and the incidence is predicted to further increase substantially within the next 20 years in all regions of the world.1 HCC surveillance in individuals at risk…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "b3253ce5505c",
+          "title": "FODMAPs and functional dyspepsia: emerging evidence but unanswered questions",
+          "url": "http://gut.bmj.com/cgi/content/short/76/1/3?rss=1",
+          "source": "Gut (BMJ)",
+          "section": "gastroenterology",
+          "author": "Black, C., Staudacher, H.",
+          "published": "2026-12-08T07:45:52+00:00",
+          "summary": "Functional dyspepsia (FD) is a common disorder of gut-brain interaction (DGBI) characterised by symptoms of epigastric pain or burning, referred to as epigastric pain syndrome, and bothersome postprandial fullness or early satiation, referred to as postprandial distress syndrome (PDS).1 Colloquially, of course, such symptoms are…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "53e7e8c51d74",
+          "title": "From Complex to Refractory: Redefining the Place of Regenerative Therapy in Perianal Fistulizing Crohn’s Disease",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07882-0/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Lucas Guillo, Jérémy Magalon, Laura Beyer-Berjot",
+          "published": "2026-12-04T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "d555b9ab66e9",
+          "title": "Management of irritable bowel syndrome",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07880-7/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Tom van Gils, Lin Chang, Magnus Simrén, Andrea S. Shin",
+          "published": "2026-12-04T00:00:00+00:00",
+          "summary": "Irritable bowel syndrome (IBS) is a common disorder of gut–brain interaction, with an estimated global prevalence of 8.9% based on Rome V criteria. Management is directed toward symptom relief and is best delivered using a personalized, multi-modal approach.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "7b797554de4b",
+          "title": "[Editorial] Guinea-Bissau HepB birth-dose vaccine trial: still unethical",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00306-7/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "The Lancet Gastroenterology & Hepatology",
+          "published": "2026-10-21T22:30:01+00:00",
+          "summary": "A controversial trial in which a birth dose of hepatitis B vaccine would be withheld from half the enrolled newborn children has been given ethical approval, according to the Center for Infectious Disease Research and Policy (CIDRAP).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "7851ad85e892",
+          "title": "[Comment] Lessons from the European LiverScreen and Chinese LiverHealth projects",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00269-4/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Laurens A van Kleef, Willem Pieter Brouwer",
+          "published": "2026-09-22T22:30:02+00:00",
+          "summary": "China bears the world's largest absolute burden of chronic liver disease, which was incompletely characterised until the LiverHealth project, with data being either retrospective, from selected populations, lacking elastography, or not using the new steatotic liver disease criteria.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        }
+      ]
+    },
+    {
+      "id": "medical-trends",
+      "title": "Emerging Medical Trends & New Vocabulary",
+      "kicker": "Frontiers & Phrases",
+      "articles": [
+        {
+          "id": "a14fbcb1a7a7",
+          "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
+          "url": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Ed Silverman",
+          "published": "2026-12-09T19:49:21+00:00",
+          "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "10f4990266cc",
+          "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+          "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Mario Aguilar",
+          "published": "2026-12-09T19:41:20+00:00",
+          "summary": "Federal and state officials acknowledged the confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "0325210f5ee9",
+          "title": "Sanofi Cuts Cancer and Neuro R&D as CEO Garijo Plots New Course for Growth",
+          "url": "https://medcitynews.com/2026/12/sanofi-patent-cliff-belen-garijo-immunology-dupixent-san-sny/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Frank Vinluan",
+          "published": "2026-12-09T19:40:15+00:00",
+          "summary": "The strategy shift leaves immunology, rare diseases, and vaccines as Sanofi’s core therapeutic areas.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "f56064ee5821",
+          "title": "Health Systems Should Bring Pharmacy into Growth Decisions Earlier",
+          "url": "https://medcitynews.com/2026/12/health-systems-should-bring-pharmacy-into-growth-decisions-earlier/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Nnamdi Njoku",
+          "published": "2026-12-09T13:32:00+00:00",
+          "summary": "Leaders who bring pharmacy into that enterprise conversation not only improve visibility across sites and measure progress against shared financial and clinical goals, they are better positioned to manage cost, safety, and supply together.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "64ac218f58b8",
+          "title": "Evolution and hotspots of virtual reality-supported medical education: a comprehensive bibliometric and visualization analysis",
+          "url": "https://www.nature.com/articles/s41746-026-03491-8",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-09T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "8569bdedccd5",
+          "title": "Adaptive gated cross-modal fusion for trimodal multi-label chest X-ray classification: a leakage-controlled evaluation",
+          "url": "https://www.nature.com/articles/s41598-026-83508-0",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-09T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "a6ce6c799899",
+          "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+          "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+          "source": "World Health Organization",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-10-10T07:49:45+00:00",
+          "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "7a2810effc06",
+          "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+          "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
+          "source": "World Health Organization",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2020-10-06T16:42:38+00:00",
+          "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        }
+      ]
+    },
+    {
+      "id": "lectures",
+      "title": "Thought-Provoking Lectures in Medical Science",
+      "kicker": "The Lecture Hall",
+      "articles": [
+        {
+          "id": "35fe57e14984",
+          "title": "How to build your support network | Raj Panjabi",
+          "url": "http://go.ted.com/rajpanjabi26",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-12-02T16:00:00+00:00",
+          "summary": "Physician Raj Panjabi knows a thing or two about navigating crises: he fled civil war as a child and, later in life, helped guide the United States’ pandemic response when he was senior director for global health security.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "ed4b299ba199",
+          "title": "How gratitude rewires your brain | Christina Costa (re-release)",
+          "url": "https://audiocollective.ted.com/",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-11-27T09:04:00+00:00",
+          "summary": "When a psychologist who studies well-being ends up with a brain tumor, what happens when she puts her own research into practice?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        }
+      ]
+    },
+    {
+      "id": "related-articles",
+      "title": "Related Articles",
+      "kicker": "Further Reading",
+      "articles": [
+        {
+          "id": "41a845bb9a5d",
+          "title": "Leading pediatric group recommends early dose of measles vaccines for infants",
+          "url": "https://www.theguardian.com/society/2026/dec/09/infant-measles-vaccine-recommendation",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Jessica Glenza",
+          "published": "2026-12-09T19:38:42+00:00",
+          "summary": "The guidance comes weeks after measles outbreaks spread across the US and ahead of holiday gatherings A leading group of pediatricians is recommending that families who plan to travel domestically or live in areas with measles outbreaks consider an early dose of measles vaccine for…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "9981fcda6086",
+          "title": "Dept of Health accepts all 106 Muckamore inquiry recommendations",
+          "url": "https://www.bbc.co.uk/news/articles/ckge3p4n1v82o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-09T18:40:09+00:00",
+          "summary": "The inquiry ran for three years and made more than 100 recommendations when it was published in June 2026",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "ce91cec5a96f",
+          "title": "Burnham holds cross-party talks on social care ahead of review",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-09T17:18:29+00:00",
+          "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "b46f06980957",
+          "title": "AI plushies: Naughty and unnecessary or a nice way of encouraging language use? A comics journalist explores the research",
+          "url": "https://theconversation.com/ai-plushies-naughty-and-unnecessary-or-a-nice-way-of-encouraging-language-use-a-comics-journalist-explores-the-research-297575",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Ying Xu, Assistant Professor of Education, Harvard Graduate School of Education",
+          "published": "2026-12-09T13:13:14+00:00",
+          "summary": "A comics journalist teams up with an education scholar to explain research showing risks and benefits of AI-enabled chatbot toys.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "412d7de837b5",
+          "title": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
+          "url": "https://kffhealthnews.org/aging/telehealth-telemedicine-older-patients-virtual-care-congress-authorization-new-old-age/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Paula Span",
+          "published": "2026-12-09T10:00:00+00:00",
+          "summary": "Federal policies on virtual medical care aren’t permanent, which can leave some users in the lurch.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "5c489b79401d",
+          "title": "Are you shopping for ACA health insurance? Tell us about your experience",
+          "url": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "NPR Staff",
+          "published": "2026-12-09T10:00:00+00:00",
+          "summary": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "a1ad91b68dcb",
+          "title": "ACA Sign-Ups Expected To Decline Again With Enrollees Encountering New Hurdles",
+          "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Julie Appleby",
+          "published": "2026-12-09T10:00:00+00:00",
+          "summary": "Those challenges, combined with another year of premium hikes, have led to projections that the number of people who opt for Affordable Care Act coverage is likely to be smaller this open enrollment season.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "cb0ea2d2012e",
+          "title": "As drug prices spiral higher, patients face sobering choices",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Sydney Lupkin",
+          "published": "2026-12-09T10:00:00+00:00",
+          "summary": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patients?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC News – Health",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "FDA – Press Announcements",
+      "site": "https://www.fda.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Gastroenterology (AGA)",
+      "site": "https://www.gastrojournal.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Gut (BMJ)",
+      "site": "https://gut.bmj.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "KFF Health News",
+      "site": "https://kffhealthnews.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "MedCity News",
+      "site": "https://medcitynews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery (Breaking)",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "NEJM",
+      "site": "https://www.nejm.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "NPR – Health",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Medicine",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Reviews Gastroenterology & Hepatology",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature – Medical Research",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "News-Medical – Gastroenterology",
+      "site": "https://www.news-medical.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "News-Medical – Surgery",
+      "site": "https://www.news-medical.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "PLOS Medicine",
+      "site": "https://journals.plos.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
+    },
+    {
+      "name": "STAT",
+      "site": "https://www.statnews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "STAT – Research",
+      "site": "https://www.statnews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "ScienceDaily – Health & Medicine",
+      "site": "https://www.sciencedaily.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TED Talks (health & science)",
+      "site": "https://www.ted.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Health",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Lancet",
+      "site": "https://www.thelancet.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Lancet Gastroenterology & Hepatology",
+      "site": "https://www.thelancet.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "World Health Organization",
+      "site": "https://www.who.int",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "eLife – Medicine",
+      "site": "https://elifesciences.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
+    }
+  ],
+  "errors": [
+    "The BMJ: 404 Client Error: Not Found for url: https://www.bmj.com/rss/recent.xml",
+    "NIH – News Releases: 404 Client Error: Not Found for url: https://www.nih.gov/news-events/news-releases/rss.xml",
+    "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
+    "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
+    "ScienceDaily – Surgery: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/surgery.xml",
+    "Fierce Biotech – Medtech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/medtech/rss/xml",
+    "BMC Surgery: feed contained no entries",
+    "ScienceDaily – Digestive Disorders: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/digestive_disorders.xml",
+    "Healthcare IT News: 403 Client Error: Forbidden for url: https://www.healthcareitnews.com/feed",
+    "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
+    "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
+    "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}
