@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-11",
-    "date_long": "Friday, 11 December 2026",
+    "date": "2026-12-12",
+    "date_long": "Saturday, 12 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-11T04:43+05:30",
+    "generated_at": "2026-12-12T05:17+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 47,
+    "total_articles": 46,
     "reading_minutes": 8,
     "source_count": 26,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 7,
+      "surgery": 6,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 1,
@@ -25,35 +25,35 @@
     "keywords": [
       {
         "term": "health",
-        "count": 11
+        "count": 13
       },
       {
         "term": "cancer",
-        "count": 11
+        "count": 12
       },
       {
         "term": "study",
         "count": 7
       },
       {
-        "term": "disease",
+        "term": "treatment",
         "count": 6
       },
       {
-        "term": "associated",
-        "count": 5
-      },
-      {
         "term": "patients",
+        "count": 6
+      },
+      {
+        "term": "disease",
         "count": 5
       },
       {
-        "term": "tissue",
-        "count": 5
+        "term": "care",
+        "count": 4
       },
       {
-        "term": "clinical",
-        "count": 5
+        "term": "states",
+        "count": 4
       },
       {
         "term": "online december",
@@ -68,7 +68,7 @@
         "count": 2
       },
       {
-        "term": "lung nodules",
+        "term": "medicine published",
         "count": 2
       }
     ],
@@ -76,58 +76,58 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9212",
-        "change_pct": 0.23,
+        "display": "0.9242",
+        "change_pct": 0.32,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7685",
-        "change_pct": 0.26,
+        "display": "0.7718",
+        "change_pct": 0.43,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.78",
-        "change_pct": 0.3,
+        "display": "92.42",
+        "change_pct": -0.39,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
         "display": "161.20",
-        "change_pct": 0.01,
+        "change_pct": 0.0,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,095.00",
-        "change_pct": -6.2,
+        "display": "46,913.00",
+        "change_pct": -0.17,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,449.57",
-        "change_pct": -3.69,
+        "display": "1,445.74",
+        "change_pct": -0.2,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Base editing",
+    "term": "Organoid",
     "pos": "noun",
-    "domain": "Gene therapy",
-    "definition": "A CRISPR-derived technique that chemically converts one DNA letter to another without cutting both strands of the double helix.",
+    "domain": "Cell biology",
+    "definition": "A miniature, simplified organ grown in the lab from stem cells that reproduces some structure and function of the real tissue.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 10",
-    "definition": "edit · refresh · view Word of the day for December 10 mamash adv (chiefly US, in Jewish contexts) Exactly, precisely, specifically. Really, truly, very.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261210000000/en",
+    "word": "Word of the day for December 11",
+    "definition": "edit · refresh · view Word of the day for December 11 latke n (chiefly in Jewish contexts) A pancake fried in oil, usually made from potatoes and sometimes also onions, traditionally served during Hanukkah.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261211000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,32 +139,88 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "632a19722498",
-          "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-          "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
-          "source": "STAT – Research",
+          "id": "53afbb20415c",
+          "title": "[Editorial] Health and science after the US midterm elections",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02505-5/fulltext?rss=yes",
+          "source": "The Lancet",
           "section": "vertical-thinking",
-          "author": "Jessica Bartlett — Boston Globe",
-          "published": "2026-12-10T22:51:21+00:00",
-          "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
+          "author": "The Lancet",
+          "published": "2026-12-12T00:00:00+00:00",
+          "summary": "The US midterm elections of November, 2026, offered a moment of hope amid a crisis in US science and health. President Trump's policies are interrupting care, aid, and research around the world.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 13
+          "words": 32
         },
         {
-          "id": "0cbfc2780abd",
-          "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-          "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
+          "id": "398d1965ccb2",
+          "title": "[Comment] Survodutide and the heart: cardiovascular safety established but MACE reduction unproven",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02309-3/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Federico Carbone, Fabrizio Montecucco",
+          "published": "2026-12-12T00:00:00+00:00",
+          "summary": "Cardiovascular outcomes trials of obesity drugs no longer ask only whether a treatment is safe.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "223af057dfe7",
+          "title": "CDC measles death tally now matches what’s been reported by states",
+          "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Elizabeth Cooney",
-          "published": "2026-12-10T19:00:00+00:00",
-          "summary": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines.",
+          "author": "Associated Press",
+          "published": "2026-12-11T19:36:43+00:00",
+          "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 24
+        },
+        {
+          "id": "e03fa90878b3",
+          "title": "CMS delays consequential rule on trans youth care",
+          "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Anil Oza and O. Rose Broderick",
+          "published": "2026-12-11T12:47:37+00:00",
+          "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "59bbe71e448e",
+          "title": "Author Correction: Immune impacts of fire smoke exposure",
+          "url": "https://www.nature.com/articles/s41591-026-04840-6",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Kari C. Nadeau",
+          "published": "2026-12-11T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04840-6 Author Correction: Immune impacts of fire smoke exposure",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "7ad0c3bb1c2b",
+          "title": "Delivering on the promise of cancer vaccines",
+          "url": "https://www.nature.com/articles/s41591-026-04827-3",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "",
+          "published": "2026-12-11T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04827-3 Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of therapeutic vaccines to other tumor types will require more data and clear communication with patients.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
         },
         {
           "id": "22216d849ef6",
@@ -181,62 +237,6 @@
           "words": 368
         },
         {
-          "id": "f78c4b194613",
-          "title": "Targeting inflammation to intercept lung precancers",
-          "url": "https://www.nature.com/articles/s41591-026-04753-4",
-          "source": "Nature Medicine",
-          "section": "vertical-thinking",
-          "author": "Guido Kroemer",
-          "published": "2026-12-10T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 10 December 2026; doi:10.1038/s41591-026-04753-4 Multi-omics tissue profiling implicates inflammatory signaling in early lung carcinogenesis, while a phase 2 trial tests IL-1β blockade in patients with high-risk lung nodules; together, the results suggest a rationale for precision interception and controlled clinical validation.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "ea114bfbd6a6",
-          "title": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results",
-          "url": "https://www.nature.com/articles/s41591-026-04780-1",
-          "source": "Nature Medicine",
-          "section": "vertical-thinking",
-          "author": "Jianjun Zhang",
-          "published": "2026-12-10T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 10 December 2026; doi:10.1038/s41591-026-04780-1 In an interim analysis of the phase 2 Can-Prevent-Lung trial, the IL-1β-neutralizing antibody canakinumab was well tolerated and altered lung nodule trajectories in 10 of 15 patients with persistent or progressive lung nodules.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
-        },
-        {
-          "id": "aa566855b9c3",
-          "title": "Coronary-Artery Bypass Grafting",
-          "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2516382?af=R&rss=currentIssue",
-          "source": "NEJM",
-          "section": "vertical-thinking",
-          "author": "Mario Gaudino and Sigrid Sandner",
-          "published": "2026-12-09T10:11:37+00:00",
-          "summary": "New England Journal of Medicine, Volume 395, Issue 23, Page 2344-2357, December 10, 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "be11b04b6055",
-          "title": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia",
-          "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2612946?af=R&rss=currentIssue",
-          "source": "NEJM",
-          "section": "vertical-thinking",
-          "author": "",
-          "published": "2026-12-09T10:11:37+00:00",
-          "summary": "New England Journal of Medicine, Volume 395, Issue 23, Page 2384-2386, December 10, 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
           "id": "e365f8620aeb",
           "title": "A targeted bispecific TGFBR2 antagonist antibody demonstrates cell selectivity and enhanced potency on human fibroblasts",
           "url": "https://elifesciences.org/articles/112654",
@@ -251,32 +251,32 @@
           "words": 177
         },
         {
-          "id": "4519fc256c86",
-          "title": "[Editorial] Sexual and reproductive health: beyond the headlines",
-          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02353-6/fulltext?rss=yes",
-          "source": "The Lancet",
+          "id": "74e71c81c9f0",
+          "title": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608323?af=R&rss=currentIssue",
+          "source": "NEJM",
           "section": "vertical-thinking",
-          "author": "The Lancet",
-          "published": "2026-11-24T23:30:01+00:00",
-          "summary": "Media reporting on the latest findings from the National Surveys of Sexual Attitudes and Lifestyles (Natsal-4), published today in The Lancet, is likely to focus on one trend: people in Britain, especially young people, are having less sex than they were a decade ago.",
+          "author": "Thomas Powles Enrique Grande Giuseppe Simone Alfonso Gómez de Liaño Marco Maruzzo Pedro Isaacsson Velho Eiji Kikuchi Toan Quang Vu Lazar Popovic Timuçin Çil Gwenaelle Gravis Robert Radkowski Luis Raúl Novelo Hernández Hernán Javier Cutuli Aristotelis Bamias Thomas Bauernhofer Michel Pavic Yoon Ji Choi Chao-Hsiang Chang Hiroshi Kitamura Jonathan E. Rosenberg Jacqui Rowbottom Svetlana Ho Ashok Gupta and Alexandra Drakakithe VOLGA Investigators*",
+          "published": "2026-10-24T02:31:02+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 23, Page 2306-2318, December 10, 2026.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 44
+          "words": 14
         },
         {
-          "id": "92af10082625",
-          "title": "[Comment] Population surveys reveal generational changes in sexual and reproductive health",
-          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02340-8/fulltext?rss=yes",
-          "source": "The Lancet",
+          "id": "62f8f00fa060",
+          "title": "Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2606924?af=R&rss=currentIssue",
+          "source": "NEJM",
           "section": "vertical-thinking",
-          "author": "Allison Carter, Rebecca Guy, Erin Ogilvie, Nicola Low",
-          "published": "2026-11-24T23:30:01+00:00",
-          "summary": "Sexual lifestyles and reproductive behaviours are influenced by personal, social, cultural, economic, and political environments.",
+          "author": "Barbara E. Stähli Frank Ruschitzka Dirk Westermann Axel Linke Norman Mangner Nicolas M. Van Mieghem Rahel Kesterke Laura Oberholzer Jürgen Rothe Constantin von zur Mühlen Tobias Zeus Won-Keun Kim Philipp Lauten Nikos Werner Christof Burgdorf Hannes Alber P. Christian Schulze Michael Joner Jonathan Michel Alessandro Candreva Philipp Jakob Michael Würdinger Julia Stehli Alexander Gotschy Christian Templin Omer Dzemali Luise Gaede Steffen Massberg Alexander Lauten Frank van der Kley Aydan Ewers Thomas Nestelberger Mohamed Abdel-Wahab Giuseppe Musumeci Sebastian Barth Michael Hansen Andreas Mügge Moritz Seiffert David M. Leistner Thomas Cuisset Steffen Schneider Adnan Kastrati Ian Ford and Markus A. Kaselthe TAVI PCI Investigators*",
+          "published": "2026-08-30T09:15:00+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 23, Page 2319-2331, December 10, 2026.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 14
         }
       ]
     },
@@ -286,46 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "da7dd7cb4290",
-          "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+          "id": "968109f28c6b",
+          "title": "Cannabis may be ruining your sleep without you even realizing it",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-10T13:07:21+00:00",
-          "summary": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy.",
+          "published": "2026-12-11T13:44:59+00:00",
+          "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 41
         },
         {
-          "id": "606cdb0b3ed7",
-          "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+          "id": "b95f0c82877b",
+          "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-10T12:43:24+00:00",
-          "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foods may help support healthier emotional and behavioral development.",
+          "published": "2026-12-11T12:32:24+00:00",
+          "summary": "Intermittent fasting completely reversed diabetes in mice, even when they continued eating a high-fat diet. University of Michigan researchers found that extended breaks between meals allowed stressed pancreatic cells to recover and improve their ability to store and release insulin.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 40
         },
         {
-          "id": "33e15be3f18c",
-          "title": "The secret to better brain stimulation may be all in the timing",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+          "id": "2d54dd9fe978",
+          "title": "A simple pill could dramatically improve recovery after a stroke",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-10T12:34:34+00:00",
-          "summary": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make treatments significantly more consistent and precise.",
+          "published": "2026-12-11T12:20:30+00:00",
+          "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 34
+          "words": 45
         },
         {
           "id": "a5df1120c738",
@@ -362,6 +362,20 @@
       "title": "Surgery & Operative Innovation",
       "kicker": "The Theatre",
       "articles": [
+        {
+          "id": "3ba69cf2814a",
+          "title": "FAPI PET outperforms contrast-enhanced CT in detecting ovarian cancer spread",
+          "url": "https://www.news-medical.net/news/20261210/FAPI-PET-outperforms-contrast-enhanced-CT-in-detecting-ovarian-cancer-spread.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-11T03:34:00+00:00",
+          "summary": "FAPI PET has significantly higher sensitivity than contrast-enhanced CT for assessing peritoneal tumor burden in ovarian cancer patients, particularly in surgically challenging regions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
         {
           "id": "6327b7bbfb5a",
           "title": "Robot holds probe steadier than human operators in optical tissue scans",
@@ -419,20 +433,6 @@
           "words": 45
         },
         {
-          "id": "1c70331792d5",
-          "title": "Study supports skipping axillary lymph node dissection in breast cancer patients with micrometastases",
-          "url": "https://www.news-medical.net/news/20261210/Study-supports-skipping-axillary-lymph-node-dissection-in-breast-cancer-patients-with-micrometastases.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-10T17:58:31+00:00",
-          "summary": "Skipping axillary lymph node dissection (ALND) in patients with breast cancer with micrometastases in the sentinel lymph nodes after neoadjuvant therapy was not associated with worse cancer outcomes compared with patients who had no evidence of nodal disease and did not undergo ALND, according to…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
           "id": "b3c46c1ac6fb",
           "title": "Some women with early-stage HER2-positive breast cancer may skip surgery if no disease is detectable after treatment",
           "url": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html",
@@ -445,20 +445,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "e448f3900ca0",
-          "title": "AI spots cancer in tissue frozen during surgery in hospital tests",
-          "url": "https://medicalxpress.com/news/2026-12-ai-cancer-tissue-frozen-surgery.html",
-          "source": "Medical Xpress – Surgery (Breaking)",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-09T21:20:04+00:00",
-          "summary": "During surgery, pathologists often have only a few minutes to examine tissue samples and guide surgeons on whether a tumor has been completely removed.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         }
       ]
     },
@@ -496,18 +482,18 @@
           "words": 45
         },
         {
-          "id": "1eebf60a20af",
-          "title": "Computer-Aided Detection (CADe) Use Is Not Associated with Endoscopist Deskilling: A 5-Year Longitudinal Cohort Study",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07881-9/fulltext?rss=yes",
+          "id": "d76f2dd76dbf",
+          "title": "Distinct Gut Viral Alterations as Biomarkers for Colorectal Cancer Diagnosis",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07883-2/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "Mario El Hayek, Yichen Wang, Zhihui Fang, Vivek Kumbhari, Michael B. Wallace",
+          "author": "Yanqiang Ding, Gang Guo, Olabisi Oluwabukola Coker, Chi Chun Wong, Liuyang Zhao, Gaixia Liu, Chuanfa Liu, Feiyu Shi, Junjun She, Jun Yu",
           "published": "2026-12-10T00:00:00+00:00",
-          "summary": "",
+          "summary": "Gut viruses are important for human health and disease, but their function in colorectal cancer (CRC) remains largely unknown due to the limited availability of reference genomes.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 27
         },
         {
           "id": "aaf012d8a576",
@@ -524,6 +510,20 @@
           "words": 33
         },
         {
+          "id": "1eebf60a20af",
+          "title": "Computer-Aided Detection (CADe) Use Is Not Associated with Endoscopist Deskilling: A 5-Year Longitudinal Cohort Study",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07881-9/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Mario El Hayek, Yichen Wang, Zhihui Fang, Vivek Kumbhari, Michael B. Wallace",
+          "published": "2026-12-10T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
           "id": "b259d17203b8",
           "title": "New review links noncoding RNAs to shared mechanisms of liver injury, scarring and cancer",
           "url": "https://www.news-medical.net/news/20261209/New-review-links-noncoding-RNAs-to-shared-mechanisms-of-liver-injury-scarring-and-cancer.aspx",
@@ -536,20 +536,6 @@
           "license": "",
           "license_url": "",
           "words": 24
-        },
-        {
-          "id": "84c565c20748",
-          "title": "Improving Confidence without Extending Training: Advantages of an Integrated Training Program in Inflammatory Bowel Disease",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07879-0/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Franklyn Wallace, Freddy Caldera, Megan Lutz, Sumona Saha, Robin Dalal, Ian Grimes",
-          "published": "2026-12-09T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "60ed44cef1d6",
@@ -587,69 +573,69 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "5b195b998f50",
-          "title": "Aetna Announces Offerings to Advance Autism Care",
-          "url": "https://medcitynews.com/2026/12/aetna-announces-offerings-to-advance-autism-care/",
+          "id": "b33acc066b7e",
+          "title": "Stellarus Launches Marketplace to Connect Health Plans to Care Solutions",
+          "url": "https://medcitynews.com/2026/12/stellarus-launches-marketplace-to-connect-health-plans-to-care-solutions/",
           "source": "MedCity News",
           "section": "medical-trends",
           "author": "Marissa Plescia",
-          "published": "2026-12-10T22:44:03+00:00",
-          "summary": "Aetna will expand autism care in 2027 through faster diagnoses and personalized support.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 13
-        },
-        {
-          "id": "cac92e923332",
-          "title": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
-          "url": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Arundhati Parmar",
-          "published": "2026-12-10T19:38:13+00:00",
-          "summary": "Medscape is launching Gray Areas as part of its clinical search AI platform to help providers navigate clinical pathways when the underlying evidence is not clear-cut.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
-        },
-        {
-          "id": "1b2a7bf0b257",
-          "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
-          "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Bob Herman",
-          "published": "2026-12-10T18:06:54+00:00",
-          "summary": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "e38659a793c7",
-          "title": "Prior Authorization Is Moving Into the Order Screen — Who Owns It There?",
-          "url": "https://medcitynews.com/2026/12/prior-authorization-is-moving-into-the-order-screen-who-owns-it-there/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Karthikeya Rekulapalli",
-          "published": "2026-12-10T14:52:00+00:00",
-          "summary": "CMS-0057-F puts the legal obligation on payers, but the working system spans three organizations.",
+          "published": "2026-12-11T23:34:04+00:00",
+          "summary": "Stellarus’ marketplace is launching with four initial partners: Delfina Care, LainaHealth, Signos and Camber.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 14
         },
         {
-          "id": "6f92cd6f2f9f",
-          "title": "Correction: Utility of Face2Gene’s DeepGestalt and D-Score applications in paediatric neurodevelopmental disorders in South Africa",
-          "url": "https://www.nature.com/articles/s41431-026-02282-9",
+          "id": "f3e6a4c50751",
+          "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+          "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Meghana Keshavan, Lei Lei Wu,and Elaine Chen",
+          "published": "2026-12-11T18:36:08+00:00",
+          "summary": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "3f5ed44ba826",
+          "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+          "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Lei Lei Wu",
+          "published": "2026-12-11T15:39:10+00:00",
+          "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "62262ed7b790",
+          "title": "The $80 Billion Epidemic of Senior Falls Requires an Urgent Legislative Cure",
+          "url": "https://medcitynews.com/2026/12/the-80-billion-epidemic-of-senior-falls-requires-an-urgent-legislative-cure/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "John Gallucci, Jr.",
+          "published": "2026-12-11T14:43:00+00:00",
+          "summary": "This commonsense legislation would expand access to preventive services, so more older Americans can live safely and independently as they age.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "02f6f2c07b2c",
+          "title": "Reclassifying assay-intrinsic HLA reactivity expands donor availability without increased short-term allograft risk",
+          "url": "https://www.nature.com/articles/s41467-026-80115-5",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
-          "published": "2026-12-10T00:00:00+00:00",
+          "published": "2026-12-11T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -657,13 +643,13 @@
           "words": 0
         },
         {
-          "id": "784cd9cef422",
-          "title": "Factors associated with person-centred nursing among nurses in Korean medicine hospitals: a cross-sectional study",
-          "url": "https://www.nature.com/articles/s41598-026-83689-8",
+          "id": "0f3b2c0f8daa",
+          "title": "Selecting innovative trial designs for COVID-19 and influenza vaccines: a policy-informed scoping review and design-selection framework",
+          "url": "https://www.nature.com/articles/s41541-026-01622-6",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
-          "published": "2026-12-10T00:00:00+00:00",
+          "published": "2026-12-11T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -727,88 +713,102 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "22f4e83a9e3c",
-          "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Quil Lawrence",
-          "published": "2026-12-10T23:03:20+00:00",
-          "summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17 billion.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "292ec7559ee6",
-          "title": "Women waiting months in Scotland for contraception appointments",
-          "url": "https://www.bbc.co.uk/news/articles/cw20x8851mpeo?at_medium=RSS&at_campaign=rss",
+          "id": "c58e8a4bf240",
+          "title": "I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change",
+          "url": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-10T23:02:09+00:00",
-          "summary": "There are 10,000 fewer procedures being done now in primary care than five years ago.",
+          "published": "2026-12-11T23:00:08+00:00",
+          "summary": "Michael died aged 26 after a scan showing the tumour blocking his airway was not analysed quickly enough.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 18
         },
         {
-          "id": "8645e67c76ea",
-          "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Juana Summers",
-          "published": "2026-12-10T22:00:00+00:00",
-          "summary": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "96831bbb7331",
-          "title": "UK politics: Khan must defend ‘decade of underperformance’ if he runs again, says Tories’ Cleverly – as it happened",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+          "id": "67eecd9dc76d",
+          "title": "Florida’s record-setting dengue outbreak may be winding down after over 700 cases",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Andrew Sparrow",
-          "published": "2026-12-10T18:05:47+00:00",
-          "summary": "Tory candidate attacks incumbent amid news Khan plans to seek fourth term as London mayor Sadiq Khan plans to seek fourth term as London mayor The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am.) A…",
+          "author": "Associated Press",
+          "published": "2026-12-11T18:42:17+00:00",
+          "summary": "Public health officer calls it ‘the largest dengue outbreak in the continental United States in modern history’ Florida’s record-setting dengue outbreak appears to be winding down, but disease investigators see worrying signs that it may be transforming from an occasional imported threat to a native…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "9110df0032eb",
-          "title": "'Life was confusing and unpredictable before my PMDD diagnosis'",
-          "url": "https://www.bbc.co.uk/news/videos/c8lydr794dypo?at_medium=RSS&at_campaign=rss",
+          "id": "b3b72192ef99",
+          "title": "Healthcare groups warn of 'serious concerns' over flu preparations",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2m231qepo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-10T16:53:34+00:00",
-          "summary": "Katie Watson suffered severe mood swings and \"dark thoughts\" from the age of 16.",
+          "published": "2026-12-11T16:42:02+00:00",
+          "summary": "Two healthcare groups write to the health minister over what they described as the \"apparent lack of winter preparedness\" amid flu season.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 14
+          "words": 22
         },
         {
-          "id": "b0e877413f6f",
-          "title": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
-          "url": "https://theconversation.com/nobel-laureate-francis-halzen-on-turning-antarctic-ice-into-a-cosmic-telescope-298629",
+          "id": "ab91a10003c6",
+          "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+          "url": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
           "source": "The Conversation",
           "section": "related-articles",
-          "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation",
-          "published": "2026-12-10T16:00:39+00:00",
-          "summary": "Francis Halzen tells The Conversation Weekly podcast about the challenges of building the IceCube Neutrino Observatory at the South Pole.",
+          "author": "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst",
+          "published": "2026-12-11T11:42:52+00:00",
+          "summary": "The Nobel committee gave the longtime jurist her award at its ceremony on Dec.10, 2026.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 15
+        },
+        {
+          "id": "75b22109cbfe",
+          "title": "In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities",
+          "url": "https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Stephanie Armour",
+          "published": "2026-12-11T10:00:00+00:00",
+          "summary": "In the wake of midterm election losses for MAHA-backed candidates, the Make America Healthy Again movement is struggling to stay politically relevant as Democrats claim control of Congress and Trump administration policies fall short of the movement’s hopes.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "278172b96088",
+          "title": "Turn self doubt into love with a practice from Eat, Pray, Love's Elizabeth Gilbert",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Allison Aubrey",
+          "published": "2026-12-11T10:00:00+00:00",
+          "summary": "The author has come through some tumultuous times by practicing a radical form of self love. She shares her techniques, including writing a heartfelt letter to yourself.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "4e34b769159d",
+          "title": "What does CVS breakup say about the state of U.S. healthcare?",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Wailin Wong",
+          "published": "2026-12-11T09:41:41+00:00",
+          "summary": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S. healthcare?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
         },
         {
           "id": "70297038444c",
@@ -823,20 +823,6 @@
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "6d2091eb5759",
-          "title": "In Election Focused on Affordability, Voters in This California City Doubled a Soda Tax",
-          "url": "https://kffhealthnews.org/elections/berkeley-california-doubles-soda-tax-groceries-affordability-public-health/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-10T10:00:00+00:00",
-          "summary": "Americans used their ballots in November to lodge complaints about inflation and affordability. But residents of Berkeley, California, voted to pay more for one common grocery list item: soda. The city doubled its tax on sugary drinks from 1 cent per fluid ounce to 2.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     }
