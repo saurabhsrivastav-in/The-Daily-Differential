@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-13",
-    "date_long": "Sunday, 13 December 2026",
+    "date": "2026-12-14",
+    "date_long": "Monday, 14 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-13T04:01+05:30",
+    "generated_at": "2026-12-14T03:29+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 45,
+    "total_articles": 46,
     "reading_minutes": 8,
     "source_count": 26,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 4,
-      "surgery": 6,
+      "surgery": 7,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 1,
@@ -24,39 +24,39 @@
     },
     "keywords": [
       {
-        "term": "health",
-        "count": 13
-      },
-      {
         "term": "cancer",
-        "count": 10
+        "count": 11
       },
       {
         "term": "disease",
-        "count": 8
+        "count": 9
+      },
+      {
+        "term": "health",
+        "count": 9
+      },
+      {
+        "term": "study",
+        "count": 7
+      },
+      {
+        "term": "risk",
+        "count": 6
       },
       {
         "term": "treatment",
         "count": 6
       },
       {
-        "term": "liver",
+        "term": "patients",
         "count": 5
       },
       {
-        "term": "cell",
+        "term": "therapy",
         "count": 5
       },
       {
-        "term": "study",
-        "count": 5
-      },
-      {
-        "term": "human",
-        "count": 5
-      },
-      {
-        "term": "online december",
+        "term": "sickle cell",
         "count": 3
       },
       {
@@ -64,11 +64,11 @@
         "count": 3
       },
       {
-        "term": "author correction",
-        "count": 2
+        "term": "online december",
+        "count": 3
       },
       {
-        "term": "medicine published",
+        "term": "nature medicine",
         "count": 2
       }
     ],
@@ -104,30 +104,30 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,141.00",
-        "change_pct": 2.98,
+        "display": "47,860.00",
+        "change_pct": -0.3,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,470.54",
-        "change_pct": 1.82,
+        "display": "1,475.11",
+        "change_pct": 0.52,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Theranostics",
+    "term": "Pharmacogenomics",
     "pos": "noun",
-    "domain": "Nuclear medicine",
-    "definition": "An approach that pairs a diagnostic imaging agent with a matching therapeutic one that targets the same molecular marker.",
+    "domain": "Precision medicine",
+    "definition": "The study of how a person's genes influence their response to drugs, used to choose agents and doses.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 12",
-    "definition": "edit · refresh · view Word of the day for December 12 Hanukkah bush n (chiefly Canada, US) A small real or artificial evergreen tree decorated with ornaments, which is used by some Jewish families who do not celebrate Christmas…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261212000000/en",
+    "word": "Word of the day for December 13",
+    "definition": "edit · refresh · view Word of the day for December 13 pestilential adj Causing or transmitting pestilence (“an epidemic disease that is highly infectious and virulent”), especially bubonic plague.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261213000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,18 +139,32 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "f9a34b85ae36",
-          "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
-          "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+          "id": "617ac8ab6068",
+          "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+          "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
           "author": "Angus Chen",
-          "published": "2026-12-12T09:30:00+00:00",
-          "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
+          "published": "2026-12-13T12:00:00+00:00",
+          "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 26
+        },
+        {
+          "id": "bfb875621e8a",
+          "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+          "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "STAT Staff",
+          "published": "2026-12-12T22:49:42+00:00",
+          "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
         },
         {
           "id": "f6a4f8ca5399",
@@ -207,20 +221,6 @@
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "223af057dfe7",
-          "title": "CDC measles death tally now matches what’s been reported by states",
-          "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Associated Press",
-          "published": "2026-12-11T19:36:43+00:00",
-          "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         },
         {
           "id": "22216d849ef6",
@@ -286,46 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "a11e72a5a7c1",
-          "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+          "id": "622cb4c26903",
+          "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-12T13:52:12+00:00",
-          "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections.",
+          "published": "2026-12-13T13:25:51+00:00",
+          "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 44
         },
         {
-          "id": "4874e9272403",
-          "title": "Scientists discover a hidden immune switch that could shut down gut inflammation",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
+          "id": "aca02b2cd981",
+          "title": "Creatine may help build muscle and strength even without exercise",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-12T13:28:38+00:00",
-          "summary": "Researchers have discovered an unexpected immune mechanism that can suppress chronic gut inflammation by blocking, rather than activating, a key cellular signal. The breakthrough could unlock new treatment strategies for inflammatory bowel disease, food allergies, and other chronic inflammatory conditions.",
+          "published": "2026-12-13T05:47:39+00:00",
+          "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
+          "words": 21
         },
         {
-          "id": "2fc80589fd40",
-          "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+          "id": "41b5248342af",
+          "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-12T13:10:49+00:00",
-          "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole.",
+          "published": "2026-12-13T02:00:44+00:00",
+          "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
+          "words": 39
         },
         {
           "id": "9b32fcad8788",
@@ -348,6 +348,20 @@
       "title": "Surgery & Operative Innovation",
       "kicker": "The Theatre",
       "articles": [
+        {
+          "id": "7784675601ab",
+          "title": "Dopamine fluctuations shape how the human brain perceives time",
+          "url": "https://www.news-medical.net/news/20261212/Dopamine-fluctuations-shape-how-the-human-brain-perceives-time.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-12T13:05:00+00:00",
+          "summary": "In a first-of-its-kind study, scientists have measured how sub-second fluctuations in dopamine levels change the way the human brain perceives time. And that's a key step in understanding what goes wrong in brains affected by conditions like Parkinson's disease, depression and substance use disorder.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
         {
           "id": "90d63f787eb0",
           "title": "Middle-aged transplant recipients face higher risk of measles infection",
@@ -377,20 +391,6 @@
           "words": 33
         },
         {
-          "id": "e8b79acf60a8",
-          "title": "BAHCC1 protein may trigger artery narrowing following cardiovascular surgery",
-          "url": "https://www.news-medical.net/news/20261211/BAHCC1-protein-may-trigger-artery-narrowing-following-cardiovascular-surgery.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-12T04:29:10+00:00",
-          "summary": "University of Virginia School of Medicine researchers have discovered a biological trigger for harmful artery narrowing after heart procedures such as angioplasty and bypass surgery.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
           "id": "6327b7bbfb5a",
           "title": "Robot holds probe steadier than human operators in optical tissue scans",
           "url": "https://medicalxpress.com/news/2026-12-robot-probe-steadier-human-optical.html",
@@ -403,6 +403,20 @@
           "license": "",
           "license_url": "",
           "words": 39
+        },
+        {
+          "id": "094e3f19bdf4",
+          "title": "Does the body remember lost weight? Inflammation in fat regained by former bariatric patients",
+          "url": "https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-10T22:10:04+00:00",
+          "summary": "A new study from Ben-Gurion University of the Negev offers insights into the biological consequences associated with weight cycling (yo-yo dieting).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
         },
         {
           "id": "b3c46c1ac6fb",
@@ -559,6 +573,76 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "c83767cc4fd7",
+          "title": "At ASH, Beam Therapy Builds Case to Become Sickle Cell Disease’s Next Genetic Med",
+          "url": "https://medcitynews.com/2026/12/beam-therapeutics-sickle-cell-disease-risto-cel-base-editing-stem-cell-scd-ash/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Frank Vinluan",
+          "published": "2026-12-13T21:36:27+00:00",
+          "summary": "Beam Therapeutics’ risto-cel offers potential logistical advantages over the Vertex Pharmaceuticals and Genetix Biotherapeutix gene therapies currently approved for sickle cell disease. Beam aims for an FDA submission of its one-time genetically engineered stem cell treatment by the end of the year.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "9abd6f5b1a88",
+          "title": "In Consumer Telehealth, the Most Important Line Is One Patients Never See",
+          "url": "https://medcitynews.com/2026/12/in-consumer-telehealth-the-most-important-line-is-one-patients-never-see/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "A.J. McGunigal",
+          "published": "2026-12-13T14:53:00+00:00",
+          "summary": "The hard part is no longer convincing consumers but building the infrastructure to support them, and the most important piece of that infrastructure is one the patient never sees: the line between the business and the clinical decision.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "deb72d84c1c6",
+          "title": "The High Patient Price of Medicare’s Push to Cut Costs",
+          "url": "https://medcitynews.com/2026/12/the-high-patient-price-of-medicares-push-to-cut-costs/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Dr. Jerome Adams",
+          "published": "2026-12-13T14:10:15+00:00",
+          "summary": "A program that saves money in one column only to spend more in another is not fiscal reform. And a program that achieves savings by limiting a patient’s ability to obtain medically appropriate care does not advance the broader public-health mission of Medicare.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
+          "id": "65397dbf2876",
+          "title": "Timing of device-measured daily movement behaviours and risk of major chronic diseases",
+          "url": "https://www.nature.com/articles/s43856-026-02018-2",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-13T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "6bed2f4c5186",
+          "title": "Multiparametric quantitative MRI assessment of vertebral and paravertebral muscle alterations in ankylosing spondylitis",
+          "url": "https://www.nature.com/articles/s41598-026-83891-8",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-13T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
           "id": "5ae9ba7f028d",
           "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
           "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
@@ -571,76 +655,6 @@
           "license": "",
           "license_url": "",
           "words": 26
-        },
-        {
-          "id": "a11373541c45",
-          "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
-          "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "John Wilkerson",
-          "published": "2026-12-12T02:04:17+00:00",
-          "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
-          "id": "db67ae792888",
-          "title": "Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva",
-          "url": "https://medcitynews.com/2026/12/pinnacle-medicines-artiva-reverse-merger-oral-peptide-macrocyclic-tslp-asthma-copd-artv/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Frank Vinluan",
-          "published": "2026-12-12T01:11:54+00:00",
-          "summary": "Along with the merger with Artiva Biosciences, Pinnacle Medicines will raise $190 million in a private placement. The company will apply the capital toward clinical development of its pipeline of internally discovered and developed oral peptides addressing targets validated by injectable biologic drugs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "d4371fc4f741",
-          "title": "Performance evaluation of UNet-variant algorithms for the liver and hepatic vessels in healthy and liver cancer cases",
-          "url": "https://www.nature.com/articles/s41598-026-83221-y",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-12T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "7628141ad9b1",
-          "title": "Preliminary hemodynamic study of intracranial aneurysm treatment using a novel intrasaccular flow disruptor",
-          "url": "https://www.nature.com/articles/s41598-026-82248-5",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-12T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "700e89c108e6",
-          "title": "New HIPAA Rule Makes Data Easily Shareable, But Will it Keep it Safe?",
-          "url": "https://medcitynews.com/2026/12/new-hipaa-rule-makes-data-easily-shareable-but-will-it-keep-it-safe/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Jenna Congdon",
-          "published": "2026-12-11T23:55:50+00:00",
-          "summary": "The U.S. Department of Health and Human Services announced a new rule last month adjusting HIPAA regulations. Under the new rule, patients will be able to access and share their health information more easily, including with third-party apps.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
         },
         {
           "id": "a6ce6c799899",
@@ -699,18 +713,88 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "4287848c9aa5",
+          "title": "Canada’s ‘trusted partner’ reset with India risks sidelining security and democratic values",
+          "url": "https://theconversation.com/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-democratic-values-298847",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Reeta Tremblay, Adjunct and Professor Emerita, Politics, University of Victoria",
+          "published": "2026-12-13T20:45:08+00:00",
+          "summary": "Have Canada and India moved beyond their earlier roller-coaster relationship? Or will ongoing irritants derail the recent progress in trade and investment?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "1869248c9963",
+          "title": "Naming and shaming NHS trusts will not end corridor care | Letters",
+          "url": "https://www.theguardian.com/society/2026/dec/13/naming-and-shaming-nhs-trusts-will-not-end-corridor-care",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Guardian Staff",
+          "published": "2026-12-13T17:56:25+00:00",
+          "summary": "Philippa Merrill says it’s more effective to praise and share good practice than to punish those who are struggling, while Stuart Jordan says staff do not have infinite capacity to do more for less.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "1c355faa0392",
+          "title": "Extreme midlife fitness challenges are incredibly popular. Why are we punishing ourselves? | Emma Beddington",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/13/extreme-midlife-fitness-challenges",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Emma Beddington",
+          "published": "2026-12-13T14:00:05+00:00",
+          "summary": "BBC presenter Louise Minchin took on a heroic charity cycle – and had the tips of four toes amputated.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "73c0733df2d7",
+          "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+          "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Diaa Hadid",
+          "published": "2026-12-13T10:00:00+00:00",
+          "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
           "id": "dc5592e13c65",
-          "title": "I suffered the agony of losing my dad when I was five - now I help other grieving children",
+          "title": "Children struggling with grief deserve better support, says woman who lost dad",
           "url": "https://www.bbc.co.uk/news/articles/c6y49l3n5q0xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-12T21:52:05+00:00",
+          "published": "2026-12-13T07:13:26+00:00",
           "summary": "Hannah is calling for more support for children struggling with grief after losing her own father.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
+        },
+        {
+          "id": "d298c7fa47dd",
+          "title": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-13T06:27:44+00:00",
+          "summary": "Food producers must now add folic acid to non-wholemeal flour after experts recommended the move.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
         },
         {
           "id": "b664a1afe32d",
@@ -739,76 +823,6 @@
           "license": "",
           "license_url": "",
           "words": 37
-        },
-        {
-          "id": "108ed300db9a",
-          "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Rhitu Chatterjee",
-          "published": "2026-12-12T10:00:00+00:00",
-          "summary": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "c58e8a4bf240",
-          "title": "I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change",
-          "url": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-12T07:07:20+00:00",
-          "summary": "Michael died aged 26 after a scan showing the tumour blocking his airway was not analysed quickly enough.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "67eecd9dc76d",
-          "title": "Florida’s record-setting dengue outbreak may be winding down after over 700 cases",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Associated Press",
-          "published": "2026-12-11T18:42:17+00:00",
-          "summary": "Public health officer calls it ‘the largest dengue outbreak in the continental United States in modern history’ Florida’s record-setting dengue outbreak appears to be winding down, but disease investigators see worrying signs that it may be transforming from an occasional imported threat to a native…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "ab91a10003c6",
-          "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
-          "url": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst",
-          "published": "2026-12-11T11:42:52+00:00",
-          "summary": "The Nobel committee gave the longtime jurist her award at its ceremony on Dec.10, 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "75b22109cbfe",
-          "title": "In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities",
-          "url": "https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-11T10:00:00+00:00",
-          "summary": "In the wake of midterm election losses for MAHA-backed candidates, the Make America Healthy Again movement is struggling to stay politically relevant as Democrats claim control of Congress and Trump administration policies fall short of the movement’s hopes.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
         }
       ]
     }
