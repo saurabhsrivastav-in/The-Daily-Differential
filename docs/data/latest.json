@@ -2,61 +2,61 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-14",
-    "date_long": "Monday, 14 December 2026",
+    "date": "2026-12-15",
+    "date_long": "Tuesday, 15 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-14T03:29+05:30",
+    "generated_at": "2026-12-15T07:49+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
+    "total_articles": 44,
     "reading_minutes": 8,
-    "source_count": 26,
+    "source_count": 25,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 4,
-      "surgery": 7,
+      "medicine": 5,
+      "surgery": 4,
       "gastroenterology": 8,
-      "medical-trends": 8,
-      "lectures": 1,
+      "medical-trends": 7,
+      "lectures": 2,
       "related-articles": 8
     },
     "keywords": [
       {
         "term": "cancer",
-        "count": 11
-      },
-      {
-        "term": "disease",
         "count": 9
       },
       {
         "term": "health",
-        "count": 9
-      },
-      {
-        "term": "study",
-        "count": 7
-      },
-      {
-        "term": "risk",
         "count": 6
+      },
+      {
+        "term": "medicine",
+        "count": 5
       },
       {
         "term": "treatment",
-        "count": 6
-      },
-      {
-        "term": "patients",
         "count": 5
       },
       {
-        "term": "therapy",
+        "term": "blood",
         "count": 5
       },
       {
-        "term": "sickle cell",
+        "term": "care",
+        "count": 5
+      },
+      {
+        "term": "beyond",
+        "count": 5
+      },
+      {
+        "term": "cell",
+        "count": 4
+      },
+      {
+        "term": "online december",
         "count": 3
       },
       {
@@ -64,11 +64,11 @@
         "count": 3
       },
       {
-        "term": "online december",
-        "count": 3
+        "term": "exagamglogene autotemcel",
+        "count": 2
       },
       {
-        "term": "nature medicine",
+        "term": "final analysis",
         "count": 2
       }
     ],
@@ -76,58 +76,58 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9242",
-        "change_pct": 0.32,
+        "display": "0.9299",
+        "change_pct": 0.61,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7718",
-        "change_pct": 0.43,
+        "display": "0.7768",
+        "change_pct": 0.65,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.42",
-        "change_pct": -0.39,
+        "display": "92.19",
+        "change_pct": -0.25,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.20",
-        "change_pct": 0.0,
+        "display": "161.87",
+        "change_pct": 0.42,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,860.00",
-        "change_pct": -0.3,
+        "display": "45,498.00",
+        "change_pct": -4.19,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,475.11",
-        "change_pct": 0.52,
+        "display": "1,389.46",
+        "change_pct": -5.63,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Pharmacogenomics",
+    "term": "Digital twin",
     "pos": "noun",
-    "domain": "Precision medicine",
-    "definition": "The study of how a person's genes influence their response to drugs, used to choose agents and doses.",
+    "domain": "Health technology",
+    "definition": "A computational model of a patient or organ, updated with real data, used to simulate how a treatment might perform.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 13",
-    "definition": "edit · refresh · view Word of the day for December 13 pestilential adj Causing or transmitting pestilence (“an epidemic disease that is highly infectious and virulent”), especially bubonic plague.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261213000000/en",
+    "word": "Word of the day for December 15",
+    "definition": "edit · refresh · view Word of the day for December 15 slippery slope n (idiomatic) A chain of events that, once started, cannot be stopped, especially one in which the final outcome is precarious or undesirable. (by extension, logic…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261215000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,42 +139,56 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "617ac8ab6068",
-          "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
-          "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Angus Chen",
-          "published": "2026-12-13T12:00:00+00:00",
-          "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
-        },
-        {
-          "id": "bfb875621e8a",
-          "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
-          "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "STAT Staff",
-          "published": "2026-12-12T22:49:42+00:00",
-          "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "f6a4f8ca5399",
-          "title": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
-          "url": "https://www.nature.com/articles/s41591-026-04848-y",
+          "id": "b65654ba2d88",
+          "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+          "url": "https://www.nature.com/articles/s41591-026-04802-y",
           "source": "Nature Medicine",
           "section": "vertical-thinking",
-          "author": "Adam Rodman",
-          "published": "2026-12-12T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04848-y Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+          "author": "Stephan Grupp",
+          "published": "2026-12-15T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "eb0dc8d17d55",
+          "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+          "url": "https://www.nature.com/articles/s41591-026-04801-z",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Haydar Frangoul",
+          "published": "2026-12-15T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04801-z The final analysis of the phase 3 CLIMB THAL-111 trial with up to 7.4 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved transfusion independence with a positive safety profile in 56 patients with…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "def5683d1fb5",
+          "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+          "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Megan Molteni",
+          "published": "2026-12-14T22:32:01+00:00",
+          "summary": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "33432c206a76",
+          "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
+          "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Adam Feuerstein, Angus Chen, Matthew Herper,and Damian Garde",
+          "published": "2026-12-14T21:20:00+00:00",
+          "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -193,20 +207,6 @@
           "license": "",
           "license_url": "",
           "words": 32
-        },
-        {
-          "id": "fb0ed773ef3f",
-          "title": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
-          "url": "https://www.nature.com/articles/s41591-026-04847-z",
-          "source": "Nature Medicine",
-          "section": "vertical-thinking",
-          "author": "Weiping Zou",
-          "published": "2026-12-12T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04847-z Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
         },
         {
           "id": "398d1965ccb2",
@@ -286,46 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "622cb4c26903",
-          "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
+          "id": "345c6238cbdd",
+          "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-13T13:25:51+00:00",
-          "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
+          "published": "2026-12-14T13:19:35+00:00",
+          "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "2162c7f767c6",
+          "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-14T13:10:00+00:00",
+          "summary": "Getting more bright light during the day could be a surprisingly simple way to improve sleep at night. Researchers found that people with brighter daytime light exposure tended to fall asleep earlier, while those with more consistent light routines experienced deeper, more restorative sleep.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 44
         },
         {
-          "id": "aca02b2cd981",
-          "title": "Creatine may help build muscle and strength even without exercise",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+          "id": "56d1cd88a2d1",
+          "title": "5 things Stanford scientists say you’re getting wrong about protein",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-13T05:47:39+00:00",
-          "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program.",
+          "published": "2026-12-14T10:31:34+00:00",
+          "summary": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since most Americans already consume plenty of protein.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "41b5248342af",
-          "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-13T02:00:44+00:00",
-          "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
+          "words": 37
         },
         {
           "id": "9b32fcad8788",
@@ -340,6 +340,20 @@
           "license": "US Government work (public domain)",
           "license_url": "",
           "words": 24
+        },
+        {
+          "id": "a5df1120c738",
+          "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-12-03T16:11:03+00:00",
+          "summary": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 28
         }
       ]
     },
@@ -349,102 +363,60 @@
       "kicker": "The Theatre",
       "articles": [
         {
-          "id": "7784675601ab",
-          "title": "Dopamine fluctuations shape how the human brain perceives time",
-          "url": "https://www.news-medical.net/news/20261212/Dopamine-fluctuations-shape-how-the-human-brain-perceives-time.aspx",
+          "id": "37a17ea60580",
+          "title": "Engineered nanoparticles offer hope for safer childhood brain cancer treatments",
+          "url": "https://www.news-medical.net/news/20261214/Engineered-nanoparticles-offer-hope-for-safer-childhood-brain-cancer-treatments.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-12T13:05:00+00:00",
-          "summary": "In a first-of-its-kind study, scientists have measured how sub-second fluctuations in dopamine levels change the way the human brain perceives time. And that's a key step in understanding what goes wrong in brains affected by conditions like Parkinson's disease, depression and substance use disorder.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 44
-        },
-        {
-          "id": "90d63f787eb0",
-          "title": "Middle-aged transplant recipients face higher risk of measles infection",
-          "url": "https://www.news-medical.net/news/20261212/Middle-aged-transplant-recipients-face-higher-risk-of-measles-infection.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-12T12:20:32+00:00",
-          "summary": "Adults who have received a solid organ transplant, such as a kidney, liver, lung or heart, are at higher risk for severe measles infections due to lifelong immunosuppressing medications, but these risks likely vary, according to new findings supported by the National Institutes of Health…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "47e2283ac739",
-          "title": "Researchers identify vascular mechanism linking osteoarthritis and hypertension",
-          "url": "https://www.news-medical.net/news/20261211/Researchers-identify-vascular-mechanism-linking-osteoarthritis-and-hypertension.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-12T04:56:44+00:00",
-          "summary": "Osteoarthritis (OA) has long been regarded as a degenerative disease caused by the wear and tear of joint cartilage. Commonly classified as a \"whole-joint\" disease, its treatment has largely focused on relieving symptoms.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "6327b7bbfb5a",
-          "title": "Robot holds probe steadier than human operators in optical tissue scans",
-          "url": "https://medicalxpress.com/news/2026-12-robot-probe-steadier-human-optical.html",
-          "source": "Medical Xpress – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-10T22:40:03+00:00",
-          "summary": "During cancer surgery, removing diseased tissue while preserving healthy structures can depend on accurately identifying where one ends and the other begins. Optical techniques such as diffuse reflectance spectroscopy can help by measuring how tissue absorbs and scatters light.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "094e3f19bdf4",
-          "title": "Does the body remember lost weight? Inflammation in fat regained by former bariatric patients",
-          "url": "https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html",
-          "source": "Medical Xpress – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-10T22:10:04+00:00",
-          "summary": "A new study from Ben-Gurion University of the Negev offers insights into the biological consequences associated with weight cycling (yo-yo dieting).",
+          "published": "2026-12-15T02:14:48+00:00",
+          "summary": "Specialized nanoparticles could help to overcome major challenges in treating brain cancers in children with less side effects than existing treatments.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 21
         },
         {
-          "id": "b3c46c1ac6fb",
-          "title": "Some women with early-stage HER2-positive breast cancer may skip surgery if no disease is detectable after treatment",
-          "url": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html",
-          "source": "Medical Xpress – Surgery (Breaking)",
+          "id": "6852fb929955",
+          "title": "Surgical camera captures faint fluorescence without dimming operating room lights",
+          "url": "https://medicalxpress.com/news/2026-12-surgical-camera-captures-faint-fluorescence.html",
+          "source": "Medical Xpress – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-10T13:20:01+00:00",
-          "summary": "Among women with early-stage HER2-positive breast cancer whose disease was undetectable after chemotherapy and anti-HER2 therapy and who skipped surgery, 98.5% were free of distant metastasis after a median of 4.3 years, according to primary results from the AMATERAS-BC prospective phase 3 clinical trial presented…",
+          "published": "2026-12-14T21:20:04+00:00",
+          "summary": "During cancer surgery, a faint fluorescent signal can reveal a suspicious lesion or help locate a lymph node. But that signal can be overwhelmed by the bright lights surgeons need to see the tissue around it.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 36
         },
         {
-          "id": "e448f3900ca0",
-          "title": "AI spots cancer in tissue frozen during surgery in hospital tests",
-          "url": "https://medicalxpress.com/news/2026-12-ai-cancer-tissue-frozen-surgery.html",
-          "source": "Medical Xpress – Surgery (Breaking)",
+          "id": "4dd5a69d4e24",
+          "title": "Detecting extracellular vesicles in urine for cancer diagnostics",
+          "url": "https://www.news-medical.net/news/20261214/Detecting-extracellular-vesicles-in-urine-for-cancer-diagnostics.aspx",
+          "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-09T21:20:04+00:00",
-          "summary": "During surgery, pathologists often have only a few minutes to examine tissue samples and guide surgeons on whether a tumor has been completely removed.",
+          "published": "2026-12-14T16:09:00+00:00",
+          "summary": "Discover how microfluidic technology captures extracellular vesicles from urine to advance bladder cancer detection and beyond.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 16
+        },
+        {
+          "id": "19180244a60c",
+          "title": "Korea University Ansan Hospital becomes regional robotic surgery hub after 5,000 cases",
+          "url": "https://www.news-medical.net/news/20261214/Korea-University-Ansan-Hospital-becomes-regional-robotic-surgery-hub-after-5000-cases.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-14T15:54:19+00:00",
+          "summary": "On August 10, Korea University Ansan Hospital (President Suh Dong-hun) reached the accumulation of 5,000 cases of robotic surgeries and became the representative robotic surgery hub hospital of Gyeonggi-do.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
         }
       ]
     },
@@ -482,41 +454,41 @@
           "words": 45
         },
         {
-          "id": "d76f2dd76dbf",
-          "title": "Distinct Gut Viral Alterations as Biomarkers for Colorectal Cancer Diagnosis",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07883-2/fulltext?rss=yes",
+          "id": "a713cfe8459e",
+          "title": "Screening for MASLD among subjects with and without type 2 diabetes: Impact of the recent AGA pathway update",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07885-6/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "Yanqiang Ding, Gang Guo, Olabisi Oluwabukola Coker, Chi Chun Wong, Liuyang Zhao, Gaixia Liu, Chuanfa Liu, Feiyu Shi, Junjun She, Jun Yu",
-          "published": "2026-12-10T00:00:00+00:00",
-          "summary": "Gut viruses are important for human health and disease, but their function in colorectal cancer (CRC) remains largely unknown due to the limited availability of reference genomes.",
+          "author": "T.D.Clara Nguyen, David M.H. Chascsa, Blanca C. Lizaola-Mayo, W.Ray Kim",
+          "published": "2026-12-14T00:00:00+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 0
         },
         {
-          "id": "aaf012d8a576",
-          "title": "Preserving disease-adjusted healthspan in inflammatory bowel disease",
-          "url": "https://www.nature.com/articles/s41575-026-01299-1",
+          "id": "e6ff58608efe",
+          "title": "Author Correction: Multi-cancer detection tests for gastrointestinal cancers",
+          "url": "https://www.nature.com/articles/s41575-026-01300-x",
           "source": "Nature Reviews Gastroenterology & Hepatology",
           "section": "gastroenterology",
-          "author": "Charlie W. Lees",
-          "published": "2026-12-10T00:00:00+00:00",
-          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 10 December 2026; doi:10.1038/s41575-026-01299-1 Treat-to-target care has transformed inflammatory bowel disease, but its targets are states at points in time, not healthy years across a lifetime.",
+          "author": "Chyke A. Doubeni",
+          "published": "2026-12-14T00:00:00+00:00",
+          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 14 December 2026; doi:10.1038/s41575-026-01300-x Author Correction: Multi-cancer detection tests for gastrointestinal cancers",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 33
+          "words": 19
         },
         {
-          "id": "1eebf60a20af",
-          "title": "Computer-Aided Detection (CADe) Use Is Not Associated with Endoscopist Deskilling: A 5-Year Longitudinal Cohort Study",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07881-9/fulltext?rss=yes",
+          "id": "fe92d8906155",
+          "title": "Transmural disease activity is associated with disease progression and future abdominal surgery even in endoscopically-healed Crohn’s disease: findings from the PROFILE trial",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07884-4/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "Mario El Hayek, Yichen Wang, Zhihui Fang, Vivek Kumbhari, Michael B. Wallace",
-          "published": "2026-12-10T00:00:00+00:00",
+          "author": "Mohmmed Tauseef Sharip, Nicholas A. Kennedy, Sara Upponi, James C. Lee, Miles Parkes, Nurulamin M. Noor, PROFILE Study Group",
+          "published": "2026-12-14T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -573,88 +545,74 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "c83767cc4fd7",
-          "title": "At ASH, Beam Therapy Builds Case to Become Sickle Cell Disease’s Next Genetic Med",
-          "url": "https://medcitynews.com/2026/12/beam-therapeutics-sickle-cell-disease-risto-cel-base-editing-stem-cell-scd-ash/",
+          "id": "311729450615",
+          "title": "31 States Choose to Delay Enforcement of Medicaid Work Requirements",
+          "url": "https://medcitynews.com/2026/12/31-states-choose-to-delay-enforcement-of-medicaid-work-requirements/",
           "source": "MedCity News",
           "section": "medical-trends",
-          "author": "Frank Vinluan",
-          "published": "2026-12-13T21:36:27+00:00",
-          "summary": "Beam Therapeutics’ risto-cel offers potential logistical advantages over the Vertex Pharmaceuticals and Genetix Biotherapeutix gene therapies currently approved for sickle cell disease. Beam aims for an FDA submission of its one-time genetically engineered stem cell treatment by the end of the year.",
+          "author": "Marissa Plescia",
+          "published": "2026-12-14T23:00:06+00:00",
+          "summary": "KFF reports that 31 states are delaying enforcement of Medicaid work requirements for up to six months, while 12 will proceed with implementation.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 23
         },
         {
-          "id": "9abd6f5b1a88",
-          "title": "In Consumer Telehealth, the Most Important Line Is One Patients Never See",
-          "url": "https://medcitynews.com/2026/12/in-consumer-telehealth-the-most-important-line-is-one-patients-never-see/",
+          "id": "50d9c61b59fb",
+          "title": "Can Electrical Neuromodulation Therapy Replace Migraine Drugs? Kaiser Study Adds to Growing Evidence",
+          "url": "https://medcitynews.com/2026/12/can-electrical-neuromodulation-therapy-replace-migraine-drugs-kaiser-study-adds-to-growing-evidence/",
           "source": "MedCity News",
           "section": "medical-trends",
-          "author": "A.J. McGunigal",
-          "published": "2026-12-13T14:53:00+00:00",
-          "summary": "The hard part is no longer convincing consumers but building the infrastructure to support them, and the most important piece of that infrastructure is one the patient never sees: the line between the business and the clinical decision.",
+          "author": "Jenna Congdon",
+          "published": "2026-12-14T22:57:21+00:00",
+          "summary": "Traditional migraine medications can come with unwelcome side effects. A recent study by Kaiser Permanente physicians added to growing evidence that electrical neuromodulation devices — like Nerivio — can treat migraine safely and effectively, without the need for medication.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 38
+          "words": 39
         },
         {
-          "id": "deb72d84c1c6",
-          "title": "The High Patient Price of Medicare’s Push to Cut Costs",
-          "url": "https://medcitynews.com/2026/12/the-high-patient-price-of-medicares-push-to-cut-costs/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Dr. Jerome Adams",
-          "published": "2026-12-13T14:10:15+00:00",
-          "summary": "A program that saves money in one column only to spend more in another is not fiscal reform. And a program that achieves savings by limiting a patient’s ability to obtain medically appropriate care does not advance the broader public-health mission of Medicare.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "65397dbf2876",
-          "title": "Timing of device-measured daily movement behaviours and risk of major chronic diseases",
-          "url": "https://www.nature.com/articles/s43856-026-02018-2",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-13T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "6bed2f4c5186",
-          "title": "Multiparametric quantitative MRI assessment of vertebral and paravertebral muscle alterations in ankylosing spondylitis",
-          "url": "https://www.nature.com/articles/s41598-026-83891-8",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-13T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "5ae9ba7f028d",
-          "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-          "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+          "id": "d04d13ae225b",
+          "title": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
+          "url": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
           "author": "Adam Feuerstein",
-          "published": "2026-12-12T15:00:00+00:00",
-          "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+          "published": "2026-12-14T21:00:00+00:00",
+          "summary": "Vascular anomalies, a rare blood vessel disorder, could get a second treatment if promising data from Relay holds up in an expanded trial.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 23
+        },
+        {
+          "id": "355efed91d39",
+          "title": "Healthcare Staffing in 2027: Why Filling Vacancies Is No Longer Enough",
+          "url": "https://medcitynews.com/2026/12/healthcare-staffing-in-2027-why-filling-vacancies-is-no-longer-enough/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Leah Grant",
+          "published": "2026-12-14T20:44:09+00:00",
+          "summary": "Healthcare leaders have an opportunity to ask better questions about the talent they recruit, the capabilities their organizations need, and how staffing decisions influence the delivery of care.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "ebfe5dfccee6",
+          "title": "Facility-level disparities in specialist distribution across medical specialties in South Korea, 2019–2025: a nationwide quarterly panel analysis",
+          "url": "https://www.nature.com/articles/s41598-026-84307-3",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-14T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
         },
         {
           "id": "a6ce6c799899",
@@ -704,6 +662,20 @@
           "license": "",
           "license_url": "",
           "words": 16
+        },
+        {
+          "id": "35fe57e14984",
+          "title": "How to build your support network | Raj Panjabi",
+          "url": "http://go.ted.com/rajpanjabi26",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-12-02T16:00:00+00:00",
+          "summary": "Physician Raj Panjabi knows a thing or two about navigating crises: he fled civil war as a child and, later in life, helped guide the United States’ pandemic response when he was senior director for global health security.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
         }
       ]
     },
@@ -713,116 +685,116 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "4287848c9aa5",
-          "title": "Canada’s ‘trusted partner’ reset with India risks sidelining security and democratic values",
-          "url": "https://theconversation.com/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-democratic-values-298847",
+          "id": "4abba1298398",
+          "title": "Social care failings enough to make blood boil, says government review",
+          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-15T00:41:44+00:00",
+          "summary": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "b11bc07c639f",
+          "title": "Casey’s righteous anger at mountain of dysfunction propped up by unpaid carers",
+          "url": "https://www.theguardian.com/society/2026/dec/15/louise-casey-anger-adult-social-care-report-england",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Patrick Butler Social policy editor",
+          "published": "2026-12-15T00:01:06+00:00",
+          "summary": "Report on adult social care in England says £50bn system dismally fails people – and needs root and branch reform Social care in England ‘fundamentally flawed’, Louise Casey’s damning report finds “I’ve heard stories from the public that are enough to make your blood boil,”…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e1246d19df43",
+          "title": "As Xi and Trump prepare to meet again, China’s exports to the world are up 30%. Here’s why",
+          "url": "https://theconversation.com/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-30-heres-why-298724",
           "source": "The Conversation",
           "section": "related-articles",
-          "author": "Reeta Tremblay, Adjunct and Professor Emerita, Politics, University of Victoria",
-          "published": "2026-12-13T20:45:08+00:00",
-          "summary": "Have Canada and India moved beyond their earlier roller-coaster relationship? Or will ongoing irritants derail the recent progress in trade and investment?",
+          "author": "Felicity Deane, Professor of Trade Law and Taxation, Queensland University of Technology",
+          "published": "2026-12-14T18:49:11+00:00",
+          "summary": "The world’s growing dependence on Chinese manufacturing matters well beyond the United States.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 13
         },
         {
-          "id": "1869248c9963",
-          "title": "Naming and shaming NHS trusts will not end corridor care | Letters",
-          "url": "https://www.theguardian.com/society/2026/dec/13/naming-and-shaming-nhs-trusts-will-not-end-corridor-care",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Guardian Staff",
-          "published": "2026-12-13T17:56:25+00:00",
-          "summary": "Philippa Merrill says it’s more effective to praise and share good practice than to punish those who are struggling, while Stuart Jordan says staff do not have infinite capacity to do more for less.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
-          "id": "1c355faa0392",
-          "title": "Extreme midlife fitness challenges are incredibly popular. Why are we punishing ourselves? | Emma Beddington",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/13/extreme-midlife-fitness-challenges",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Emma Beddington",
-          "published": "2026-12-13T14:00:05+00:00",
-          "summary": "BBC presenter Louise Minchin took on a heroic charity cycle – and had the tips of four toes amputated.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "73c0733df2d7",
-          "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
-          "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Diaa Hadid",
-          "published": "2026-12-13T10:00:00+00:00",
-          "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "dc5592e13c65",
-          "title": "Children struggling with grief deserve better support, says woman who lost dad",
-          "url": "https://www.bbc.co.uk/news/articles/c6y49l3n5q0xo?at_medium=RSS&at_campaign=rss",
+          "id": "f17089b408fe",
+          "title": "Why you should get out and sunbathe in the winter",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn7yvndzzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-13T07:13:26+00:00",
-          "summary": "Hannah is calling for more support for children struggling with grief after losing her own father.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "d298c7fa47dd",
-          "title": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-13T06:27:44+00:00",
-          "summary": "Food producers must now add folic acid to non-wholemeal flour after experts recommended the move.",
+          "published": "2026-12-14T17:14:14+00:00",
+          "summary": "Professor Hester Parr explains how you can ‘winter well’ to combat seasonal affective disorder (SAD).",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 15
         },
         {
-          "id": "b664a1afe32d",
-          "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
-          "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-12T10:00:00+00:00",
-          "summary": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "910f0e427b32",
-          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-          "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+          "id": "49994921fe47",
+          "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
           "source": "NPR – Health",
           "section": "related-articles",
-          "author": "Kamala Thiagarajan",
-          "published": "2026-12-12T10:00:00+00:00",
-          "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
+          "author": "Durrie Bouscaren",
+          "published": "2026-12-14T14:33:06+00:00",
+          "summary": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 37
+          "words": 24
+        },
+        {
+          "id": "39c4e80e23c8",
+          "title": "Medicaid, a Key US Safety Net, Is Already Fraying Under Trump’s Work Rules",
+          "url": "https://kffhealthnews.org/medicaid/medicaid-work-requirements-federal-delay-states-uninsured-red-tape/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Rachana Pradhan",
+          "published": "2026-12-14T10:00:00+00:00",
+          "summary": "Millions of Americans have turned to Medicaid after life-altering medical diagnoses or job loss. President Donald Trump’s signature tax-and-domestic-policy law is poised to tear a hole in that safety net.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "148094f3e9cb",
+          "title": "First Responders Note More Calls About People With Dementia and Nowhere To Go",
+          "url": "https://kffhealthnews.org/aging/dementia-crisis-response-involuntary-commitment-alzheimers-montana/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Aaron Bolton, MTPR",
+          "published": "2026-12-14T10:00:00+00:00",
+          "summary": "When Susan Snow’s husband was diagnosed with Alzheimer’s, she expected to deal with his memory loss, but not the suicidal thoughts that followed — or the care gaps that come when dementia and psychiatric distress collide.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "34ebd798a443",
+          "title": "Meat grown from animal cells is showing up on menus. What is it?",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Ari Daniel",
+          "published": "2026-12-14T10:00:00+00:00",
+          "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
         }
       ]
     }
@@ -872,13 +844,6 @@
     },
     {
       "name": "Medical Xpress – Surgery",
-      "site": "https://medicalxpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Medical Xpress – Surgery (Breaking)",
       "site": "https://medicalxpress.com",
       "license": "",
       "license_url": "",
