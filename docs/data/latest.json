@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-16",
-    "date_long": "Wednesday, 16 December 2026",
+    "date": "2026-12-17",
+    "date_long": "Thursday, 17 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-16T22:56+05:30",
+    "generated_at": "2026-12-17T05:54+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
-    "reading_minutes": 8,
-    "source_count": 27,
-    "full_text_count": 2,
+    "total_articles": 45,
+    "reading_minutes": 7,
+    "source_count": 26,
+    "full_text_count": 1,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 6,
+      "surgery": 5,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 1,
@@ -24,15 +24,15 @@
     },
     "keywords": [
       {
-        "term": "cancer",
+        "term": "patients",
         "count": 8
       },
       {
-        "term": "patients",
-        "count": 6
+        "term": "health",
+        "count": 7
       },
       {
-        "term": "health",
+        "term": "cancer",
         "count": 6
       },
       {
@@ -48,15 +48,11 @@
         "count": 4
       },
       {
-        "term": "drugs",
+        "term": "cell",
         "count": 4
       },
       {
-        "term": "healthcare",
-        "count": 4
-      },
-      {
-        "term": "study",
+        "term": "nature",
         "count": 4
       },
       {
@@ -64,11 +60,15 @@
         "count": 4
       },
       {
-        "term": "crispr gene",
+        "term": "care",
+        "count": 4
+      },
+      {
+        "term": "type diabetes",
         "count": 2
       },
       {
-        "term": "gene therapy",
+        "term": "final results",
         "count": 2
       }
     ],
@@ -104,30 +104,30 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "42,945.00",
-        "change_pct": -4.35,
+        "display": "43,888.00",
+        "change_pct": -0.99,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,314.56",
-        "change_pct": -5.17,
+        "display": "1,356.13",
+        "change_pct": -1.92,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Ambient clinical documentation",
+    "term": "Hospital at home",
     "pos": "noun",
-    "domain": "Health IT",
-    "definition": "Software that listens to a consultation and drafts the clinical note automatically for the clinician to review.",
+    "domain": "Care delivery",
+    "definition": "A model that delivers acute, hospital-level care in the patient's own residence, supported by remote monitoring and visiting staff.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 16",
-    "definition": "edit · refresh · view Word of the day for December 16 Beethovenian adj (chiefly music) Of or relating to Ludwig van Beethoven, his style of music, or his theories of music composition.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261216000000/en",
+    "word": "Word of the day for December 17",
+    "definition": "edit · refresh · view Word of the day for December 17 according to adv Based on what is said or stated by; on the authority of; by the order of. Depending on.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261217000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -138,6 +138,34 @@
       "title": "Vertical Thinking in Medical Science",
       "kicker": "Depth Over Breadth",
       "articles": [
+        {
+          "id": "d88b550eda4e",
+          "title": "Spotting missed concussions in Home Alone wet bandits using FIFA inȷury criteria: cross sectional analysis",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101551.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Richard Weiler, Kerry Peek, Andreas Serner, Andy Massey, Osman Hassan Ahmed",
+          "published": "2026-12-16T23:31:17+00:00",
+          "summary": "AbstractObjectivesTo determine whether video analysis of the head impacts sustained by the so-called wet bandits (Harry and Marv) during attempted burglary in the popular festive film Home Alone, identified visible signs of suspected concussion according to the FIFA (Fédération Internationale de Football Association) injury spotter…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "6b4afff01dc6",
+          "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
+          "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Isabella Cueto",
+          "published": "2026-12-16T20:00:54+00:00",
+          "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
         {
           "id": "18455decbe3a",
           "title": "Cannabis prescribing: UK patients are being given high strength unproven products, government body warns",
@@ -153,46 +181,32 @@
           "words": 45
         },
         {
-          "id": "a2cffdf1185a",
-          "title": "Nepal: the health consequences of a flood do not end when the floodwaters recede",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101761.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Swaraj Rajbhandari",
-          "published": "2026-12-16T15:21:18+00:00",
-          "summary": "When I watched footage of the flash flooding after a glacier collapse in Nepal this August, I recognised places where I had once worked as a gynaecologist to improve maternal and newborn healthcare. In Rasuwa, three health facilities and a birthing centre were swept away.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "86b5b8268a63",
-          "title": "Senate hearing puts pressure on whole-leaf kratom",
-          "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Theresa Gaffney",
-          "published": "2026-12-16T12:52:53+00:00",
-          "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "ec81b0016f8e",
-          "title": "Low-dose computed tomography in individuals who have never smoked and those who have smoked: A retrospective cohort study in the Republic of Korea",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005316",
+          "id": "84faeee540df",
+          "title": "Risk-based screening is the future of cervical cancer prevention",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005321",
           "source": "PLOS Medicine",
           "section": "vertical-thinking",
-          "author": "Sang-Won Um",
-          "published": "2026-12-15T14:00:00+00:00",
-          "summary": "by Bo-Guen Kim, Yunjoo Im, Chohee Kim, So Yeon Kim, Jin-Young Lee, Danbee Kang, Byeong-Ho Jeong, Kyungjong Lee, Jihye Lim, You Jin Oh, Jonghoon Kim, Ho Yun Lee, Jung Hye Hwang, Sang-Won Um Background Low-Dose Computed Tomography (LDCT) screening reduces lung cancer mortality in people…",
-          "full_html": "<p>by Bo-Guen Kim, Yunjoo Im, Chohee Kim, So Yeon Kim, Jin-Young Lee, Danbee Kang, Byeong-Ho Jeong, Kyungjong Lee, Jihye Lim, You Jin Oh, Jonghoon Kim, Ho Yun Lee, Jung Hye Hwang, Sang-Won Um</p>\nBackground <p>Low-Dose Computed Tomography (LDCT) screening reduces lung cancer mortality in people with heavy smoking histories, but current guidelines exclude persons with a never-smoking history (PNSH), in whom a substantial proportion of lung cancers arise. We compared lung cancer incidence and mortality in PNSH and persons with an ever-smoking history (PESH) undergoing opportunistic LDCT.</p> Methods and findings <p>We retrospectively analyzed 59,008 adults aged ≥40 years who underwent opportunistic LDCT during health check-ups at the Center for Health Promotion, Samsung Medical Center, between 2008 and 2018. Cox models for lung cancer incidence across four sex–smoking groups were adjusted for age, family history, and cumulative LDCT examinations (time-varying). Among 23,067 PNSH and 35,941 PESH, 607 lung cancers were diagnosed over 507,805 person-years. Compared with male PNSH, adjusted hazard ratios (HRs) were 2.63 (95% CI [1.83, 3.78]) in female PNSH, 2.77 (95% CI [1.96, 3.90]) in male PESH, and 4.38 (95% CI [2.51, 7.67]) in female PESH; findings were consistent in complete-case analysis. Cancers in PNSH were mostly adenocarcinomas (95.2%), subsolid (78.2%), and stage 0–I (88.7%). Among patients with non-small cell lung cancer, mortality was associated with stage IV disease (HR 15.13) and solid nodules (HR 5.88), but not with sex–smoking group. Limitations include a single-center, self-selected population, self-reported smoking history, possibly missed external diagnoses, residual surveillance bias, and unavailable cause-specific mortality.</p> Conclusions <p>In this Korean cohort undergoing opportunistic LDCT, the adjusted lung cancer risk in female PNSH approached that in male PESH, suggesting that smoking history alone may not fully capture lung cancer risk. Because cancers in PNSH were predominantly early-stage subsolid adenocarcinomas, many of which may be indolent, a similar level of risk may not translate into an equivalent screening benefit. Randomized trials in risk-selected PNSH with lung cancer mortality endpoints are needed before expanding screening eligibility.</p>",
+          "author": "Julian Peto",
+          "published": "2026-12-16T14:00:00+00:00",
+          "summary": "by Clare Gilham, Julian Peto Primary HPV screening has made cervical screening much more sensitive, but many HPV positive women at very low risk of cancer are referred to colposcopy with little clinical gain.",
+          "full_html": null,
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 329
+          "words": 34
+        },
+        {
+          "id": "c40f09ffaf53",
+          "title": "A surviving beta cell subpopulation enriched in patients with T1D",
+          "url": "https://elifesciences.org/articles/112006",
+          "source": "eLife – Medicine",
+          "section": "vertical-thinking",
+          "author": "kevan.herold@yale.edu (Zuzuna Tobiasova)",
+          "published": "2026-12-16T00:00:00+00:00",
+          "summary": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset.",
+          "full_html": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset. Studying these surviving cells is challenging, and thus how they escape immune killing remains poorly understood. Here, we applied a gene regulatory network inference-based clustering approach on existing islet scRNAseq data from cadaveric donors with T1D, autoantibody-positive donors at risk for T1D, and non-diabetic donors to analyze beta cells from patients with established T1D. This approach identified a novel beta cell subtype enriched in T1D donors defined by the activity of several transcription factors which have well-characterized roles in beta cell survival, most notably IRF1. We found increased expression of immunomodulatory genes (e.g. <i>SOCS1/3</i>, <i>HLA-E</i>) as well as decreased expression of autoantigens and secretory genes, suggesting loss of cellular identity. We identified inflammatory cytokines as a driver of this phenotype by reanalyzing public data from primary human beta cells stimulated with inflammatory cytokines in vitro. We find a similar transcriptional program active in a subset of alpha cells, consistent with cell-extrinsic inflammatory cytokine signaling in vivo. We additionally use immunofluorescence to validate these findings. Overall, this study defines the features of surviving beta cells in patients with T1D, revealing several genes and pathways active in these cells as potential targets for T1D prevention and reversal.",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 228
         },
         {
           "id": "b65654ba2d88",
@@ -249,20 +263,6 @@
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "e365f8620aeb",
-          "title": "A targeted bispecific TGFBR2 antagonist antibody demonstrates cell selectivity and enhanced potency on human fibroblasts",
-          "url": "https://elifesciences.org/articles/112654",
-          "source": "eLife – Medicine",
-          "section": "vertical-thinking",
-          "author": "yang@surrozen.com (Yorick Post)",
-          "published": "2026-12-03T00:00:00+00:00",
-          "summary": "Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis.",
-          "full_html": "Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis. Although blocking TGFβ signaling has great therapeutic potential for cancer and fibrotic diseases such as idiopathic pulmonary fibrosis (IPF), preclinical and clinical studies revealed that non-specific alteration of the pathway can have severe adverse consequences; therefore, inhibiting TGFβ signaling in a cell-type-specific manner may avoid systemic toxic effects while preserving potential therapeutic effects. The parasitic helminth <i>Heligmosomoides polygyrus</i> has evolved cell-type-targeted modulators of TGFβ signaling. With insights from the development of other targeted signaling modulators and using the worm proteins as a guide, we sought to develop a human-fibroblast-targeted TGFBR2 antagonist. Here, we report mechanistic insights into the targeted worm TGFBR2 antagonist TGM6 and fusion proteins containing the TGM6 targeting domains. We created a bispecific antibody TGFBR2 antagonist that binds PDGFRA as a targeting receptor and demonstrates cell selectivity and enhanced potency in fibroblasts. Our findings suggest a viable path for developing targeted TGFβ signaling antagonists as therapeutics for cancer and tissue fibrosis.",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 177
         },
         {
           "id": "74e71c81c9f0",
@@ -431,20 +431,6 @@
           "license": "",
           "license_url": "",
           "words": 28
-        },
-        {
-          "id": "6852fb929955",
-          "title": "Surgical camera captures faint fluorescence without dimming operating room lights",
-          "url": "https://medicalxpress.com/news/2026-12-surgical-camera-captures-faint-fluorescence.html",
-          "source": "Medical Xpress – Surgery (Breaking)",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-14T21:20:04+00:00",
-          "summary": "During cancer surgery, a faint fluorescent signal can reveal a suspicious lesion or help locate a lymph node. But that signal can be overwhelmed by the bright lights surgeons need to see the tissue around it.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
         }
       ]
     },
@@ -573,69 +559,13 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "de4006ba4b3d",
-          "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
-          "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Ed Silverman",
-          "published": "2026-12-16T17:07:32+00:00",
-          "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
-        },
-        {
-          "id": "012f18a9a50e",
-          "title": "Biotech Showcase 2027",
-          "url": "https://medcitynews.com/2026/12/biotech-showcase-2027/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Peter Callaghan",
-          "published": "2026-12-16T16:30:00+00:00",
-          "summary": "[Sponsored] Biotech Showcase 2027 connects biotech innovators, investors, and industry leaders to drive partnerships, investment, and innovation.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "a293b3464352",
-          "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
-          "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Elaine Chen",
-          "published": "2026-12-16T14:40:48+00:00",
-          "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "b3aa945ee88c",
-          "title": "A Telehealth Rule Gives Clinics Permission — It Does Not Give Them A Program",
-          "url": "https://medcitynews.com/2026/12/a-telehealth-rule-gives-clinics-permission-does-not-give-them-a-program/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Phil Atteberry",
-          "published": "2026-12-16T14:37:00+00:00",
-          "summary": "Qualified practitioners get a permanent path to prescribe controlled medications by telemedicine without a prior in-person evaluation. For healthcare facilities, big and small, that is a real opportunity.Many clinics will assume these three things come with it.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
-        },
-        {
-          "id": "894b719bd492",
-          "title": "The age-varying association between BMI and height-for-age in Vietnamese schoolchildren: a sex-stratified quantile regression study",
-          "url": "https://www.nature.com/articles/s41598-026-84308-2",
+          "id": "7c4ea4f6173c",
+          "title": "The effects of infection containment policies with weak legal enforcement",
+          "url": "https://www.nature.com/articles/s41598-026-72222-6",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
-          "published": "2026-12-16T00:00:00+00:00",
+          "published": "2026-12-17T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -643,9 +573,65 @@
           "words": 0
         },
         {
-          "id": "bb7b11de80ca",
-          "title": "AI-driven healthcare cost modeling with prior-guided neural distribution estimation",
-          "url": "https://www.nature.com/articles/s41746-026-03658-3",
+          "id": "d0d7fb69423d",
+          "title": "What Should Healthcare Leaders Learn from California’s New Workplace Violence Law?",
+          "url": "https://medcitynews.com/2026/12/what-should-healthcare-leaders-learn-from-californias-new-workplace-violence-law/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Jenna Congdon",
+          "published": "2026-12-16T23:45:00+00:00",
+          "summary": "Under the new state law, hospitals will be required to implement automated weapons screenings and maintain security staffing at their main public entrance, emergency department entrance, and labor and delivery entrance.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "f3c36e512d50",
+          "title": "Elevance Health Launches Alternative Health Plan",
+          "url": "https://medcitynews.com/2026/12/elevance-health-launches-alternative-health-plan/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Marissa Plescia",
+          "published": "2026-12-16T23:17:35+00:00",
+          "summary": "Elevance Health introduced a new alternative health plan for employers called Clear Choice Flex.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "ddc2d6a3d1c0",
+          "title": "STAT+: Were your 2026 health AI predictions right?",
+          "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Brittany Trang",
+          "published": "2026-12-16T18:26:10+00:00",
+          "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "17507e3cb406",
+          "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+          "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Chelsea Cirruzzo",
+          "published": "2026-12-16T18:20:49+00:00",
+          "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "887bc599ab46",
+          "title": "Constructing and auditing pseudolongitudinal health-state scaffolds from cross-sectional deidentified examination records",
+          "url": "https://www.nature.com/articles/s41746-026-03616-z",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -713,18 +699,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "95b4520b41f8",
-          "title": "Calls for public inquiry over new maternity hospital delays",
-          "url": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
+          "id": "2d9840d4c45c",
+          "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+          "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+          "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "",
-          "published": "2026-12-16T17:22:41+00:00",
-          "summary": "The project is now more than a decade overdue and will cost more than £100m.",
+          "author": "Ian Sample Science editor",
+          "published": "2026-12-16T23:30:57+00:00",
+          "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harm A common antiviral treatment for the flu does not improve survival in critically ill patients and may even cause harm, according to a clinical trial that assessed the drug’s effectiveness…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 45
+        },
+        {
+          "id": "40a6308f11ce",
+          "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+          "url": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-16T23:02:07+00:00",
+          "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "450ce00f4a43",
+          "title": "'We're essentially still kids': The young Scots facing homelessness",
+          "url": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-16T22:49:31+00:00",
+          "summary": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "3dd396da3759",
+          "title": "Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements",
+          "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Julie Appleby",
+          "published": "2026-12-16T21:50:40+00:00",
+          "summary": "The announcement came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new Affordable Care Act identity verification requirements.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
         },
         {
           "id": "e2d4dbd682e9",
@@ -781,48 +809,6 @@
           "license": "",
           "license_url": "",
           "words": 31
-        },
-        {
-          "id": "fc5f00c07871",
-          "title": "New Maternity Billing System Rollout Is No Bundle of Joy",
-          "url": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "Michelle Andrews",
-          "published": "2026-12-16T10:00:00+00:00",
-          "summary": "For patients who are expecting, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
-        },
-        {
-          "id": "b73bb8527713",
-          "title": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
-          "url": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Fiona Sturges",
-          "published": "2026-12-16T09:00:33+00:00",
-          "summary": "A Christian pop star finds liberation through books, but something about her journey of awakening jars In the dying days of Julianna Glasse’s marriage, her husband, the American baseball star Ben Zobrist, called her upstairs to their bedroom.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "005526fe5ab3",
-          "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-16T06:14:06+00:00",
-          "summary": "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
         }
       ]
     }
@@ -872,13 +858,6 @@
     },
     {
       "name": "Medical Xpress – Surgery",
-      "site": "https://medicalxpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Medical Xpress – Surgery (Breaking)",
       "site": "https://medicalxpress.com",
       "license": "",
       "license_url": "",
@@ -1030,6 +1009,6 @@
     "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f9e78fc4920>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
