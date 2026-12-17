@@ -5,18 +5,18 @@
     "date": "2026-12-17",
     "date_long": "Thursday, 17 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-17T05:54+05:30",
+    "generated_at": "2026-12-17T19:03+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 45,
+    "total_articles": 44,
     "reading_minutes": 7,
     "source_count": 26,
     "full_text_count": 1,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 5,
+      "surgery": 4,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 1,
@@ -24,51 +24,51 @@
     },
     "keywords": [
       {
-        "term": "patients",
-        "count": 8
+        "term": "cancer",
+        "count": 9
       },
       {
         "term": "health",
-        "count": 7
-      },
-      {
-        "term": "cancer",
         "count": 6
       },
       {
-        "term": "published online",
+        "term": "patients",
+        "count": 6
+      },
+      {
+        "term": "healthcare",
+        "count": 5
+      },
+      {
+        "term": "risk",
+        "count": 5
+      },
+      {
+        "term": "medicine",
+        "count": 5
+      },
+      {
+        "term": "disease",
+        "count": 5
+      },
+      {
+        "term": "treatment",
         "count": 5
       },
       {
         "term": "online december",
-        "count": 4
+        "count": 3
       },
       {
-        "term": "safety",
-        "count": 4
+        "term": "published online",
+        "count": 3
       },
       {
-        "term": "cell",
-        "count": 4
+        "term": "gene therapy",
+        "count": 3
       },
       {
-        "term": "nature",
-        "count": 4
-      },
-      {
-        "term": "medicine",
-        "count": 4
-      },
-      {
-        "term": "care",
-        "count": 4
-      },
-      {
-        "term": "type diabetes",
-        "count": 2
-      },
-      {
-        "term": "final results",
+        "term": "exagamglogene autotemcel",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "43,888.00",
-        "change_pct": -0.99,
+        "display": "45,492.00",
+        "change_pct": 3.77,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,356.13",
-        "change_pct": -1.92,
+        "display": "1,436.65",
+        "change_pct": 4.77,
         "source": "CoinGecko"
       }
     ]
@@ -139,42 +139,42 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "d88b550eda4e",
-          "title": "Spotting missed concussions in Home Alone wet bandits using FIFA inȷury criteria: cross sectional analysis",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101551.short?rss=1",
+          "id": "d8017175de72",
+          "title": "When is Tamiflu actually effective? New research puts antiviral to test",
+          "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Amanda Erickson",
+          "published": "2026-12-17T13:22:36+00:00",
+          "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "3222ccacbbc7",
+          "title": "Flu levels are “way above” normal as hospitals brace for “second spike after Christmas”",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101776.short?rss=1",
           "source": "The BMJ",
           "section": "vertical-thinking",
-          "author": "Richard Weiler, Kerry Peek, Andreas Serner, Andy Massey, Osman Hassan Ahmed",
-          "published": "2026-12-16T23:31:17+00:00",
-          "summary": "AbstractObjectivesTo determine whether video analysis of the head impacts sustained by the so-called wet bandits (Harry and Marv) during attempted burglary in the popular festive film Home Alone, identified visible signs of suspected concussion according to the FIFA (Fédération Internationale de Football Association) injury spotter…",
+          "author": "Elisabeth Mahase",
+          "published": "2026-12-17T12:26:05+00:00",
+          "summary": "Hospitals are continuing to struggle with the number of patients admitted with flu hitting the second highest level ever recorded, NHS England has warned.The health service said that, although flu hospital admissions have marginally declined since last week—from a record daily average high of 5793…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "6b4afff01dc6",
-          "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
-          "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Isabella Cueto",
-          "published": "2026-12-16T20:00:54+00:00",
-          "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "18455decbe3a",
-          "title": "Cannabis prescribing: UK patients are being given high strength unproven products, government body warns",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101771.short?rss=1",
+          "id": "12c95b2bef3e",
+          "title": "Partha Kar: The physician assistant protocol was reȷected—now the colleges must take ownership",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101770.short?rss=1",
           "source": "The BMJ",
           "section": "vertical-thinking",
-          "author": "Deborah Cohen",
-          "published": "2026-12-16T17:01:19+00:00",
-          "summary": "Widespread private prescribing of high strength, unlicensed cannabis products poses safety risks and seems to fall outside the intended scope of legislation, the UK government’s drug advisory body has warned.A review by the Advisory Council on the Misuse of Drugs (ACMD)1 called for tighter rules…",
+          "author": "Partha Kar",
+          "published": "2026-12-17T11:11:16+00:00",
+          "summary": "drparthakar@gmail.com“We could still have a more sensible discussion about how to help existing physician associates integrate into the healthcare system with more training and how to start newer physician associates with defined national scope.”I wrote those words in September 2024, but more than two years…",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -193,6 +193,20 @@
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "words": 34
+        },
+        {
+          "id": "3474e3ee5499",
+          "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Xiuning Le Lin Wu Gennaro Daniele Tsung-Ying Yang Shun Lu Herbert Loong Yuki Shinno Lin Li Silvia Novello Yong Fang Xiaorong Dong Gerrina Ruiter Jun Zhao Nicolas Girard Liyun Miao Seigo Katakura Kazumi Nishino Ingel Demedts Pasi A. Jänne Koichi Goto Hye Ryun Kim Boon Cher Goh Daniel S.W. Tan Rui Li Andreas Schlicker Vadim Bernard-Gauthier Paolo Grassi Tae Min Kim and Arsela Prelajthe SOHO-01 Investigators*",
+          "published": "2026-12-16T10:00:01+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 24, Page 2424-2435, December 17, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
         },
         {
           "id": "c40f09ffaf53",
@@ -263,20 +277,6 @@
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "74e71c81c9f0",
-          "title": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer",
-          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608323?af=R&rss=currentIssue",
-          "source": "NEJM",
-          "section": "vertical-thinking",
-          "author": "Thomas Powles Enrique Grande Giuseppe Simone Alfonso Gómez de Liaño Marco Maruzzo Pedro Isaacsson Velho Eiji Kikuchi Toan Quang Vu Lazar Popovic Timuçin Çil Gwenaelle Gravis Robert Radkowski Luis Raúl Novelo Hernández Hernán Javier Cutuli Aristotelis Bamias Thomas Bauernhofer Michel Pavic Yoon Ji Choi Chao-Hsiang Chang Hiroshi Kitamura Jonathan E. Rosenberg Jacqui Rowbottom Svetlana Ho Ashok Gupta and Alexandra Drakakithe VOLGA Investigators*",
-          "published": "2026-10-24T02:31:02+00:00",
-          "summary": "New England Journal of Medicine, Volume 395, Issue 23, Page 2306-2318, December 10, 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
         }
       ]
     },
@@ -286,46 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "52b73c32d58d",
-          "title": "Scientists make healthier bread using an ingredient we usually throw away",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+          "id": "3863608ce3fb",
+          "title": "Fluctuating blood pressure may be more dangerous than previously thought",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-16T12:50:50+00:00",
-          "summary": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch digestion…",
+          "published": "2026-12-17T13:07:29+00:00",
+          "summary": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 22
         },
         {
-          "id": "c06be567955a",
-          "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+          "id": "c76a3a5521dc",
+          "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-16T12:15:43+00:00",
-          "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead.",
+          "published": "2026-12-17T12:58:10+00:00",
+          "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 37
+          "words": 38
         },
         {
-          "id": "c68c136aa2f1",
-          "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+          "id": "85559b6fccae",
+          "title": "Your pet may not be the stress reliever you think it is",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-16T11:50:03+00:00",
-          "summary": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use.",
+          "published": "2026-12-17T12:49:19+00:00",
+          "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 39
         },
         {
           "id": "a809fc7dbde5",
@@ -363,28 +363,42 @@
       "kicker": "The Theatre",
       "articles": [
         {
-          "id": "f1d7ebc816cc",
-          "title": "Two laryngeal transplant cases highlight complex post-surgery infection and cancer risks",
-          "url": "https://www.news-medical.net/news/20261216/Two-laryngeal-transplant-cases-highlight-complex-post-surgery-infection-and-cancer-risks.aspx",
+          "id": "cf53ba58459f",
+          "title": "Study suggests fewer mammograms for low-risk women in forties",
+          "url": "https://www.news-medical.net/news/20261217/Study-suggests-fewer-mammograms-for-low-risk-women-in-forties.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-16T16:44:20+00:00",
-          "summary": "Laryngeal transplantation may restore voice and swallowing-related anatomy for selected patients, but postoperative management remains complex.",
+          "published": "2026-12-17T06:45:27+00:00",
+          "summary": "Personalized breast cancer screening could allow many women aged 40 to 49 to undergo fewer mammograms, a Singapore study suggests.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 20
         },
         {
-          "id": "c1e68dd90c4e",
-          "title": "Slow electrical brain waves help pinpoint seizure origins for surgery",
-          "url": "https://www.news-medical.net/news/20261216/Slow-electrical-brain-waves-help-pinpoint-seizure-origins-for-surgery.aspx",
+          "id": "dcb1056637f3",
+          "title": "Simple antibiotic treatment reduces breast implant loss after reconstruction surgery",
+          "url": "https://www.news-medical.net/news/20261217/Simple-antibiotic-treatment-reduces-breast-implant-loss-after-reconstruction-surgery.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-16T16:36:50+00:00",
-          "summary": "Roughly 30% of people with epilepsy continue to experience seizures despite receiving medication. For many patients with a drug-resistant form of the condition, brain surgery offers a chance to become seizure-free.",
+          "published": "2026-12-17T06:43:00+00:00",
+          "summary": "For women undergoing breast reconstruction after breast cancer or risk-reducing mastectomy, losing an implant can mean further surgery, prolonged recovery, and sometimes abandoning reconstruction altogether.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "0886f0e2a695",
+          "title": "Lurie Children's begins offering gene therapy for OTOF-related hearing loss",
+          "url": "https://www.news-medical.net/news/20261216/Lurie-Childrens-begins-offering-gene-therapy-for-OTOF-related-hearing-loss.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-17T04:56:00+00:00",
+          "summary": "Ann & Robert H. Lurie Children's Hospital of Chicago is now one of few hospitals in the U.S. to provide OTARMENI gene therapy for children and adults with OTOF-related hearing loss.",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -403,34 +417,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "84bcbcc6997d",
-          "title": "UT Physicians launches one-stop clinic for pediatric movement disorders",
-          "url": "https://www.news-medical.net/news/20261216/UT-Physicians-launches-one-stop-clinic-for-pediatric-movement-disorders.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-16T11:37:10+00:00",
-          "summary": "During the season of joy and gratitude, UT Physicians has another reason to celebrate: A new space has officially opened for the Pediatric Movement Disorders Center, bringing a range of services and providers onto a single floor.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
-        },
-        {
-          "id": "c0a6053fe6c8",
-          "title": "After emergency surgery, intensive interventions may signal a difficult road ahead for older adults",
-          "url": "https://medicalxpress.com/news/2026-12-emergency-surgery-intensive-interventions-difficult.html",
-          "source": "Medical Xpress – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-15T13:10:01+00:00",
-          "summary": "Most older adults in a national study did not need an unplanned intensive intervention after emergency general surgery. These are invasive but potentially life-sustaining procedures following major complications.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
         }
       ]
     },
@@ -468,18 +454,32 @@
           "words": 45
         },
         {
-          "id": "c31358c928af",
-          "title": "Tree nut consumption linked to healthier gut microbiome and and lower type 2 diabetes risk",
-          "url": "https://www.news-medical.net/news/20261216/Tree-nut-consumption-linked-to-healthier-gut-microbiome-and-and-lower-type-2-diabetes-risk.aspx",
+          "id": "d89b9b58c3d7",
+          "title": "New digital destination connects clinicians to trusted IBD research",
+          "url": "https://www.news-medical.net/news/20261217/New-digital-destination-connects-clinicians-to-trusted-IBD-research.aspx",
           "source": "News-Medical – Gastroenterology",
           "section": "gastroenterology",
           "author": "",
-          "published": "2026-12-16T08:21:00+00:00",
-          "summary": "Regularly eating tree nuts, such as walnuts, is associated with particular gut microbes and favourable metabolic activity, which, in turn, are strongly linked to less weight gain and a lower risk of developing type 2 diabetes, finds research published online in the gastroenterology journal Gut.",
+          "published": "2026-12-17T07:27:18+00:00",
+          "summary": "As the science and treatment of inflammatory bowel disease (IBD) continue to evolve, healthcare professionals need efficient access to trusted research, news, clinical guidance, and education.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 26
+        },
+        {
+          "id": "c6e2c15a75c5",
+          "title": "Noninvasive detection of gastric cancer using tongue imaging and tongue-coating microbial biomarkers",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07887-X/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Li Yuan, Yanan Wang, Zhuye Jie, Lingbin Du, Zhiyuan Xu, Shichuan Zhang, Yubo Ma, Xue Li, Juan Zhu, Libin Pan, Can Hu, Jingrong Mao, Xiaohe Sun, Xiaodong Chen, Weiyang He, Jiancheng Sun, Zhichao Zheng, Guoliang Zheng, Qicheng Lu, Luchuan Chen, Zaisheng Ye, Yingwei Xue, Xiaojun Zhou, Baoping Jiao, Bin Lv, Yunfu Shi, Peizheng Zhao, Huaqiang You, Liang Wang, You You, Guihong Yuan, Xiaoliang Wang, Songquan Lin, Mingmei Wang, Rongzhou Li, Huanhai Xu, Yanyan Chen, Wei Cai, Tingsheng Ling, Jie Pan, Jingjing Lou, Yunfei Jiang, Jiang Liu, Xiaodan Zhu, Dongya Chen, Yan Wang, Junli Huang, Danyun Li, Guodong Li, Chengdong Peng, Haoyu Zhang, Xin Tong, Jiedan Lin, Liang Xiao, Xin Jin, Huanming Yang, Jian Wang, Xun Xu, Shengjie Zhang, Lin Yang, Bo Zhang, Haibo Cheng, Tao Zhang, Xiangdong Cheng",
+          "published": "2026-12-16T00:00:00+00:00",
+          "summary": "Gastric cancer (GC) screening in asymptomatic populations remains challenging because endoscopy is resource-intensive and difficult to implement at scale. Tongue imaging and tongue-coating microbial signatures may provide accessible strategies for identifying individuals at increased GC risk and prioritize endoscopic evaluation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
         },
         {
           "id": "5aaeb8c404d1",
@@ -508,20 +508,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "4d97e2b7add7",
-          "title": "A case for motilin in gut–brain signalling modulating appetite and eating behaviour",
-          "url": "https://www.nature.com/articles/s41575-026-01293-7",
-          "source": "Nature Reviews Gastroenterology & Hepatology",
-          "section": "gastroenterology",
-          "author": "Jan Tack",
-          "published": "2026-12-14T00:00:00+00:00",
-          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 14 December 2026; doi:10.1038/s41575-026-01293-7 A case for motilin in gut–brain signalling modulating appetite and eating behaviour",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
         },
         {
           "id": "60ed44cef1d6",
@@ -559,9 +545,65 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "7c4ea4f6173c",
-          "title": "The effects of infection containment policies with weak legal enforcement",
-          "url": "https://www.nature.com/articles/s41598-026-72222-6",
+          "id": "8c8779825c38",
+          "title": "Beyond Efficiency: Rethinking the Role of the Care Team",
+          "url": "https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Brittany Cianflone",
+          "published": "2026-12-17T12:30:00+00:00",
+          "summary": "[Sponsored] The future of healthcare should be defined not by greater efficiency alone, but by a more human approach to care.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "4777812243d3",
+          "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+          "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Matthew Herper",
+          "published": "2026-12-17T11:45:00+00:00",
+          "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "55277ae29a6f",
+          "title": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+          "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Jane Simpson",
+          "published": "2026-12-17T09:30:00+00:00",
+          "summary": "When it comes to family medicine, “medical schools have a messaging problem.”",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "6a1248da6b6d",
+          "title": "Ventriculoarterial coupling and its components vary across patients at a post-resuscitation assessment during norepinephrine-supported septic shock",
+          "url": "https://www.nature.com/articles/s41598-026-83966-6",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-17T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "3fbddc1f6cd0",
+          "title": "Region-guided diffusion reduces identity leakage in ECG data sharing",
+          "url": "https://www.nature.com/articles/s41598-026-83236-5",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -585,62 +627,6 @@
           "license": "",
           "license_url": "",
           "words": 31
-        },
-        {
-          "id": "f3c36e512d50",
-          "title": "Elevance Health Launches Alternative Health Plan",
-          "url": "https://medcitynews.com/2026/12/elevance-health-launches-alternative-health-plan/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Marissa Plescia",
-          "published": "2026-12-16T23:17:35+00:00",
-          "summary": "Elevance Health introduced a new alternative health plan for employers called Clear Choice Flex.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "ddc2d6a3d1c0",
-          "title": "STAT+: Were your 2026 health AI predictions right?",
-          "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Brittany Trang",
-          "published": "2026-12-16T18:26:10+00:00",
-          "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
-        },
-        {
-          "id": "17507e3cb406",
-          "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
-          "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Chelsea Cirruzzo",
-          "published": "2026-12-16T18:20:49+00:00",
-          "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "887bc599ab46",
-          "title": "Constructing and auditing pseudolongitudinal health-state scaffolds from cross-sectional deidentified examination records",
-          "url": "https://www.nature.com/articles/s41746-026-03616-z",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-16T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "a6ce6c799899",
@@ -699,18 +685,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "2d9840d4c45c",
-          "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
-          "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
-          "source": "The Guardian – Health",
+          "id": "b1fafd57f3fa",
+          "title": "How to stop trying to fix yourself and unlock contentment",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+          "source": "NPR – Health",
           "section": "related-articles",
-          "author": "Ian Sample Science editor",
-          "published": "2026-12-16T23:30:57+00:00",
-          "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harm A common antiviral treatment for the flu does not improve survival in critically ill patients and may even cause harm, according to a clinical trial that assessed the drug’s effectiveness…",
+          "author": "Allison Aubrey",
+          "published": "2026-12-17T12:00:00+00:00",
+          "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 33
+        },
+        {
+          "id": "3747fa1c1347",
+          "title": "'Walking soccer' keeps athletes on the field into old age",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Kyle Norris",
+          "published": "2026-12-17T10:06:00+00:00",
+          "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "70297038444c",
+          "title": "Listen to the Latest ‘KFF Health News Minute’",
+          "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-17T10:01:06+00:00",
+          "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "f6512f7e209a",
+          "title": "Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost",
+          "url": "https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-17T10:00:00+00:00",
+          "summary": "Parents and patients pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and among prominent players in the Trump administration.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
         },
         {
           "id": "40a6308f11ce",
@@ -719,7 +747,7 @@
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-16T23:02:07+00:00",
+          "published": "2026-12-17T07:25:12+00:00",
           "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
           "full_html": null,
           "license": "",
@@ -733,7 +761,7 @@
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-16T22:49:31+00:00",
+          "published": "2026-12-17T05:58:29+00:00",
           "summary": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
           "full_html": null,
           "license": "",
@@ -741,74 +769,32 @@
           "words": 24
         },
         {
-          "id": "3dd396da3759",
-          "title": "Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements",
-          "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "Julie Appleby",
-          "published": "2026-12-16T21:50:40+00:00",
-          "summary": "The announcement came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new Affordable Care Act identity verification requirements.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
-        },
-        {
-          "id": "e2d4dbd682e9",
-          "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Michelle Andrews",
-          "published": "2026-12-16T16:32:04+00:00",
-          "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "c53959c31cdf",
-          "title": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Bethan McKernan Wales correspondent",
-          "published": "2026-12-16T15:10:02+00:00",
-          "summary": "Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board A Welsh health board, one of the most troubled in the UK, has been criticised for “serious failings” that contributed to two recent patient deaths.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 40
-        },
-        {
-          "id": "cc96b31a8f3f",
-          "title": "Gadi Eisenkot’s fragile new government in Israel faces huge challenges",
-          "url": "https://theconversation.com/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015",
+          "id": "62b0cee4778b",
+          "title": "The UN can’t agree on a new secretary-general. What happens now?",
+          "url": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357",
           "source": "The Conversation",
           "section": "related-articles",
-          "author": "Eitan Tzelgov, Associate Professor, Politics, University of East Anglia",
-          "published": "2026-12-16T13:58:45+00:00",
-          "summary": "Gadi Eisenkot has cobbled together a disparate coalition with many competing policy aims.",
+          "author": "Ramesh Thakur, Professor of International Relations, Australian National University",
+          "published": "2026-12-17T05:08:52+00:00",
+          "summary": "UN Secretary-General António Guterres will finish his term at the end of 2026, and the nations of the world can’t settle on a successor.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 13
+          "words": 24
         },
         {
-          "id": "5955485477c2",
-          "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
-          "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
-          "source": "KFF Health News",
+          "id": "2d9840d4c45c",
+          "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+          "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+          "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Hannah Norman",
-          "published": "2026-12-16T10:00:00+00:00",
-          "summary": "Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major hospital systems that don’t meet price limits set by the state.",
+          "author": "Ian Sample Science editor",
+          "published": "2026-12-16T23:30:57+00:00",
+          "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harm A common antiviral treatment for the flu does not improve survival in critically ill patients and may even cause harm, according to a clinical trial that assessed the drug’s effectiveness…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 45
         }
       ]
     }
