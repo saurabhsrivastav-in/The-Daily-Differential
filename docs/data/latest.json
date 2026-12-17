@@ -2,73 +2,73 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-17",
-    "date_long": "Thursday, 17 December 2026",
+    "date": "2026-12-18",
+    "date_long": "Friday, 18 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-17T19:03+05:30",
+    "generated_at": "2026-12-18T03:49+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 44,
-    "reading_minutes": 7,
-    "source_count": 26,
-    "full_text_count": 1,
+    "reading_minutes": 8,
+    "source_count": 25,
+    "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 5,
-      "surgery": 4,
+      "medicine": 3,
+      "surgery": 5,
       "gastroenterology": 8,
       "medical-trends": 8,
-      "lectures": 1,
+      "lectures": 2,
       "related-articles": 8
     },
     "keywords": [
       {
-        "term": "cancer",
-        "count": 9
-      },
-      {
         "term": "health",
-        "count": 6
+        "count": 11
       },
       {
         "term": "patients",
         "count": 6
       },
       {
-        "term": "healthcare",
-        "count": 5
-      },
-      {
-        "term": "risk",
-        "count": 5
-      },
-      {
-        "term": "medicine",
-        "count": 5
-      },
-      {
         "term": "disease",
         "count": 5
       },
       {
-        "term": "treatment",
-        "count": 5
+        "term": "study",
+        "count": 4
       },
       {
-        "term": "online december",
-        "count": 3
+        "term": "medicine",
+        "count": 4
+      },
+      {
+        "term": "cell",
+        "count": 4
+      },
+      {
+        "term": "care",
+        "count": 4
+      },
+      {
+        "term": "treatment",
+        "count": 4
       },
       {
         "term": "published online",
         "count": 3
       },
       {
-        "term": "gene therapy",
+        "term": "online december",
         "count": 3
       },
       {
-        "term": "exagamglogene autotemcel",
+        "term": "trump administration",
+        "count": 3
+      },
+      {
+        "term": "lung cancer",
         "count": 2
       }
     ],
@@ -76,52 +76,52 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9342",
-        "change_pct": 0.27,
+        "display": "0.9336",
+        "change_pct": -0.07,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7837",
-        "change_pct": 0.51,
+        "display": "0.7828",
+        "change_pct": -0.11,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.10",
-        "change_pct": 0.11,
+        "display": "92.30",
+        "change_pct": 0.22,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "162.01",
-        "change_pct": -0.02,
+        "display": "161.19",
+        "change_pct": -0.51,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,492.00",
-        "change_pct": 3.77,
+        "display": "45,827.00",
+        "change_pct": 4.16,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,436.65",
-        "change_pct": 4.77,
+        "display": "1,485.33",
+        "change_pct": 9.99,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Hospital at home",
+    "term": "Prehabilitation",
     "pos": "noun",
-    "domain": "Care delivery",
-    "definition": "A model that delivers acute, hospital-level care in the patient's own residence, supported by remote monitoring and visiting staff.",
+    "domain": "Surgery",
+    "definition": "A programme of exercise, nutrition and psychological preparation undertaken before an operation to improve recovery.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -139,18 +139,46 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "d8017175de72",
-          "title": "When is Tamiflu actually effective? New research puts antiviral to test",
-          "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+          "id": "f3dda816cd1b",
+          "title": "STAT+: CDC backs vaccines in measles fight",
+          "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Amanda Erickson",
-          "published": "2026-12-17T13:22:36+00:00",
-          "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds.",
+          "author": "John Wilkerson",
+          "published": "2026-12-17T15:16:50+00:00",
+          "summary": "Time is running out for the Senate to pass a major health package, and vaccines are a major component of the CDC plan to fight measles.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 26
+        },
+        {
+          "id": "b4f4ad594194",
+          "title": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005322",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Naveed Sattar",
+          "published": "2026-12-17T14:00:00+00:00",
+          "summary": "by Frederick Ho, Jaana Pentti, Mika Kivimäki, Naveed Sattar Background Body mass index (BMI) has been linked to the risk for multiple long-term conditions (MLTCs).",
+          "full_html": "<p>by Frederick Ho, Jaana Pentti, Mika Kivimäki, Naveed Sattar</p>\nBackground <p>Body mass index (BMI) has been linked to the risk for multiple long-term conditions (MLTCs). However, many consider waist circumference (WC) or waist-to-height ratio (WHtR) to be superior to BMI for obesity classification in most people. This study compared associations of obesity defined using these three measures with clinical outcomes, including across different BMI distributions.</p> Methods and findings <p>Using data from the UK Biobank cohort study, we investigated the associations of the three adiposity measures with 78 incident conditions, MLTCs, and mortality using Cox proportional hazards models adjusted for age, sex, deprivation, physical activity, dietary quality, smoking and alcohol consumption. Differences in population attributable fractions (PAFs) were used to compare categorical WC and WHtR with BMI at the population level. Analyses were repeated among different BMI subgroups and validated in the Whitehall cohort study. In the UK Biobank cohort of 495,911 adults with a mean follow-up of 13.7 years, obesity defined using either BMI, WC, or WHtR were associated with higher risks of most included outcomes. WHtR-defined obesity generally had the strongest associations, followed by WC- and BMI-defined obesity, with some exceptions, e.g., osteoarthritis. However, WC and WHtR had only 0.18 and 0.19 percentage points higher PAFs for mortality, respectively, compared with BMI and notably, any meaningful gains in PAF were only evident in those with BMI between 25 and 29.9. This result was replicated in the Whitehall study of 7,973 participants with a mean follow-up of 28.6 years. The observational design precludes causal inference, and the predominantly white UK cohorts may limit generalisability to other populations.</p> Conclusions <p>Overall, replacing BMI with waist-based measures did not appear to improve identification of obesity-related MLTC risk. However, waist-based measures may offer additional information on disease risk among individuals who are overweight (BMI &lt; 30).</p>",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 302
+        },
+        {
+          "id": "cb501f59aff1",
+          "title": "The pope versus Cyclopes: a year of blurring humanness",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101756.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Kamran Abbasi",
+          "published": "2026-12-17T13:16:12+00:00",
+          "summary": "kabbasi@bmj.comWhat is health is a hard question to answer. It means more than the absence of disease. For a start, it’s about happiness, fulfilment, and being free of worries. But perhaps we must attempt another question first: what is it to be human?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
         },
         {
           "id": "3222ccacbbc7",
@@ -165,34 +193,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "12c95b2bef3e",
-          "title": "Partha Kar: The physician assistant protocol was reȷected—now the colleges must take ownership",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101770.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Partha Kar",
-          "published": "2026-12-17T11:11:16+00:00",
-          "summary": "drparthakar@gmail.com“We could still have a more sensible discussion about how to help existing physician associates integrate into the healthcare system with more training and how to start newer physician associates with defined national scope.”I wrote those words in September 2024, but more than two years…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "84faeee540df",
-          "title": "Risk-based screening is the future of cervical cancer prevention",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005321",
-          "source": "PLOS Medicine",
-          "section": "vertical-thinking",
-          "author": "Julian Peto",
-          "published": "2026-12-16T14:00:00+00:00",
-          "summary": "by Clare Gilham, Julian Peto Primary HPV screening has made cervical screening much more sensitive, but many HPV positive women at very low risk of cancer are referred to colposcopy with little clinical gain.",
-          "full_html": null,
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 34
         },
         {
           "id": "3474e3ee5499",
@@ -326,34 +326,6 @@
           "license": "",
           "license_url": "",
           "words": 39
-        },
-        {
-          "id": "a809fc7dbde5",
-          "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-          "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-          "source": "FDA – Press Announcements",
-          "section": "medicine",
-          "author": "FDA",
-          "published": "2026-12-15T16:37:40+00:00",
-          "summary": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 37
-        },
-        {
-          "id": "952b5f3fe183",
-          "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-          "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-          "source": "FDA – Press Announcements",
-          "section": "medicine",
-          "author": "FDA",
-          "published": "2026-12-15T14:52:27+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 0
         }
       ]
     },
@@ -363,46 +335,60 @@
       "kicker": "The Theatre",
       "articles": [
         {
-          "id": "cf53ba58459f",
-          "title": "Study suggests fewer mammograms for low-risk women in forties",
-          "url": "https://www.news-medical.net/news/20261217/Study-suggests-fewer-mammograms-for-low-risk-women-in-forties.aspx",
+          "id": "6e9a64989215",
+          "title": "Where you live may be linked to how quickly plaque builds up in your arteries",
+          "url": "https://www.news-medical.net/news/20261217/Where-you-live-may-be-linked-to-how-quickly-plaque-builds-up-in-your-arteries.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-17T06:45:27+00:00",
-          "summary": "Personalized breast cancer screening could allow many women aged 40 to 49 to undergo fewer mammograms, a Singapore study suggests.",
+          "published": "2026-12-17T21:42:00+00:00",
+          "summary": "A four-year study of 2,991 adults in northeastern Spain linked residence above 421 m to greater arterial plaque progression among people with existing atherosclerosis.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 24
         },
         {
-          "id": "dcb1056637f3",
-          "title": "Simple antibiotic treatment reduces breast implant loss after reconstruction surgery",
-          "url": "https://www.news-medical.net/news/20261217/Simple-antibiotic-treatment-reduces-breast-implant-loss-after-reconstruction-surgery.aspx",
+          "id": "c7c8376297c0",
+          "title": "New stroke guidelines urge faster hospital response for intracerebral hemorrhage",
+          "url": "https://www.news-medical.net/news/20261217/New-stroke-guidelines-urge-faster-hospital-response-for-intracerebral-hemorrhage.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-17T06:43:00+00:00",
-          "summary": "For women undergoing breast reconstruction after breast cancer or risk-reducing mastectomy, losing an implant can mean further surgery, prolonged recovery, and sometimes abandoning reconstruction altogether.",
+          "published": "2026-12-17T18:29:05+00:00",
+          "summary": "When bleeding occurs in brain tissue, rapid diagnosis and coordinated care can be critical to limiting further damage and improving the chance of recovery.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "a36dc4fe0667",
+          "title": "Simple treatment could help more women keep their breast implants after cancer surgery",
+          "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-17T18:00:13+00:00",
+          "summary": "For women undergoing breast reconstruction after breast cancer or risk-reducing mastectomy, losing an implant can mean further surgery, prolonged recovery and sometimes abandoning reconstruction altogether.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 25
         },
         {
-          "id": "0886f0e2a695",
-          "title": "Lurie Children's begins offering gene therapy for OTOF-related hearing loss",
-          "url": "https://www.news-medical.net/news/20261216/Lurie-Childrens-begins-offering-gene-therapy-for-OTOF-related-hearing-loss.aspx",
+          "id": "af1259364689",
+          "title": "UCSF Health adds state-of-the-art visualization technology to robotic lung cancer surgeries",
+          "url": "https://www.news-medical.net/news/20261217/UCSF-Health-adds-state-of-the-art-visualization-technology-to-robotic-lung-cancer-surgeries.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-17T04:56:00+00:00",
-          "summary": "Ann & Robert H. Lurie Children's Hospital of Chicago is now one of few hospitals in the U.S. to provide OTARMENI gene therapy for children and adults with OTOF-related hearing loss.",
+          "published": "2026-12-17T17:54:36+00:00",
+          "summary": "The thoracic surgery team at UCSF Health recently became one of the first medical centers in the U.S. to add state-of-the-art visualization technology to robotic lung cancer surgeries, allowing surgeons to precisely visualize a surgical pathway in an individual patient's anatomy.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 41
         },
         {
           "id": "159e9724eeb8",
@@ -468,27 +454,27 @@
           "words": 26
         },
         {
-          "id": "c6e2c15a75c5",
-          "title": "Noninvasive detection of gastric cancer using tongue imaging and tongue-coating microbial biomarkers",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07887-X/fulltext?rss=yes",
+          "id": "dda949867537",
+          "title": "How Industry Payments to Physicians Evade Public Disclosure",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07891-1/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "Li Yuan, Yanan Wang, Zhuye Jie, Lingbin Du, Zhiyuan Xu, Shichuan Zhang, Yubo Ma, Xue Li, Juan Zhu, Libin Pan, Can Hu, Jingrong Mao, Xiaohe Sun, Xiaodong Chen, Weiyang He, Jiancheng Sun, Zhichao Zheng, Guoliang Zheng, Qicheng Lu, Luchuan Chen, Zaisheng Ye, Yingwei Xue, Xiaojun Zhou, Baoping Jiao, Bin Lv, Yunfu Shi, Peizheng Zhao, Huaqiang You, Liang Wang, You You, Guihong Yuan, Xiaoliang Wang, Songquan Lin, Mingmei Wang, Rongzhou Li, Huanhai Xu, Yanyan Chen, Wei Cai, Tingsheng Ling, Jie Pan, Jingjing Lou, Yunfei Jiang, Jiang Liu, Xiaodan Zhu, Dongya Chen, Yan Wang, Junli Huang, Danyun Li, Guodong Li, Chengdong Peng, Haoyu Zhang, Xin Tong, Jiedan Lin, Liang Xiao, Xin Jin, Huanming Yang, Jian Wang, Xun Xu, Shengjie Zhang, Lin Yang, Bo Zhang, Haibo Cheng, Tao Zhang, Xiangdong Cheng",
-          "published": "2026-12-16T00:00:00+00:00",
-          "summary": "Gastric cancer (GC) screening in asymptomatic populations remains challenging because endoscopy is resource-intensive and difficult to implement at scale. Tongue imaging and tongue-coating microbial signatures may provide accessible strategies for identifying individuals at increased GC risk and prioritize endoscopic evaluation.",
+          "author": "Clara Beth Lafollette, David S. Goldberg",
+          "published": "2026-12-17T00:00:00+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
+          "words": 0
         },
         {
-          "id": "5aaeb8c404d1",
-          "title": "Genotype Specific Tumor Factors Associated with Fusobacterium nucleatum Infection in Proximal Colon Cancers",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07886-8/fulltext?rss=yes",
+          "id": "6a3a8b8ae25b",
+          "title": "Optimal Endoscopic Surveillance and Eradication Therapy in Barrett’s Esophagus: A Modeling Evaluation of a Clinical Trial",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07889-3/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "Agnes Premkumar, Koki Takeda, Minoru Koi, Yuki Aisu, Temitope O. Keku, John M. Carethers",
-          "published": "2026-12-16T00:00:00+00:00",
+          "author": "Ji Yoon Yoon, Danica M.N. van den Berg, Francesca Lim, Iris Lansdorp-Vogelaar, Chin Hur, Joel H. Rubenstein, the CISNET Esophagus Working Group",
+          "published": "2026-12-17T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -545,6 +531,48 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "ddc7af313524",
+          "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+          "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Ed Silverman",
+          "published": "2026-12-17T21:53:42+00:00",
+          "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "dcf0f413ccec",
+          "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
+          "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Margaret Manto",
+          "published": "2026-12-17T16:54:29+00:00",
+          "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "16e202e5ddd3",
+          "title": "Is Big MedTech Selling the Category Short?",
+          "url": "https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "John Erbey",
+          "published": "2026-12-17T14:24:00+00:00",
+          "summary": "Pharma has learned to sell the dramatic. MedTech has yet to learn to sell stability.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
           "id": "8c8779825c38",
           "title": "Beyond Efficiency: Rethinking the Role of the Care Team",
           "url": "https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/",
@@ -557,34 +585,6 @@
           "license": "",
           "license_url": "",
           "words": 21
-        },
-        {
-          "id": "4777812243d3",
-          "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-          "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Matthew Herper",
-          "published": "2026-12-17T11:45:00+00:00",
-          "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
-          "id": "55277ae29a6f",
-          "title": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-          "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Jane Simpson",
-          "published": "2026-12-17T09:30:00+00:00",
-          "summary": "When it comes to family medicine, “medical schools have a messaging problem.”",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 12
         },
         {
           "id": "6a1248da6b6d",
@@ -613,20 +613,6 @@
           "license": "",
           "license_url": "",
           "words": 0
-        },
-        {
-          "id": "d0d7fb69423d",
-          "title": "What Should Healthcare Leaders Learn from California’s New Workplace Violence Law?",
-          "url": "https://medcitynews.com/2026/12/what-should-healthcare-leaders-learn-from-californias-new-workplace-violence-law/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Jenna Congdon",
-          "published": "2026-12-16T23:45:00+00:00",
-          "summary": "Under the new state law, hospitals will be required to implement automated weapons screenings and maintain security staffing at their main public entrance, emergency department entrance, and labor and delivery entrance.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
         },
         {
           "id": "a6ce6c799899",
@@ -676,6 +662,20 @@
           "license": "",
           "license_url": "",
           "words": 40
+        },
+        {
+          "id": "deec3138b80d",
+          "title": "Embryo screening is advancing fast. Where's the line? | Noor Siddiqui",
+          "url": "http://go.ted.com/noorsiddiqui26",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-12-12T16:00:00+00:00",
+          "summary": "What if parents could know more about their future baby's health before a pregnancy even began?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
         }
       ]
     },
@@ -685,8 +685,78 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "a447cae8cc55",
+          "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Melody Schreiber",
+          "published": "2026-12-17T21:11:18+00:00",
+          "summary": "Sara Brenner says measles is spreading ‘around the world, not just the US’ in response to question on US outbreak and vaccines Sara Brenner, the new acting commissioner of the US Food and Drug Administration (FDA), faced difficult questions from staff on Thursday about her…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "0c0039315659",
+          "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+          "url": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington",
+          "published": "2026-12-17T19:55:25+00:00",
+          "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "af8252ffa7e1",
+          "title": "Comedian Rhod Gilbert paid off my overdraft, says BBC's Elis James",
+          "url": "https://www.bbc.co.uk/news/articles/c8e3969k2r59o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-17T18:31:52+00:00",
+          "summary": "The 58-year-old comedian says he is \"embracing life\" following his successful cancer treatment in Cardiff.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "d00c1eb5512d",
+          "title": "'Bug-ridden' IT system for GP practices down again - Cole-Hamilton",
+          "url": "https://www.bbc.co.uk/news/articles/cxg5rrer50vno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-17T17:02:30+00:00",
+          "summary": "The Scottish Liberal Democrat leader says a number of GP practices have alerted patients at \"the busiest time of the year\".",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "92faf9e71e8c",
+          "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Selena Simmons-Duffin",
+          "published": "2026-12-17T16:00:00+00:00",
+          "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
           "id": "b1fafd57f3fa",
-          "title": "How to stop trying to fix yourself and unlock contentment",
+          "title": "Forget the resolutions. 5 shifts to unlock joy",
           "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
           "source": "NPR – Health",
           "section": "related-articles",
@@ -697,20 +767,6 @@
           "license": "",
           "license_url": "",
           "words": 33
-        },
-        {
-          "id": "3747fa1c1347",
-          "title": "'Walking soccer' keeps athletes on the field into old age",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Kyle Norris",
-          "published": "2026-12-17T10:06:00+00:00",
-          "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
         },
         {
           "id": "70297038444c",
@@ -739,62 +795,6 @@
           "license": "",
           "license_url": "",
           "words": 25
-        },
-        {
-          "id": "40a6308f11ce",
-          "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
-          "url": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-17T07:25:12+00:00",
-          "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 12
-        },
-        {
-          "id": "450ce00f4a43",
-          "title": "'We're essentially still kids': The young Scots facing homelessness",
-          "url": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-17T05:58:29+00:00",
-          "summary": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "62b0cee4778b",
-          "title": "The UN can’t agree on a new secretary-general. What happens now?",
-          "url": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Ramesh Thakur, Professor of International Relations, Australian National University",
-          "published": "2026-12-17T05:08:52+00:00",
-          "summary": "UN Secretary-General António Guterres will finish his term at the end of 2026, and the nations of the world can’t settle on a successor.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "2d9840d4c45c",
-          "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
-          "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Ian Sample Science editor",
-          "published": "2026-12-16T23:30:57+00:00",
-          "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harm A common antiviral treatment for the flu does not improve survival in critically ill patients and may even cause harm, according to a clinical trial that assessed the drug’s effectiveness…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     }
@@ -804,13 +804,6 @@
       "name": "BBC News – Health",
       "site": "https://feeds.bbci.co.uk",
       "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "FDA – Press Announcements",
-      "site": "https://www.fda.gov",
-      "license": "US Government work (public domain)",
       "license_url": "",
       "full_text": false
     },
@@ -984,6 +977,7 @@
     }
   ],
   "errors": [
+    "FDA – Press Announcements: 401 Client Error: Unauthorized for url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
     "NIH – News Releases: 404 Client Error: Not Found for url: https://www.nih.gov/news-events/news-releases/rss.xml",
     "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
     "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
@@ -995,6 +989,6 @@
     "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fd9c6d3ab10>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }
