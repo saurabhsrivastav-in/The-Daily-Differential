@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-18",
-    "date_long": "Friday, 18 December 2026",
+    "date": "2026-12-19",
+    "date_long": "Saturday, 19 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-18T18:35+05:30",
+    "generated_at": "2026-12-19T03:43+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 48,
-    "reading_minutes": 8,
+    "total_articles": 47,
+    "reading_minutes": 9,
     "source_count": 27,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 7,
+      "surgery": 6,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 2,
@@ -24,39 +24,35 @@
     },
     "keywords": [
       {
-        "term": "disease",
-        "count": 8
-      },
-      {
-        "term": "patients",
-        "count": 7
+        "term": "health",
+        "count": 12
       },
       {
         "term": "cancer",
-        "count": 7
+        "count": 8
       },
       {
         "term": "surgery",
         "count": 7
       },
       {
-        "term": "treatment",
+        "term": "help",
+        "count": 6
+      },
+      {
+        "term": "patients",
+        "count": 6
+      },
+      {
+        "term": "disease",
         "count": 5
       },
       {
-        "term": "risk",
+        "term": "trial",
         "count": 5
       },
       {
         "term": "medicine",
-        "count": 5
-      },
-      {
-        "term": "mental health",
-        "count": 4
-      },
-      {
-        "term": "cell",
         "count": 4
       },
       {
@@ -64,64 +60,68 @@
         "count": 3
       },
       {
+        "term": "online december",
+        "count": 3
+      },
+      {
         "term": "published online",
         "count": 3
       },
       {
-        "term": "online december",
-        "count": 3
+        "term": "final results",
+        "count": 2
       }
     ],
     "markets": [
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9336",
-        "change_pct": -0.07,
+        "display": "0.9342",
+        "change_pct": 0.07,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7828",
-        "change_pct": -0.11,
+        "display": "0.7815",
+        "change_pct": -0.17,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.30",
-        "change_pct": 0.22,
+        "display": "92.31",
+        "change_pct": 0.01,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.19",
-        "change_pct": -0.51,
+        "display": "161.50",
+        "change_pct": 0.19,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "44,289.00",
-        "change_pct": -2.8,
+        "display": "45,912.00",
+        "change_pct": 0.28,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,432.27",
-        "change_pct": -0.58,
+        "display": "1,525.89",
+        "change_pct": 2.64,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Prehabilitation",
+    "term": "Enhanced Recovery After Surgery (ERAS)",
     "pos": "noun",
     "domain": "Surgery",
-    "definition": "A programme of exercise, nutrition and psychological preparation undertaken before an operation to improve recovery.",
+    "definition": "An evidence-based perioperative pathway - early feeding, opioid-sparing analgesia, early mobilisation - that shortens recovery and reduces complications.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -167,60 +167,60 @@
           "words": 25
         },
         {
-          "id": "2123f1adfdb6",
-          "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
-          "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Annalisa Merelli",
-          "published": "2026-12-18T13:00:55+00:00",
-          "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "b4f4ad594194",
-          "title": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005322",
-          "source": "PLOS Medicine",
-          "section": "vertical-thinking",
-          "author": "Naveed Sattar",
-          "published": "2026-12-17T14:00:00+00:00",
-          "summary": "by Frederick Ho, Jaana Pentti, Mika Kivimäki, Naveed Sattar Background Body mass index (BMI) has been linked to the risk for multiple long-term conditions (MLTCs).",
-          "full_html": "<p>by Frederick Ho, Jaana Pentti, Mika Kivimäki, Naveed Sattar</p>\nBackground <p>Body mass index (BMI) has been linked to the risk for multiple long-term conditions (MLTCs). However, many consider waist circumference (WC) or waist-to-height ratio (WHtR) to be superior to BMI for obesity classification in most people. This study compared associations of obesity defined using these three measures with clinical outcomes, including across different BMI distributions.</p> Methods and findings <p>Using data from the UK Biobank cohort study, we investigated the associations of the three adiposity measures with 78 incident conditions, MLTCs, and mortality using Cox proportional hazards models adjusted for age, sex, deprivation, physical activity, dietary quality, smoking and alcohol consumption. Differences in population attributable fractions (PAFs) were used to compare categorical WC and WHtR with BMI at the population level. Analyses were repeated among different BMI subgroups and validated in the Whitehall cohort study. In the UK Biobank cohort of 495,911 adults with a mean follow-up of 13.7 years, obesity defined using either BMI, WC, or WHtR were associated with higher risks of most included outcomes. WHtR-defined obesity generally had the strongest associations, followed by WC- and BMI-defined obesity, with some exceptions, e.g., osteoarthritis. However, WC and WHtR had only 0.18 and 0.19 percentage points higher PAFs for mortality, respectively, compared with BMI and notably, any meaningful gains in PAF were only evident in those with BMI between 25 and 29.9. This result was replicated in the Whitehall study of 7,973 participants with a mean follow-up of 28.6 years. The observational design precludes causal inference, and the predominantly white UK cohorts may limit generalisability to other populations.</p> Conclusions <p>Overall, replacing BMI with waist-based measures did not appear to improve identification of obesity-related MLTC risk. However, waist-based measures may offer additional information on disease risk among individuals who are overweight (BMI &lt; 30).</p>",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 302
-        },
-        {
-          "id": "cb501f59aff1",
-          "title": "The pope versus Cyclopes: a year of blurring humanness",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101756.short?rss=1",
+          "id": "02d7801e74a7",
+          "title": "England’s vaccine gap hits deprived areas hardest, first official report shows",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101786.short?rss=1",
           "source": "The BMJ",
           "section": "vertical-thinking",
-          "author": "Kamran Abbasi",
-          "published": "2026-12-17T13:16:12+00:00",
-          "summary": "What is health is a hard question to answer. It means more than the absence of disease. For a start, it’s about happiness, fulfilment, and being free of worries. But perhaps we must attempt another question first: what is it to be human?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "3222ccacbbc7",
-          "title": "Flu levels are “way above” normal as hospitals brace for “second spike after Christmas”",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101776.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Elisabeth Mahase",
-          "published": "2026-12-17T12:26:05+00:00",
-          "summary": "Hospitals are continuing to struggle with the number of patients admitted with flu hitting the second highest level ever recorded, NHS England has warned.The health service said that, although flu hospital admissions have marginally declined since last week—from a record daily average high of 5793…",
+          "author": "Rosa Furneaux",
+          "published": "2026-12-18T16:51:24+00:00",
+          "summary": "Vaccination coverage in England is being hampered by deprivation and varies widely between regions and ethnic groups, the government’s first annual vaccine inequality report has found.1In the UK Health Security Agency’s (UKHSA) vaccine inequality report for 2025-26 the agency found that uptake of the prenatal…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
+        },
+        {
+          "id": "aa0a76790af6",
+          "title": "Two AI tools for prostate cancer screening are recommended by NICE",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101783.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Abi Rimmer",
+          "published": "2026-12-18T16:46:11+00:00",
+          "summary": "Two AI technologies have been recommended by the National Institute for Health and Care Excellence (NICE) to help identify prostate cancer.But experts have raised questions about the evidence behind the recommendation.More than 61 000 people in England were given diagnoses of prostate cancer in 2024…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "183657667962",
+          "title": "CDC director announces some laid-off employees are returning to agency",
+          "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Associated Press",
+          "published": "2026-12-18T15:27:03+00:00",
+          "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "d9413e47874c",
+          "title": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005314",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Karla Hemming",
+          "published": "2026-12-18T14:00:00+00:00",
+          "summary": "by Amanda J. Daley, Henrietta Graham, Yixin Wang, Sara N. Bleich, Susan A. Jebb, Christina Roberto, James Martin, Karla Hemming Background Interventions to reduce overconsumption of energy are a key strategy to decrease obesity rates.",
+          "full_html": "<p>by Amanda J. Daley, Henrietta Graham, Yixin Wang, Sara N. Bleich, Susan A. Jebb, Christina Roberto, James Martin, Karla Hemming</p>\nBackground <p>Interventions to reduce overconsumption of energy are a key strategy to decrease obesity rates. Nutrition labels in out-of-home settings may be one way to achieve this. Evidence indicates that the impact of nutrition labelling on kilocalories purchased is small, which may be because consumers find it difficult to understand the meaning of calorie information. Presenting calorie information in a more understandable way, specifically as a physical activity calorie equivalent (PACE), may have a greater impact on consumer choices. We assessed the effects of PACE labelling on consumers’ choice of hot beverages (e.g., cappuccino, hot chocolate, and americano) from vending machines compared to no labelling.</p> Methods and findings <p>A stepped-wedge cluster randomised trial was conducted where PACE labelling was placed on hot beverage vending machines in public buildings on a large university campus. Buildings (clusters of vending machines) were randomly allocated to one of eight cluster sequences over 34 weeks. The sequence dictated the duration for which building clusters displayed PACE labelling on the vending machines. The total intervention period lasted up to 24 weeks. The primary outcome was the average number of calories per hot beverage transaction and mixed effects linear regression with an identity link was used to estimate the mean difference. Pre-specified subgroup analyses tested the effects of type of building, number of vending machines in a cluster, and average baseline mocha transactions per cluster (most calorific hot beverage) on the primary outcome. Trial registration: ClinicalTrials.gov Identifier: NCT06072300. Based on 377,589 transactions from 39 vending machines in 25 buildings, PACE labelling did not significantly reduce average calories per hot beverage transaction (−1.02, 95% CI: −3.75 to 1.72, <i>P</i> = 0.467), total number of transactions (IRR: 1.00, 95% CI: −0.87 to 1.15, <i>P</i> = 0.988) or total number of high calorie transactions (IRR: 0.99, 95% CI: 0.86 to 1.15, <i>P</i> = 0.925). Subgroup analyses showed no evidence of an interaction by number of vending machines in a cluster (<i>P</i>-value for interaction test <i>p</i> = 0.503), or average baseline mocha transactions per cluster (<i>P</i> = 0.235), but indicated effects might vary by building type (<i>P</i> &lt; 0.001). The study took place on a university campus which may limit the generalisability of the results.</p> Conclusions <p>In the primary analysis, there was no evidence that PACE labelling significantly reduced average number of calories per hot beverage transaction from vending machines.</p>",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 409
         },
         {
           "id": "3474e3ee5499",
@@ -286,74 +286,74 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "3863608ce3fb",
-          "title": "Fluctuating blood pressure may be more dangerous than previously thought",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-17T13:07:29+00:00",
-          "summary": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
-        },
-        {
-          "id": "c76a3a5521dc",
-          "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-17T12:58:10+00:00",
-          "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "85559b6fccae",
-          "title": "Your pet may not be the stress reliever you think it is",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-17T12:49:19+00:00",
-          "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "a809fc7dbde5",
-          "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-          "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+          "id": "3aba32cb3f1c",
+          "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
           "source": "FDA – Press Announcements",
           "section": "medicine",
           "author": "FDA",
-          "published": "2026-12-15T16:37:40+00:00",
-          "summary": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
+          "published": "2026-12-18T16:47:26+00:00",
+          "summary": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
           "full_html": null,
           "license": "US Government work (public domain)",
           "license_url": "",
-          "words": 37
+          "words": 40
         },
         {
-          "id": "952b5f3fe183",
-          "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-          "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+          "id": "9dd49ce6d140",
+          "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
           "source": "FDA – Press Announcements",
           "section": "medicine",
           "author": "FDA",
-          "published": "2026-12-15T14:52:27+00:00",
-          "summary": "",
+          "published": "2026-12-18T14:23:07+00:00",
+          "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
           "full_html": null,
           "license": "US Government work (public domain)",
           "license_url": "",
-          "words": 0
+          "words": 31
+        },
+        {
+          "id": "b82add0f9a53",
+          "title": "Scientists reveal the hidden cost of losing weight too quickly",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-18T13:09:37+00:00",
+          "summary": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "bb05b56bdcd6",
+          "title": "AI could spot early signs of Alzheimer’s in under a minute",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-18T12:53:19+00:00",
+          "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "6c0f5ffbbce0",
+          "title": "Your voice may reveal how fast your brain and body are aging",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-18T10:47:39+00:00",
+          "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
         }
       ]
     },
@@ -445,20 +445,6 @@
           "license": "",
           "license_url": "",
           "words": 25
-        },
-        {
-          "id": "159e9724eeb8",
-          "title": "Surgery associated with greater weight loss than GLP-1 drugs",
-          "url": "https://medicalxpress.com/news/2026-12-surgery-greater-weight-loss-glp.html",
-          "source": "Medical Xpress – Surgery (Breaking)",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-16T16:00:34+00:00",
-          "summary": "In the largest study to directly compare obesity surgery with anti-obesity medications, researchers at the University of California San Diego School of Medicine found that metabolic and bariatric surgery were associated with significantly greater weight loss over two years than the anti-obesity medications included in…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     },
@@ -510,6 +496,20 @@
           "words": 0
         },
         {
+          "id": "300de1337bf9",
+          "title": "ESMO AI & Digital Oncology 2026",
+          "url": "https://www.nature.com/articles/s41575-026-01305-6",
+          "source": "Nature Reviews Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Eleni Kotsiliti",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 18 December 2026; doi:10.1038/s41575-026-01305-6 ESMO AI & Digital Oncology 2026",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
           "id": "d89b9b58c3d7",
           "title": "New digital destination connects clinicians to trusted IBD research",
           "url": "https://www.news-medical.net/news/20261217/New-digital-destination-connects-clinicians-to-trusted-IBD-research.aspx",
@@ -536,20 +536,6 @@
           "license": "",
           "license_url": "",
           "words": 0
-        },
-        {
-          "id": "e6ff58608efe",
-          "title": "Author Correction: Multi-cancer detection tests for gastrointestinal cancers",
-          "url": "https://www.nature.com/articles/s41575-026-01300-x",
-          "source": "Nature Reviews Gastroenterology & Hepatology",
-          "section": "gastroenterology",
-          "author": "Chyke A. Doubeni",
-          "published": "2026-12-14T00:00:00+00:00",
-          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 14 December 2026; doi:10.1038/s41575-026-01300-x Author Correction: Multi-cancer detection tests for gastrointestinal cancers",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
         },
         {
           "id": "60ed44cef1d6",
@@ -587,37 +573,65 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "45e5e61654d2",
-          "title": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-          "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+          "id": "8ad138eb2bf1",
+          "title": "UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’",
+          "url": "https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Marissa Plescia",
+          "published": "2026-12-18T21:45:41+00:00",
+          "summary": "UnitedHealth Group’s PBM restructuring reflects a broader shift away from traditional vertical integration amid regulatory pressure.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "cfc1a0d8a022",
+          "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+          "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Patrick J. Kennedy",
-          "published": "2026-12-18T09:30:00+00:00",
-          "summary": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.",
+          "author": "Chelsea Cirruzzo",
+          "published": "2026-12-18T17:21:39+00:00",
+          "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 25
         },
         {
-          "id": "4f8e773d4532",
-          "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-          "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+          "id": "0e05bf1abfb3",
+          "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+          "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Corbin Pomeranz",
-          "published": "2026-12-18T09:30:00+00:00",
-          "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.",
+          "author": "Elaine Chen and Jason Mast",
+          "published": "2026-12-18T15:58:05+00:00",
+          "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 20
         },
         {
-          "id": "e4811d9206ac",
-          "title": "Cumulative exposure to trauma and socioeconomic stressors and mental health across eight countries",
-          "url": "https://www.nature.com/articles/s44184-026-00264-9",
+          "id": "ed6173f8b663",
+          "title": "Why More Deals Do Not Guarantee Health System Growth",
+          "url": "https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Cathryn Connolley",
+          "published": "2026-12-18T14:30:00+00:00",
+          "summary": "A health system should understand where it can improve care and build a sustainable business before deciding what to buy. More transactions alone will not deliver that result. Leaders have to choose where to invest, what to improve and, sometimes, what to stop doing.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "acbb092b1c5a",
+          "title": "Epidemiologic and economic modelling of COVID-19 public health interventions in Malaysia during 2021 and 2022",
+          "url": "https://www.nature.com/articles/s43856-026-01899-7",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -629,9 +643,9 @@
           "words": 0
         },
         {
-          "id": "63b88b0bcecd",
-          "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database",
-          "url": "https://www.nature.com/articles/s41588-026-02868-5",
+          "id": "00ca4cf66c35",
+          "title": "Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial",
+          "url": "https://www.nature.com/articles/s41467-026-81060-z",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -641,34 +655,6 @@
           "license": "",
           "license_url": "",
           "words": 0
-        },
-        {
-          "id": "8be5ea3a3029",
-          "title": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits",
-          "url": "https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Marissa Plescia",
-          "published": "2026-12-17T23:14:46+00:00",
-          "summary": "Smirk Health’s seed round included support from Stand Together Ventures Lab, City Light Capital, Stellar Fund, Plug and Play and Brainstorm Ventures.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
-        },
-        {
-          "id": "e7d9be2f061a",
-          "title": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug",
-          "url": "https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Frank Vinluan",
-          "published": "2026-12-17T22:47:36+00:00",
-          "summary": "Airfield Bio’s lead drug candidate is a bispecific antibody designed to inhibit TSLP and IL-33 as a potential treatment for COPD.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
         },
         {
           "id": "a6ce6c799899",
@@ -741,22 +727,50 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "6fcaad83a4bb",
-          "title": "Doctors fear AI could hurt patients, but they’re still training it",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+          "id": "aed053b1e95c",
+          "title": "Welsh gender service review finds 10 out of 57 patients unsuitable for surgery",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-18T19:02:05+00:00",
+          "summary": "Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "69ea474c1f14",
+          "title": "California finds cluster of rare childhood bone cancer in Orange county community",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/ladera-ranch-cancer-cluster",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Varsha Bansal with photographs by Carolyn Fong",
-          "published": "2026-12-18T12:51:48+00:00",
-          "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and…",
+          "author": "Edward Helmore",
+          "published": "2026-12-18T18:28:11+00:00",
+          "summary": "Five children and teenagers in Ladera Ranch were diagnosed with Ewing sarcoma between 2010 and 2023, according to a state health department assessment Health officials in California have said that more than seven times as many children and teens have been diagnosed with a rare…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
+          "id": "43edf183e2b1",
+          "title": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
+          "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Anna-Sophie Maass, Lecturer in International Relations and Diplomacy, Lancaster University",
+          "published": "2026-12-18T15:27:52+00:00",
+          "summary": "Sandwiched between Poland and Lithuania, Kaliningrad has undergone a series of economic and political changes over time.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
           "id": "7a7198e18ed2",
-          "title": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
+          "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
           "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
@@ -823,34 +837,6 @@
           "license": "",
           "license_url": "",
           "words": 21
-        },
-        {
-          "id": "c8a543fab574",
-          "title": "Should the police be responding to mental health calls?",
-          "url": "https://www.bbc.co.uk/news/videos/cmjeqqk02g4vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-18T07:48:25+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "0c0039315659",
-          "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
-          "url": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington",
-          "published": "2026-12-17T19:55:25+00:00",
-          "summary": "Leading candidate to replace António Guterres as UN secretary-general has repeatedly denied that UAE was fueling one of the belligerents in Sudan’s civil war.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         }
       ]
     }
