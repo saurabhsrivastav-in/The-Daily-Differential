@@ -5,18 +5,18 @@
     "date": "2026-12-18",
     "date_long": "Friday, 18 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-18T03:49+05:30",
+    "generated_at": "2026-12-18T18:35+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 44,
+    "total_articles": 48,
     "reading_minutes": 8,
-    "source_count": 25,
+    "source_count": 27,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 3,
-      "surgery": 5,
+      "medicine": 5,
+      "surgery": 7,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 2,
@@ -24,23 +24,35 @@
     },
     "keywords": [
       {
-        "term": "health",
-        "count": 11
+        "term": "disease",
+        "count": 8
       },
       {
         "term": "patients",
-        "count": 6
+        "count": 7
       },
       {
-        "term": "disease",
+        "term": "cancer",
+        "count": 7
+      },
+      {
+        "term": "surgery",
+        "count": 7
+      },
+      {
+        "term": "treatment",
         "count": 5
       },
       {
-        "term": "study",
-        "count": 4
+        "term": "risk",
+        "count": 5
       },
       {
         "term": "medicine",
+        "count": 5
+      },
+      {
+        "term": "mental health",
         "count": 4
       },
       {
@@ -48,12 +60,8 @@
         "count": 4
       },
       {
-        "term": "care",
-        "count": 4
-      },
-      {
-        "term": "treatment",
-        "count": 4
+        "term": "weight loss",
+        "count": 3
       },
       {
         "term": "published online",
@@ -62,14 +70,6 @@
       {
         "term": "online december",
         "count": 3
-      },
-      {
-        "term": "trump administration",
-        "count": 3
-      },
-      {
-        "term": "lung cancer",
-        "count": 2
       }
     ],
     "markets": [
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,827.00",
-        "change_pct": 4.16,
+        "display": "44,289.00",
+        "change_pct": -2.8,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,485.33",
-        "change_pct": 9.99,
+        "display": "1,432.27",
+        "change_pct": -0.58,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 17",
-    "definition": "edit · refresh · view Word of the day for December 17 according to adv Based on what is said or stated by; on the authority of; by the order of. Depending on.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261217000000/en",
+    "word": "Word of the day for December 18",
+    "definition": "edit · refresh · view Word of the day for December 18 shaheed n (Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261218000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,18 +139,46 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "f3dda816cd1b",
-          "title": "STAT+: CDC backs vaccines in measles fight",
-          "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss",
-          "source": "STAT – Research",
+          "id": "ce4e31d5fdc3",
+          "title": "[Editorial] Science cannot be judged by volume or speed",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes",
+          "source": "The Lancet",
           "section": "vertical-thinking",
-          "author": "John Wilkerson",
-          "published": "2026-12-17T15:16:50+00:00",
-          "summary": "Time is running out for the Senate to pass a major health package, and vaccines are a major component of the CDC plan to fight measles.",
+          "author": "The Lancet",
+          "published": "2026-12-19T00:00:00+00:00",
+          "summary": "A recent report from Elsevier (The Lancet's publisher) and Jisc found that annual global research output has grown eight-fold from approximately 500 000 publications in 1975 to 4 million in 2025, and is showing no signs of slowing down.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 39
+        },
+        {
+          "id": "9eef1fa2a1a3",
+          "title": "[Comment] Preservation of muscle mass during weight loss: a new era of obesity pharmacotherapies?",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Matthias Blüher",
+          "published": "2026-12-19T00:00:00+00:00",
+          "summary": "Obesity is a chronic disease that requires an integrated and frequently escalating treatment approach ranging from personalised behaviour interventions to pharmacological treatments and surgical interventions.1",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "2123f1adfdb6",
+          "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+          "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Annalisa Merelli",
+          "published": "2026-12-18T13:00:55+00:00",
+          "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
         },
         {
           "id": "b4f4ad594194",
@@ -174,7 +202,7 @@
           "section": "vertical-thinking",
           "author": "Kamran Abbasi",
           "published": "2026-12-17T13:16:12+00:00",
-          "summary": "kabbasi@bmj.comWhat is health is a hard question to answer. It means more than the absence of disease. For a start, it’s about happiness, fulfilment, and being free of worries. But perhaps we must attempt another question first: what is it to be human?",
+          "summary": "What is health is a hard question to answer. It means more than the absence of disease. For a start, it’s about happiness, fulfilment, and being free of worries. But perhaps we must attempt another question first: what is it to be human?",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -249,34 +277,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "53afbb20415c",
-          "title": "[Editorial] Health and science after the US midterm elections",
-          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02505-5/fulltext?rss=yes",
-          "source": "The Lancet",
-          "section": "vertical-thinking",
-          "author": "The Lancet",
-          "published": "2026-12-12T00:00:00+00:00",
-          "summary": "The US midterm elections of November, 2026, offered a moment of hope amid a crisis in US science and health. President Trump's policies are interrupting care, aid, and research around the world.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "398d1965ccb2",
-          "title": "[Comment] Survodutide and the heart: cardiovascular safety established but MACE reduction unproven",
-          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02309-3/fulltext?rss=yes",
-          "source": "The Lancet",
-          "section": "vertical-thinking",
-          "author": "Federico Carbone, Fabrizio Montecucco",
-          "published": "2026-12-12T00:00:00+00:00",
-          "summary": "Cardiovascular outcomes trials of obesity drugs no longer ask only whether a treatment is safe.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
         }
       ]
     },
@@ -326,6 +326,34 @@
           "license": "",
           "license_url": "",
           "words": 39
+        },
+        {
+          "id": "a809fc7dbde5",
+          "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+          "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-12-15T16:37:40+00:00",
+          "summary": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "952b5f3fe183",
+          "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-12-15T14:52:27+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 0
         }
       ]
     },
@@ -335,38 +363,80 @@
       "kicker": "The Theatre",
       "articles": [
         {
-          "id": "6e9a64989215",
-          "title": "Where you live may be linked to how quickly plaque builds up in your arteries",
-          "url": "https://www.news-medical.net/news/20261217/Where-you-live-may-be-linked-to-how-quickly-plaque-builds-up-in-your-arteries.aspx",
-          "source": "News-Medical – Surgery",
+          "id": "fef14d7455dc",
+          "title": "Cannabis use associated with higher pain and opioid use after surgery",
+          "url": "https://medicalxpress.com/news/2026-12-cannabis-higher-pain-opioid-surgery.html",
+          "source": "Medical Xpress – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-17T21:42:00+00:00",
-          "summary": "A four-year study of 2,991 adults in northeastern Spain linked residence above 421 m to greater arterial plaque progression among people with existing atherosclerosis.",
+          "published": "2026-12-18T12:20:01+00:00",
+          "summary": "Trauma surgery patients who screened positive for THC before surgery experienced higher levels of pain and used more opioids during recovery, according to new research led by UTHealth Houston. The study was published in Anesthesia & Analgesia.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 37
         },
         {
-          "id": "c7c8376297c0",
-          "title": "New stroke guidelines urge faster hospital response for intracerebral hemorrhage",
-          "url": "https://www.news-medical.net/news/20261217/New-stroke-guidelines-urge-faster-hospital-response-for-intracerebral-hemorrhage.aspx",
+          "id": "17b39a509d22",
+          "title": "Hot weather triggers pain, heaviness, and skin changes in lymphedema",
+          "url": "https://www.news-medical.net/news/20261218/Hot-weather-triggers-pain-heaviness-and-skin-changes-in-lymphedema.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-17T18:29:05+00:00",
-          "summary": "When bleeding occurs in brain tissue, rapid diagnosis and coordinated care can be critical to limiting further damage and improving the chance of recovery.",
+          "published": "2026-12-18T07:21:35+00:00",
+          "summary": "Lymphoedema especially affects people whose lymphatic drainage has been damaged by surgery and or radiotherapy associated with cancer treatments, or where their lymphatic system has not properly formed due to genetic issues (called primary lymphoedema).",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 35
+        },
+        {
+          "id": "e3d18c7454ea",
+          "title": "High-fiber diet may improve outcomes after colorectal cancer surgery",
+          "url": "https://www.news-medical.net/news/20261218/High-fiber-diet-may-improve-outcomes-after-colorectal-cancer-surgery.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-18T05:56:41+00:00",
+          "summary": "University of Chicago Medicine researchers have developed a low-fat, high-fiber diet for patients awaiting colorectal cancer surgery that changed gut bacteria in ways that could reduce the risk of complications and cancer recurrence.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "bd1c38982eec",
+          "title": "New calculator estimates repeat surgery risk in children with scoliosis",
+          "url": "https://www.news-medical.net/news/20261218/New-calculator-estimates-repeat-surgery-risk-in-children-with-scoliosis.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-18T05:47:58+00:00",
+          "summary": "Researchers at Ann & Robert H. Lurie Children's Hospital of Chicago and collaborating institutions have developed an online calculator to estimate the risk of unplanned repeat surgery in children with early-onset scoliosis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "10f8769bd506",
+          "title": "Weight loss treatments: Your options explained",
+          "url": "https://medicalxpress.com/news/2026-12-weight-loss-treatments-options.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-18T00:40:01+00:00",
+          "summary": "Losing weight is not always as simple as eating less and exercising more.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
         },
         {
           "id": "a36dc4fe0667",
           "title": "Simple treatment could help more women keep their breast implants after cancer surgery",
           "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
-          "source": "Medical Xpress – Surgery",
+          "source": "Medical Xpress – Surgery (Breaking)",
           "section": "surgery",
           "author": "",
           "published": "2026-12-17T18:00:13+00:00",
@@ -377,24 +447,10 @@
           "words": 25
         },
         {
-          "id": "af1259364689",
-          "title": "UCSF Health adds state-of-the-art visualization technology to robotic lung cancer surgeries",
-          "url": "https://www.news-medical.net/news/20261217/UCSF-Health-adds-state-of-the-art-visualization-technology-to-robotic-lung-cancer-surgeries.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-17T17:54:36+00:00",
-          "summary": "The thoracic surgery team at UCSF Health recently became one of the first medical centers in the U.S. to add state-of-the-art visualization technology to robotic lung cancer surgeries, allowing surgeons to precisely visualize a surgical pathway in an individual patient's anatomy.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
-        },
-        {
           "id": "159e9724eeb8",
           "title": "Surgery associated with greater weight loss than GLP-1 drugs",
           "url": "https://medicalxpress.com/news/2026-12-surgery-greater-weight-loss-glp.html",
-          "source": "Medical Xpress – Surgery",
+          "source": "Medical Xpress – Surgery (Breaking)",
           "section": "surgery",
           "author": "",
           "published": "2026-12-16T16:00:34+00:00",
@@ -440,6 +496,20 @@
           "words": 45
         },
         {
+          "id": "dd7b08080c1c",
+          "title": "A 46-Year-Old Man with Jaundice and Abnormal Copper Metabolism",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07896-0/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Lisheng Liu, Yin Xu, Lin Chen",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
           "id": "d89b9b58c3d7",
           "title": "New digital destination connects clinicians to trusted IBD research",
           "url": "https://www.news-medical.net/news/20261217/New-digital-destination-connects-clinicians-to-trusted-IBD-research.aspx",
@@ -460,20 +530,6 @@
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
           "author": "Clara Beth Lafollette, David S. Goldberg",
-          "published": "2026-12-17T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "6a3a8b8ae25b",
-          "title": "Optimal Endoscopic Surveillance and Eradication Therapy in Barrett’s Esophagus: A Modeling Evaluation of a Clinical Trial",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07889-3/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Ji Yoon Yoon, Danica M.N. van den Berg, Francesca Lim, Iris Lansdorp-Vogelaar, Chin Hur, Joel H. Rubenstein, the CISNET Esophagus Working Group",
           "published": "2026-12-17T00:00:00+00:00",
           "summary": "",
           "full_html": null,
@@ -531,88 +587,88 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "ddc7af313524",
-          "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
-          "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+          "id": "45e5e61654d2",
+          "title": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+          "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Ed Silverman",
-          "published": "2026-12-17T21:53:42+00:00",
-          "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
+          "author": "Patrick J. Kennedy",
+          "published": "2026-12-18T09:30:00+00:00",
+          "summary": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 25
         },
         {
-          "id": "dcf0f413ccec",
-          "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
-          "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
+          "id": "4f8e773d4532",
+          "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+          "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Margaret Manto",
-          "published": "2026-12-17T16:54:29+00:00",
-          "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
+          "author": "Corbin Pomeranz",
+          "published": "2026-12-18T09:30:00+00:00",
+          "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
+          "words": 17
         },
         {
-          "id": "16e202e5ddd3",
-          "title": "Is Big MedTech Selling the Category Short?",
-          "url": "https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/",
-          "source": "MedCity News",
+          "id": "e4811d9206ac",
+          "title": "Cumulative exposure to trauma and socioeconomic stressors and mental health across eight countries",
+          "url": "https://www.nature.com/articles/s44184-026-00264-9",
+          "source": "Nature – Medical Research",
           "section": "medical-trends",
-          "author": "John Erbey",
-          "published": "2026-12-17T14:24:00+00:00",
-          "summary": "Pharma has learned to sell the dramatic. MedTech has yet to learn to sell stability.",
+          "author": "",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 0
         },
         {
-          "id": "8c8779825c38",
-          "title": "Beyond Efficiency: Rethinking the Role of the Care Team",
-          "url": "https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/",
+          "id": "63b88b0bcecd",
+          "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database",
+          "url": "https://www.nature.com/articles/s41588-026-02868-5",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "8be5ea3a3029",
+          "title": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits",
+          "url": "https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/",
           "source": "MedCity News",
           "section": "medical-trends",
-          "author": "Brittany Cianflone",
-          "published": "2026-12-17T12:30:00+00:00",
-          "summary": "[Sponsored] The future of healthcare should be defined not by greater efficiency alone, but by a more human approach to care.",
+          "author": "Marissa Plescia",
+          "published": "2026-12-17T23:14:46+00:00",
+          "summary": "Smirk Health’s seed round included support from Stand Together Ventures Lab, City Light Capital, Stellar Fund, Plug and Play and Brainstorm Ventures.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "e7d9be2f061a",
+          "title": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug",
+          "url": "https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Frank Vinluan",
+          "published": "2026-12-17T22:47:36+00:00",
+          "summary": "Airfield Bio’s lead drug candidate is a bispecific antibody designed to inhibit TSLP and IL-33 as a potential treatment for COPD.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 21
-        },
-        {
-          "id": "6a1248da6b6d",
-          "title": "Ventriculoarterial coupling and its components vary across patients at a post-resuscitation assessment during norepinephrine-supported septic shock",
-          "url": "https://www.nature.com/articles/s41598-026-83966-6",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-17T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "3fbddc1f6cd0",
-          "title": "Region-guided diffusion reduces identity leakage in ECG data sharing",
-          "url": "https://www.nature.com/articles/s41598-026-83236-5",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-17T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "a6ce6c799899",
@@ -685,18 +741,102 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "a447cae8cc55",
-          "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
+          "id": "6fcaad83a4bb",
+          "title": "Doctors fear AI could hurt patients, but they’re still training it",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Melody Schreiber",
-          "published": "2026-12-17T21:11:18+00:00",
-          "summary": "Sara Brenner says measles is spreading ‘around the world, not just the US’ in response to question on US outbreak and vaccines Sara Brenner, the new acting commissioner of the US Food and Drug Administration (FDA), faced difficult questions from staff on Thursday about her…",
+          "author": "Varsha Bansal with photographs by Carolyn Fong",
+          "published": "2026-12-18T12:51:48+00:00",
+          "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
+        },
+        {
+          "id": "7a7198e18ed2",
+          "title": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-18T10:22:03+00:00",
+          "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "7db57d336479",
+          "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+          "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Rachana Pradhan",
+          "published": "2026-12-18T10:00:00+00:00",
+          "summary": "Introducing themselves as the Wizard, Dorothy, Scarecrow, and other characters at an August conference, TennCare officials and Deloitte executives described a fantastical AI future for Medicaid.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "f952caf51502",
+          "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+          "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Marc Silver",
+          "published": "2026-12-18T10:00:00+00:00",
+          "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "53e77bfbee7d",
+          "title": "On Democrats’ To-Do List: Turn Promises Into Health Policy",
+          "url": "https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Amanda Seitz",
+          "published": "2026-12-18T10:00:00+00:00",
+          "summary": "Many of the Democrats headed to Congress in January campaigned on improving healthcare availability. How will they use their new power to make good on their promises? Washington health policy reporter Amanda Seitz joined WAMU’s “Health Hub” on Dec.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "eecbe723eb76",
+          "title": "How to manage stress over the holidays?",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Hosts",
+          "published": "2026-12-18T09:10:37+00:00",
+          "summary": "The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "c8a543fab574",
+          "title": "Should the police be responding to mental health calls?",
+          "url": "https://www.bbc.co.uk/news/videos/cmjeqqk02g4vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-18T07:48:25+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
         },
         {
           "id": "0c0039315659",
@@ -711,90 +851,6 @@
           "license": "",
           "license_url": "",
           "words": 24
-        },
-        {
-          "id": "af8252ffa7e1",
-          "title": "Comedian Rhod Gilbert paid off my overdraft, says BBC's Elis James",
-          "url": "https://www.bbc.co.uk/news/articles/c8e3969k2r59o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-17T18:31:52+00:00",
-          "summary": "The 58-year-old comedian says he is \"embracing life\" following his successful cancer treatment in Cardiff.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "d00c1eb5512d",
-          "title": "'Bug-ridden' IT system for GP practices down again - Cole-Hamilton",
-          "url": "https://www.bbc.co.uk/news/articles/cxg5rrer50vno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-17T17:02:30+00:00",
-          "summary": "The Scottish Liberal Democrat leader says a number of GP practices have alerted patients at \"the busiest time of the year\".",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "92faf9e71e8c",
-          "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Selena Simmons-Duffin",
-          "published": "2026-12-17T16:00:00+00:00",
-          "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "b1fafd57f3fa",
-          "title": "Forget the resolutions. 5 shifts to unlock joy",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Allison Aubrey",
-          "published": "2026-12-17T12:00:00+00:00",
-          "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "70297038444c",
-          "title": "Listen to the Latest ‘KFF Health News Minute’",
-          "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-17T10:01:06+00:00",
-          "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "f6512f7e209a",
-          "title": "Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost",
-          "url": "https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-17T10:00:00+00:00",
-          "summary": "Parents and patients pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and among prominent players in the Trump administration.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
         }
       ]
     }
@@ -804,6 +860,13 @@
       "name": "BBC News – Health",
       "site": "https://feeds.bbci.co.uk",
       "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "FDA – Press Announcements",
+      "site": "https://www.fda.gov",
+      "license": "US Government work (public domain)",
       "license_url": "",
       "full_text": false
     },
@@ -837,6 +900,13 @@
     },
     {
       "name": "Medical Xpress – Surgery",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery (Breaking)",
       "site": "https://medicalxpress.com",
       "license": "",
       "license_url": "",
@@ -977,8 +1047,7 @@
     }
   ],
   "errors": [
-    "FDA – Press Announcements: 401 Client Error: Unauthorized for url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-    "NIH – News Releases: 404 Client Error: Not Found for url: https://www.nih.gov/news-events/news-releases/rss.xml",
+    "NIH – News Releases: 403 Client Error: Forbidden for url: https://www.nih.gov/news-events/news-releases/rss.xml",
     "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
     "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
     "ScienceDaily – Surgery: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/surgery.xml",
@@ -989,6 +1058,6 @@
     "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7fd9c6d3ab10>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
