@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-19",
-    "date_long": "Saturday, 19 December 2026",
+    "date": "2026-12-20",
+    "date_long": "Sunday, 20 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-19T18:05+05:30",
+    "generated_at": "2026-12-20T03:01+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 47,
+    "total_articles": 49,
     "reading_minutes": 9,
     "source_count": 27,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 5,
-      "surgery": 6,
+      "medicine": 6,
+      "surgery": 7,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 2,
@@ -25,11 +25,15 @@
     "keywords": [
       {
         "term": "health",
-        "count": 10
+        "count": 9
       },
       {
         "term": "cancer",
-        "count": 8
+        "count": 7
+      },
+      {
+        "term": "surgery",
+        "count": 7
       },
       {
         "term": "disease",
@@ -40,35 +44,31 @@
         "count": 5
       },
       {
+        "term": "trial",
+        "count": 5
+      },
+      {
+        "term": "medicine",
+        "count": 5
+      },
+      {
         "term": "patients",
         "count": 5
       },
       {
-        "term": "risk",
-        "count": 5
-      },
-      {
-        "term": "surgery",
-        "count": 5
-      },
-      {
-        "term": "published online",
-        "count": 4
-      },
-      {
-        "term": "research",
-        "count": 4
-      },
-      {
         "term": "weight loss",
-        "count": 3
+        "count": 4
       },
       {
         "term": "online december",
         "count": 3
       },
       {
-        "term": "type diabetes",
+        "term": "published online",
+        "count": 3
+      },
+      {
+        "term": "follow-up shows",
         "count": 2
       }
     ],
@@ -104,24 +104,24 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,093.00",
-        "change_pct": 5.93,
+        "display": "47,180.00",
+        "change_pct": 3.54,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,559.73",
-        "change_pct": 8.47,
+        "display": "1,556.23",
+        "change_pct": 3.88,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Enhanced Recovery After Surgery (ERAS)",
+    "term": "Robot-assisted surgery",
     "pos": "noun",
     "domain": "Surgery",
-    "definition": "An evidence-based perioperative pathway - early feeding, opioid-sparing analgesia, early mobilisation - that shortens recovery and reduces complications.",
+    "definition": "Surgery in which the operator controls instruments through a console, gaining tremor filtering, magnified 3D vision and articulated wrists.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -286,6 +286,20 @@
       "kicker": "The Clinic",
       "articles": [
         {
+          "id": "8122341a9ad8",
+          "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-12-18T22:34:36+00:00",
+          "summary": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 19
+        },
+        {
           "id": "3aba32cb3f1c",
           "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
           "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
@@ -445,6 +459,20 @@
           "license": "",
           "license_url": "",
           "words": 25
+        },
+        {
+          "id": "159e9724eeb8",
+          "title": "Surgery associated with greater weight loss than GLP-1 drugs",
+          "url": "https://medicalxpress.com/news/2026-12-surgery-greater-weight-loss-glp.html",
+          "source": "Medical Xpress – Surgery (Breaking)",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-16T16:00:34+00:00",
+          "summary": "In the largest study to directly compare obesity surgery with anti-obesity medications, researchers at the University of California San Diego School of Medicine found that metabolic and bariatric surgery were associated with significantly greater weight loss over two years than the anti-obesity medications included in…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         }
       ]
     },
@@ -482,13 +510,13 @@
           "words": 45
         },
         {
-          "id": "dd7b08080c1c",
-          "title": "A 46-Year-Old Man with Jaundice and Abnormal Copper Metabolism",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07896-0/fulltext?rss=yes",
+          "id": "a6bb9988ce5a",
+          "title": "Acetic Acid Chromoendoscopy for Barrett’s Esophagus Surveillance: No Clear Benefit in Community Practice",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07900-X/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "Lisheng Liu, Yin Xu, Lin Chen",
-          "published": "2026-12-18T00:00:00+00:00",
+          "author": "Rishad Khan",
+          "published": "2026-12-19T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -510,6 +538,20 @@
           "words": 17
         },
         {
+          "id": "dd7b08080c1c",
+          "title": "A 46-Year-Old Man with Jaundice and Abnormal Copper Metabolism",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07896-0/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Lisheng Liu, Yin Xu, Lin Chen",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
           "id": "d89b9b58c3d7",
           "title": "New digital destination connects clinicians to trusted IBD research",
           "url": "https://www.news-medical.net/news/20261217/New-digital-destination-connects-clinicians-to-trusted-IBD-research.aspx",
@@ -522,20 +564,6 @@
           "license": "",
           "license_url": "",
           "words": 26
-        },
-        {
-          "id": "c31358c928af",
-          "title": "Tree nut consumption linked to healthier gut microbiome and and lower type 2 diabetes risk",
-          "url": "https://www.news-medical.net/news/20261216/Tree-nut-consumption-linked-to-healthier-gut-microbiome-and-and-lower-type-2-diabetes-risk.aspx",
-          "source": "News-Medical – Gastroenterology",
-          "section": "gastroenterology",
-          "author": "",
-          "published": "2026-12-16T08:21:00+00:00",
-          "summary": "Regularly eating tree nuts, such as walnuts, is associated with particular gut microbes and favourable metabolic activity, which, in turn, are strongly linked to less weight gain and a lower risk of developing type 2 diabetes, finds research published online in the gastroenterology journal Gut.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "60ed44cef1d6",
@@ -601,9 +629,9 @@
           "words": 0
         },
         {
-          "id": "42ca67435218",
-          "title": "A multi-stage deep learning pipeline for interpretable CBCT-based radiographic bone loss assessment",
-          "url": "https://www.nature.com/articles/s41598-026-82936-2",
+          "id": "97bfb067c26d",
+          "title": "Predicting postoperative urinary retention after surgery for benign anorectal diseases using an explainable machine learning model",
+          "url": "https://www.nature.com/articles/s41598-026-80582-2",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -727,8 +755,36 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "913e8b115245",
+          "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-19T18:59:36+00:00",
+          "summary": "Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "4e47628e4e3c",
+          "title": "‘You’re getting your life back’: success stories from alcohol addiction scheme being trialled by NHS",
+          "url": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Achol Arok",
+          "published": "2026-12-19T15:00:40+00:00",
+          "summary": "Two Australians tell how being monitored at home rather than in rehab helped them recover • NHS to trial ‘game-changing’ treatment for alcohol dependence The UK’s NHS is going to trial a new way of treating people with alcohol addiction, based on the success of…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
           "id": "441bd2091eb0",
-          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "title": "As in-laws take their property, these widows have no time to mourn",
           "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
           "source": "NPR – Health",
           "section": "related-articles",
@@ -767,34 +823,6 @@
           "license": "",
           "license_url": "",
           "words": 23
-        },
-        {
-          "id": "f5de08aae1cd",
-          "title": "'My vape is always in my hand'",
-          "url": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-19T06:26:25+00:00",
-          "summary": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "69ea474c1f14",
-          "title": "California finds cluster of rare childhood bone cancer in Orange county community",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/ladera-ranch-cancer-cluster",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Edward Helmore",
-          "published": "2026-12-18T18:28:11+00:00",
-          "summary": "Five children and teenagers in Ladera Ranch were diagnosed with Ewing sarcoma between 2010 and 2023, according to a state health department assessment Health officials in California have said that more than seven times as many children and teens have been diagnosed with a rare…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "43edf183e2b1",
