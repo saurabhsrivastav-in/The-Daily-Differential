@@ -5,7 +5,7 @@
     "date": "2026-12-19",
     "date_long": "Saturday, 19 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-19T03:43+05:30",
+    "generated_at": "2026-12-19T18:05+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -25,34 +25,38 @@
     "keywords": [
       {
         "term": "health",
-        "count": 12
+        "count": 10
       },
       {
         "term": "cancer",
         "count": 8
       },
       {
-        "term": "surgery",
-        "count": 7
+        "term": "disease",
+        "count": 6
       },
       {
         "term": "help",
-        "count": 6
+        "count": 5
       },
       {
         "term": "patients",
-        "count": 6
-      },
-      {
-        "term": "disease",
         "count": 5
       },
       {
-        "term": "trial",
+        "term": "risk",
         "count": 5
       },
       {
-        "term": "medicine",
+        "term": "surgery",
+        "count": 5
+      },
+      {
+        "term": "published online",
+        "count": 4
+      },
+      {
+        "term": "research",
         "count": 4
       },
       {
@@ -64,11 +68,7 @@
         "count": 3
       },
       {
-        "term": "published online",
-        "count": 3
-      },
-      {
-        "term": "final results",
+        "term": "type diabetes",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,912.00",
-        "change_pct": 0.28,
+        "display": "47,093.00",
+        "change_pct": 5.93,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,525.89",
-        "change_pct": 2.64,
+        "display": "1,559.73",
+        "change_pct": 8.47,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 18",
-    "definition": "edit · refresh · view Word of the day for December 18 shaheed n (Islam, Sikhism) A Muslim or Sikh martyr, specifically, one who has died fulfilling a religious commandment and is thus promised a place in Paradise.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261218000000/en",
+    "word": "Word of the day for December 19",
+    "definition": "edit · refresh · view Word of the day for December 19 tarnish v (transitive) To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull. (specifically) To cause (a metal surface) to become dull or…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261219000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -167,6 +167,20 @@
           "words": 25
         },
         {
+          "id": "f1e45a17fbea",
+          "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+          "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Associated Press",
+          "published": "2026-12-18T22:16:48+00:00",
+          "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
           "id": "02d7801e74a7",
           "title": "England’s vaccine gap hits deprived areas hardest, first official report shows",
           "url": "http://www.bmj.com/content/395/bmj-2026-101786.short?rss=1",
@@ -193,20 +207,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "183657667962",
-          "title": "CDC director announces some laid-off employees are returning to agency",
-          "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Associated Press",
-          "published": "2026-12-18T15:27:03+00:00",
-          "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "d9413e47874c",
@@ -524,18 +524,18 @@
           "words": 26
         },
         {
-          "id": "dda949867537",
-          "title": "How Industry Payments to Physicians Evade Public Disclosure",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07891-1/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
+          "id": "c31358c928af",
+          "title": "Tree nut consumption linked to healthier gut microbiome and and lower type 2 diabetes risk",
+          "url": "https://www.news-medical.net/news/20261216/Tree-nut-consumption-linked-to-healthier-gut-microbiome-and-and-lower-type-2-diabetes-risk.aspx",
+          "source": "News-Medical – Gastroenterology",
           "section": "gastroenterology",
-          "author": "Clara Beth Lafollette, David S. Goldberg",
-          "published": "2026-12-17T00:00:00+00:00",
-          "summary": "",
+          "author": "",
+          "published": "2026-12-16T08:21:00+00:00",
+          "summary": "Regularly eating tree nuts, such as walnuts, is associated with particular gut microbes and favourable metabolic activity, which, in turn, are strongly linked to less weight gain and a lower risk of developing type 2 diabetes, finds research published online in the gastroenterology journal Gut.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 45
         },
         {
           "id": "60ed44cef1d6",
@@ -573,6 +573,62 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "1a8a499b1d58",
+          "title": "Opinion: What do students gain from the first two years of medical school?",
+          "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Torie Bosch",
+          "published": "2026-12-19T12:00:00+00:00",
+          "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "4344e45494be",
+          "title": "Ultra-widefield fundus photography enables earlier identification of the comorbid association between diabetic retinopathy and atherosclerotic cardiovascular disease: a multicenter cross-sectional study",
+          "url": "https://www.nature.com/articles/s41598-026-77182-5",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-19T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "42ca67435218",
+          "title": "A multi-stage deep learning pipeline for interpretable CBCT-based radiographic bone loss assessment",
+          "url": "https://www.nature.com/articles/s41598-026-82936-2",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-19T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "5a44d37270e3",
+          "title": "Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price",
+          "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Frank Vinluan",
+          "published": "2026-12-18T22:46:46+00:00",
+          "summary": "Novo’s Glemway is a next-generation obesity drug comprised of two peptides. While the greater weight reduction achieved by this combination was sufficient to secure FDA approval, Glemway still fell short of Eli Lilly’s Zepbound in a head-to-head test conducted by Novo.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
           "id": "8ad138eb2bf1",
           "title": "UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’",
           "url": "https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/",
@@ -599,62 +655,6 @@
           "license": "",
           "license_url": "",
           "words": 25
-        },
-        {
-          "id": "0e05bf1abfb3",
-          "title": "STAT+: Claude ‘conjectures’ some very weird biology",
-          "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Elaine Chen and Jason Mast",
-          "published": "2026-12-18T15:58:05+00:00",
-          "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "ed6173f8b663",
-          "title": "Why More Deals Do Not Guarantee Health System Growth",
-          "url": "https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Cathryn Connolley",
-          "published": "2026-12-18T14:30:00+00:00",
-          "summary": "A health system should understand where it can improve care and build a sustainable business before deciding what to buy. More transactions alone will not deliver that result. Leaders have to choose where to invest, what to improve and, sometimes, what to stop doing.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 44
-        },
-        {
-          "id": "acbb092b1c5a",
-          "title": "Epidemiologic and economic modelling of COVID-19 public health interventions in Malaysia during 2021 and 2022",
-          "url": "https://www.nature.com/articles/s43856-026-01899-7",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-18T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "00ca4cf66c35",
-          "title": "Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial",
-          "url": "https://www.nature.com/articles/s41467-026-81060-z",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-18T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "a6ce6c799899",
@@ -727,18 +727,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "aed053b1e95c",
-          "title": "Welsh gender service review finds 10 out of 57 patients unsuitable for surgery",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&at_campaign=rss",
+          "id": "441bd2091eb0",
+          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Sophie Neiman",
+          "published": "2026-12-19T11:58:09+00:00",
+          "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "3426e213a1ee",
+          "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-18T19:02:05+00:00",
-          "summary": "Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.",
+          "published": "2026-12-19T10:21:20+00:00",
+          "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 15
+        },
+        {
+          "id": "5799489598ae",
+          "title": "Journalists Drill Down the Top Health Topics of 2026, From Measles to Opioid Payouts",
+          "url": "https://kffhealthnews.org/on-air/december-19-2026-measles-opioid-settlements-top-stories-2026/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-19T10:00:00+00:00",
+          "summary": "KFF Health News journalists made the rounds on national or local media recently to discuss topical stories. Here’s a collection of their appearances.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "f5de08aae1cd",
+          "title": "'My vape is always in my hand'",
+          "url": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-19T06:26:25+00:00",
+          "summary": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
         },
         {
           "id": "69ea474c1f14",
@@ -769,26 +811,12 @@
           "words": 17
         },
         {
-          "id": "7a7198e18ed2",
-          "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-18T10:22:03+00:00",
-          "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
           "id": "7db57d336479",
           "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
           "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
           "source": "KFF Health News",
           "section": "related-articles",
-          "author": "Rachana Pradhan",
+          "author": "",
           "published": "2026-12-18T10:00:00+00:00",
           "summary": "Introducing themselves as the Wizard, Dorothy, Scarecrow, and other characters at an August conference, TennCare officials and Deloitte executives described a fantastical AI future for Medicaid.",
           "full_html": null,
@@ -809,34 +837,6 @@
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "53e77bfbee7d",
-          "title": "On Democrats’ To-Do List: Turn Promises Into Health Policy",
-          "url": "https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "Amanda Seitz",
-          "published": "2026-12-18T10:00:00+00:00",
-          "summary": "Many of the Democrats headed to Congress in January campaigned on improving healthcare availability. How will they use their new power to make good on their promises? Washington health policy reporter Amanda Seitz joined WAMU’s “Health Hub” on Dec.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "eecbe723eb76",
-          "title": "How to manage stress over the holidays?",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Hosts",
-          "published": "2026-12-18T09:10:37+00:00",
-          "summary": "The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
         }
       ]
     }
