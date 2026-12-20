@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-20",
-    "date_long": "Sunday, 20 December 2026",
+    "date": "2026-12-21",
+    "date_long": "Monday, 21 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-20T18:11+05:30",
+    "generated_at": "2026-12-21T03:18+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 47,
+    "total_articles": 46,
     "reading_minutes": 9,
     "source_count": 27,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 5,
-      "surgery": 6,
+      "medicine": 3,
+      "surgery": 7,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 2,
@@ -24,31 +24,31 @@
     },
     "keywords": [
       {
-        "term": "disease",
-        "count": 7
+        "term": "health",
+        "count": 9
       },
       {
-        "term": "health",
-        "count": 7
+        "term": "disease",
+        "count": 8
       },
       {
         "term": "cancer",
-        "count": 7
+        "count": 8
       },
       {
-        "term": "surgery",
+        "term": "treatment",
         "count": 6
       },
       {
-        "term": "help",
+        "term": "england",
         "count": 5
       },
       {
-        "term": "medicine",
+        "term": "cell",
         "count": 5
       },
       {
-        "term": "patients",
+        "term": "surgery",
         "count": 5
       },
       {
@@ -56,15 +56,15 @@
         "count": 4
       },
       {
-        "term": "online december",
-        "count": 4
-      },
-      {
         "term": "published online",
         "count": 4
       },
       {
-        "term": "research",
+        "term": "online december",
+        "count": 4
+      },
+      {
+        "term": "care",
         "count": 4
       },
       {
@@ -104,24 +104,24 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "46,469.00",
-        "change_pct": -1.25,
+        "display": "46,311.00",
+        "change_pct": -1.99,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,553.27",
-        "change_pct": -0.12,
+        "display": "1,536.38",
+        "change_pct": -1.73,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Robot-assisted surgery",
+    "term": "Telesurgery",
     "pos": "noun",
     "domain": "Surgery",
-    "definition": "Surgery in which the operator controls instruments through a console, gaining tremor filtering, magnified 3D vision and articulated wrists.",
+    "definition": "Surgery performed by a surgeon who is geographically distant from the patient, using robotic systems and low-latency networks.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -300,34 +300,6 @@
           "words": 19
         },
         {
-          "id": "3aba32cb3f1c",
-          "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-          "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-          "source": "FDA – Press Announcements",
-          "section": "medicine",
-          "author": "FDA",
-          "published": "2026-12-18T16:47:26+00:00",
-          "summary": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 40
-        },
-        {
-          "id": "9dd49ce6d140",
-          "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
-          "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-          "source": "FDA – Press Announcements",
-          "section": "medicine",
-          "author": "FDA",
-          "published": "2026-12-18T14:23:07+00:00",
-          "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
-          "full_html": null,
-          "license": "US Government work (public domain)",
-          "license_url": "",
-          "words": 31
-        },
-        {
           "id": "b82add0f9a53",
           "title": "Scientists reveal the hidden cost of losing weight too quickly",
           "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
@@ -363,6 +335,48 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "8603ad4f5468",
+          "title": "Immune biomarkers guide less intensive treatment for triple-negative breast cancer",
+          "url": "https://www.news-medical.net/news/20261218/Immune-biomarkers-guide-less-intensive-treatment-for-triple-negative-breast-cancer.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-19T01:08:00+00:00",
+          "summary": "In 2023, after her mother was diagnosed with breast cancer, Clarissa Bowen underwent genetic testing and learned that she had inherited a BRCA2 gene mutation, putting her at high risk for developing the disease.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "b2e7518ea84d",
+          "title": "Delayed medical care linked to higher hospital visits after liver transplantation",
+          "url": "https://www.news-medical.net/news/20261218/Delayed-medical-care-linked-to-higher-hospital-visits-after-liver-transplantation.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-19T00:11:00+00:00",
+          "summary": "An organ transplantation often is a lifesaving and increasingly long-lasting treatment. Ensuring the best possible outcome, however, requires lifelong vigilance in the form of routine checkups and testing for signs of rejection or other potential complications.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "737aa843f0c8",
+          "title": "Experts recommend practical ways to help loved ones through surgery",
+          "url": "https://www.news-medical.net/news/20261218/Experts-recommend-practical-ways-to-help-loved-ones-through-surgery.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-19T00:02:00+00:00",
+          "summary": "The usual merriment of the holiday season may look different when a loved one is facing an operation or procedure, recovering from an injury, or undergoing cancer treatment. A thoughtful gesture can help, but it does not have to be a purchased gift.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
           "id": "fef14d7455dc",
           "title": "Cannabis use associated with higher pain and opioid use after surgery",
           "url": "https://medicalxpress.com/news/2026-12-cannabis-higher-pain-opioid-surgery.html",
@@ -375,34 +389,6 @@
           "license": "",
           "license_url": "",
           "words": 37
-        },
-        {
-          "id": "17b39a509d22",
-          "title": "Hot weather triggers pain, heaviness, and skin changes in lymphedema",
-          "url": "https://www.news-medical.net/news/20261218/Hot-weather-triggers-pain-heaviness-and-skin-changes-in-lymphedema.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-18T07:21:35+00:00",
-          "summary": "Lymphoedema especially affects people whose lymphatic drainage has been damaged by surgery and or radiotherapy associated with cancer treatments, or where their lymphatic system has not properly formed due to genetic issues (called primary lymphoedema).",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
-        },
-        {
-          "id": "e3d18c7454ea",
-          "title": "High-fiber diet may improve outcomes after colorectal cancer surgery",
-          "url": "https://www.news-medical.net/news/20261218/High-fiber-diet-may-improve-outcomes-after-colorectal-cancer-surgery.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-18T05:56:41+00:00",
-          "summary": "University of Chicago Medicine researchers have developed a low-fat, high-fiber diet for patients awaiting colorectal cancer surgery that changed gut bacteria in ways that could reduce the risk of complications and cancer recurrence.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
         },
         {
           "id": "10f8769bd506",
@@ -573,6 +559,48 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "b26d47531baf",
+          "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+          "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "John Wilkerson",
+          "published": "2026-12-20T19:56:40+00:00",
+          "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "1ebbcd6dbb2d",
+          "title": "After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer",
+          "url": "https://medcitynews.com/2026/12/beone-medicines-brukinsa-first-line-mcl-btk-inhibitor-ash-onc/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Frank Vinluan",
+          "published": "2026-12-20T14:58:54+00:00",
+          "summary": "BeOne Medicines’ Brukinsa significantly improved overall survival compared to a chemotherapy regimen in previously untreated mantle cell lymphoma, meeting the main goal of its confirmatory Phase 3 trial.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "98f9b2e559ef",
+          "title": "Preventative Screening Can Save a Life",
+          "url": "https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Jim Martin",
+          "published": "2026-12-20T14:47:00+00:00",
+          "summary": "Blood tests may present a desirable alternative to traditional colonoscopies — but easier doesn’t always mean better.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
           "id": "b220caa77f50",
           "title": "Association of sleep irregularity with prodromal and clinical Parkinson’s disease: a prospective cohort study",
           "url": "https://www.nature.com/articles/s41531-026-01656-6",
@@ -613,48 +641,6 @@
           "license": "",
           "license_url": "",
           "words": 23
-        },
-        {
-          "id": "5a44d37270e3",
-          "title": "Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price",
-          "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Frank Vinluan",
-          "published": "2026-12-18T22:46:46+00:00",
-          "summary": "Novo’s Glemway is a next-generation obesity drug comprised of two peptides. While the greater weight reduction achieved by this combination was sufficient to secure FDA approval, Glemway still fell short of Eli Lilly’s Zepbound in a head-to-head test conducted by Novo.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
-        },
-        {
-          "id": "8ad138eb2bf1",
-          "title": "UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’",
-          "url": "https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Marissa Plescia",
-          "published": "2026-12-18T21:45:41+00:00",
-          "summary": "UnitedHealth Group’s PBM restructuring reflects a broader shift away from traditional vertical integration amid regulatory pressure.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "cfc1a0d8a022",
-          "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
-          "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Chelsea Cirruzzo",
-          "published": "2026-12-18T17:21:39+00:00",
-          "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
         },
         {
           "id": "a6ce6c799899",
@@ -727,32 +713,46 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "aefe7a5cb753",
-          "title": "Proposed changes to how personality disorders are classified could change treatment options",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
+          "id": "2196ada78147",
+          "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+          "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Hannah Harris Green",
-          "published": "2026-12-20T12:00:09+00:00",
-          "summary": "Existing treatments for personality disorders primarily draw from research on borderline personality disorder Experts disagree on whether the proposed “dimensional model” of personality disorder diagnosis goes far enough in addressing stigma and links to trauma.",
+          "author": "Denis Campbell and Kiran Stacey",
+          "published": "2026-12-20T19:24:32+00:00",
+          "summary": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it, prompting fears that it is being…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 35
+          "words": 45
         },
         {
-          "id": "1a3496870d24",
-          "title": "My brother needed a transplant. I had the ‘Rolls Royce of kidneys’ to donate. Would we get the happy ending we wanted?",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/my-brother-needed-kidney-transplant-i-donated",
+          "id": "fe9a63813b78",
+          "title": "The Guardian view on healthcare in England: too urban for its own good | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-healthcare-in-england-too-urban-for-its-own-good",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Alice Blackhurst",
-          "published": "2026-12-20T11:59:04+00:00",
-          "summary": "After our double operation, I barely entertained the possibility that something might go wrong On a grey Sunday morning in Paris in November 2021, my brother Matthew called me with an update on his chronic kidney illness.",
+          "author": "Editorial",
+          "published": "2026-12-20T17:30:11+00:00",
+          "summary": "Some of the people with the greatest health needs live in locations where healthcare is difficult to access.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 37
+          "words": 18
+        },
+        {
+          "id": "bb6c2e59008d",
+          "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+          "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Life Kit",
+          "published": "2026-12-20T17:02:00+00:00",
+          "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
         },
         {
           "id": "8b396c1e9bd8",
@@ -781,20 +781,6 @@
           "license": "",
           "license_url": "",
           "words": 40
-        },
-        {
-          "id": "fdae7f56cbc1",
-          "title": "AI toys and why child development experts are concerned about them",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Rhitu Chatterjee",
-          "published": "2026-12-19T22:27:14+00:00",
-          "summary": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         },
         {
           "id": "913e8b115245",
