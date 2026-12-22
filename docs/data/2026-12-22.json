@@ -5,7 +5,7 @@
     "date": "2026-12-22",
     "date_long": "Tuesday, 22 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-22T06:22+05:30",
+    "generated_at": "2026-12-22T19:55+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -25,14 +25,14 @@
     "keywords": [
       {
         "term": "health",
-        "count": 15
+        "count": 10
       },
       {
         "term": "cancer",
-        "count": 6
+        "count": 7
       },
       {
-        "term": "help",
+        "term": "disease",
         "count": 5
       },
       {
@@ -40,24 +40,24 @@
         "count": 5
       },
       {
-        "term": "trial",
+        "term": "patients",
         "count": 4
       },
       {
-        "term": "disease",
+        "term": "within",
         "count": 4
       },
       {
-        "term": "found",
+        "term": "science",
         "count": 4
       },
       {
-        "term": "human",
+        "term": "research",
         "count": 4
       },
       {
-        "term": "clinical trials",
-        "count": 2
+        "term": "school medicine",
+        "count": 3
       },
       {
         "term": "published online",
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,024.00",
-        "change_pct": -2.3,
+        "display": "45,293.00",
+        "change_pct": 0.54,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,485.72",
-        "change_pct": -2.7,
+        "display": "1,472.28",
+        "change_pct": -0.73,
         "source": "CoinGecko"
       }
     ]
@@ -139,46 +139,46 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "d278cc8a2fb4",
-          "title": "NIH launches first long Covid drug trial for young people",
-          "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Isabella Cueto",
-          "published": "2026-12-21T17:53:08+00:00",
-          "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "38e64b59a2b7",
-          "title": "Ehlers-Danlos syndromes: Journal pulls controversial reclassification papers after backlash",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101795.short?rss=1",
+          "id": "2dad8738ab05",
+          "title": "Less than half of patients with cancer diagnosed within NHS target, analysis finds",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101802.short?rss=1",
           "source": "The BMJ",
           "section": "vertical-thinking",
           "author": "Gareth Iacobucci",
-          "published": "2026-12-21T15:36:17+00:00",
-          "summary": "Two controversial papers calling for a renaming of hypermobile Ehlers-Danlos syndrome have been removed by the American Journal of Medical Genetics (AJMG).12First announced last week by the non-profit Ehlers-Danlos Society,3 the withdrawal follows a backlash against the proposed changes from patient groups and the doctors…",
+          "published": "2026-12-22T12:51:22+00:00",
+          "summary": "Patients have had to wait longer to find out they have cancer since a new diagnosis target was introduced in England five years ago, an analysis finds.1Almost half (44%) of people in England with cancer are not receiving their diagnosis within the 28 day NHS…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "1bd237229331",
-          "title": "MERS: China confirms three cases, including one death",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101794.short?rss=1",
-          "source": "The BMJ",
+          "id": "dcf0aaaca962",
+          "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+          "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
+          "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Gareth Iacobucci",
-          "published": "2026-12-21T13:11:20+00:00",
-          "summary": "Three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) have been confirmed in China, including one death, the World Health Organization (WHO) said.1On 18 December China’s National Disease Control and Prevention Administration notified WHO of the three laboratory confirmed cases.",
+          "author": "Chelsea Cirruzzo",
+          "published": "2026-12-22T11:00:00+00:00",
+          "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
+          "words": 15
+        },
+        {
+          "id": "c558cd608748",
+          "title": "Medicine at the end of the world",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101791.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Lakshmi Krishnan",
+          "published": "2026-12-22T10:41:30+00:00",
+          "summary": "By some accounts, 2026 was the year of AI. What was once an experimental technology accelerated into our everyday lives in record time.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
         },
         {
           "id": "b6c37a098b03",
@@ -363,6 +363,48 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "81f9dd55450e",
+          "title": "UMSOM secures over $31 million for two fracture care trials",
+          "url": "https://www.news-medical.net/news/20261222/UMSOM-secures-over-2431-million-for-two-fracture-care-trials.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-22T06:26:08+00:00",
+          "summary": "The University of Maryland School of Medicine (UMSOM) has been approved for more than $31 million in funding from the Patient-Centered Outcomes Research Institute (PCORI) for two clinical studies aimed at improving outcomes for patients undergoing treatment for serious bone fractures.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "f51c28d3525b",
+          "title": "3D modeling and AI improve monitoring of rare brain tumors",
+          "url": "https://www.news-medical.net/news/20261222/3D-modeling-and-AI-improve-monitoring-of-rare-brain-tumors.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-22T05:29:45+00:00",
+          "summary": "NF2-related schwannomatosis (NF2) is a rare genetic disease that causes brain tumors. The tumors, called vestibular schwannomas, are benign, meaning they won't spread to other parts of the body. But they do increase in size, especially during adolescence.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "e981456daeca",
+          "title": "Custom 3D-printed guides advance surgery for recurrent kneecap dislocations",
+          "url": "https://www.news-medical.net/news/20261221/Custom-3D-printed-guides-advance-surgery-for-recurrent-kneecap-dislocations.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-22T04:48:00+00:00",
+          "summary": "For people with chronic kneecap dislocations, simple everyday movements can feel unpredictable and painful. When physical therapy fails to resolve knee instability, orthopedic surgeons will often permanently realign the joint.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
           "id": "2b56f9234a40",
           "title": "Weight-loss drugs trim costs and racial gaps, while surgery lasts longer",
           "url": "https://medicalxpress.com/news/2026-12-weight-loss-drugs-trim-racial.html",
@@ -375,48 +417,6 @@
           "license": "",
           "license_url": "",
           "words": 44
-        },
-        {
-          "id": "4a90924fb291",
-          "title": "Gut bacteria may help explain why diabetes goes into remission after weight-loss surgery",
-          "url": "https://www.news-medical.net/news/20261221/Gut-bacteria-may-help-explain-why-diabetes-goes-into-remission-after-weight-loss-surgery.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-21T22:32:00+00:00",
-          "summary": "Gastric bypass produced larger and more consistent changes in the gut microbiome than sleeve gastrectomy, yet only after sleeve gastrectomy were particular microbial changes associated with type 2 diabetes remission five years later.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "ef35428c5c1e",
-          "title": "Researchers uncover how cancer immunotherapy triggers rare hormone deficiency",
-          "url": "https://www.news-medical.net/news/20261221/Researchers-uncover-how-cancer-immunotherapy-triggers-rare-hormone-deficiency.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-21T17:49:23+00:00",
-          "summary": "Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "f00f710b36ca",
-          "title": "Neurosurgeons applaud Congress for passing major bipartisan health care bill",
-          "url": "https://www.news-medical.net/news/20261221/Neurosurgeons-applaud-Congress-for-passing-major-bipartisan-health-care-bill.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-21T16:58:37+00:00",
-          "summary": "Today, the American Association of Neurological Surgeons (AANS) and the Congress of Neurological Surgeons (CNS) applauded Congress for passing the Health Care Extenders and Improvement Act (H.R. 2290), a comprehensive bipartisan legislative package that incorporates several of organized neurosurgery's longstanding federal advocacy priorities.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
         },
         {
           "id": "b34619abe34e",
@@ -496,6 +496,34 @@
           "words": 45
         },
         {
+          "id": "07968be44817",
+          "title": "Reply to Antonelli et al and to Maida et al",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07901-1/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Jason A. Dominitz, Andrew J. Gawron, Tonya Kaltenbach",
+          "published": "2026-12-22T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "daa3cd091270",
+          "title": "Does Computer-Aided Detection Change the Meaning of Adenoma Detection Rate?",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07899-6/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Marcello Maida, Louis H.S. Lau, Giulio Calabrese",
+          "published": "2026-12-22T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
           "id": "fc9c4125a652",
           "title": "From fundamental knowledge to clinical research: intertwined steps forward in the gut microbiome",
           "url": "https://www.nature.com/articles/s41575-026-01301-w",
@@ -508,34 +536,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "a6bb9988ce5a",
-          "title": "Acetic Acid Chromoendoscopy for Barrett’s Esophagus Surveillance: No Clear Benefit in Community Practice",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07900-X/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Rishad Khan",
-          "published": "2026-12-19T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "dd7b08080c1c",
-          "title": "A 46-Year-Old Man with Jaundice and Abnormal Copper Metabolism",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07896-0/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Lisheng Liu, Yin Xu, Lin Chen",
-          "published": "2026-12-18T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "d89b9b58c3d7",
@@ -587,9 +587,51 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "d7fe37015b85",
-          "title": "A systematic scoping review and maturity framework for digital twins in the intensive care unit",
-          "url": "https://www.nature.com/articles/s41746-026-03646-7",
+          "id": "b7a62436bd5f",
+          "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+          "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Andrew Joseph",
+          "published": "2026-12-22T14:06:02+00:00",
+          "summary": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "89bb31391e37",
+          "title": "6 Questions Biotech Leadership Teams Should Address",
+          "url": "https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Stephanie Baum",
+          "published": "2026-12-22T12:50:00+00:00",
+          "summary": "[Sponsored] A white paper from VCLS offers an executive framework for how biotechnology companies can reap the benefits of a clearly articulated strategy for how their science leads to a product that regulators approve, health systems will pay for, helps physicians and will benefit their…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1bbebc77d756",
+          "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+          "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Lei Lei Wu",
+          "published": "2026-12-22T12:20:56+00:00",
+          "summary": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "67c051bd9a38",
+          "title": "AI-enhanced lossless compression of medical images using adaptive wavelet transforms and neural entropy coding",
+          "url": "https://www.nature.com/articles/s41598-026-83810-x",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -601,9 +643,9 @@
           "words": 0
         },
         {
-          "id": "e41137c52d70",
-          "title": "Serum vitamin D levels and dental caries experience among Iranian adults: results from the PERSIAN Guilan Cohort Study",
-          "url": "https://www.nature.com/articles/s41598-026-60390-4",
+          "id": "d7fe37015b85",
+          "title": "A systematic scoping review and maturity framework for digital twins in the intensive care unit",
+          "url": "https://www.nature.com/articles/s41746-026-03646-7",
           "source": "Nature – Medical Research",
           "section": "medical-trends",
           "author": "",
@@ -622,53 +664,11 @@
           "section": "medical-trends",
           "author": "Frank Vinluan",
           "published": "2026-12-21T23:45:36+00:00",
-          "summary": "Mineralys Therapeutics’ Lohypto is now approved for treating uncontrolled hypertension. It’s the second aldosterone synthase inhibitors approved this year, joining AstraZeneca’s Baxfendy, which cleared the regulatory bar this past spring.",
+          "summary": "Mineralys Therapeutics’ Lohypto is now approved for treating uncontrolled hypertension. It’s the second aldosterone synthase inhibitor approved this year, joining AstraZeneca’s Baxfendy, which cleared the regulatory bar this past spring.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 30
-        },
-        {
-          "id": "237bb548f961",
-          "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
-          "url": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Jenna Congdon",
-          "published": "2026-12-21T23:02:14+00:00",
-          "summary": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "ec0891a63496",
-          "title": "STAT+: Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth",
-          "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Bob Herman",
-          "published": "2026-12-21T15:37:49+00:00",
-          "summary": "We examine the shortcoming of workplace health insurance, and Humana breaks up with NaviHealth.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "8f154e92950d",
-          "title": "STAT+: FDA raises concerns about bias with Praxis trial",
-          "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Elaine Chen",
-          "published": "2026-12-21T14:51:02+00:00",
-          "summary": "The FDA rejected Praxis Precision Medicines' epilepsy therapy, and it's now released the complete response letter to that lays out the reasons for the rejection.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
         },
         {
           "id": "a6ce6c799899",
@@ -741,46 +741,88 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "f221f6e9591f",
-          "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+          "id": "3dbc6e19c7d9",
+          "title": "A&E waiting times target missed ahead of busy festive period",
+          "url": "https://www.bbc.co.uk/news/articles/ckg556dypyyro?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-22T00:08:36+00:00",
-          "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+          "published": "2026-12-22T12:24:03+00:00",
+          "summary": "Figures for the week ending 13 December showed just 57.6% of patients were dealt with within four hours.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 18
         },
         {
-          "id": "3248e32f6480",
-          "title": "Dad who beat cancer sails solo across the Atlantic less than a year after diagnosis",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
+          "id": "fad7c03602a8",
+          "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+          "source": "NPR – Health",
           "section": "related-articles",
-          "author": "",
-          "published": "2026-12-21T23:02:58+00:00",
-          "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
+          "author": "Durrie Bouscaren",
+          "published": "2026-12-22T12:20:54+00:00",
+          "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 16
         },
         {
-          "id": "48180455fb25",
-          "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
-          "url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/",
-          "source": "KFF Health News",
+          "id": "040fc71a7766",
+          "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+          "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Lauren Sausser",
-          "published": "2026-12-21T17:25:46+00:00",
-          "summary": "Three South Carolina health insurance leaders are suing to stop a state agency from releasing records containing their names and salaries. The public records dispute comes as insurance companies across the country face scrutiny over high premiums and frequent denials.",
+          "author": "Michael Sainato",
+          "published": "2026-12-22T11:00:03+00:00",
+          "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
+          "words": 32
+        },
+        {
+          "id": "905fdb0f1df1",
+          "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
+          "url": "https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Jackie Fortiér",
+          "published": "2026-12-22T10:00:00+00:00",
+          "summary": "Most of the money pays for a program that helps elderly and disabled people.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "5f87ff0ea5d7",
+          "title": "Watch: A Bowel Disease Often Kills Babies. This Toddler Survived.",
+          "url": "https://kffhealthnews.org/health-care-costs/watch-a-bowel-disease-often-kills-babies-this-toddler-survived/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "David Hilzenrath",
+          "published": "2026-12-22T10:00:00+00:00",
+          "summary": "Tripp survived the bowel disease necrotizing enterocolitis, or NEC, which is often deadly for infants, and is now a lively toddler.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "3248e32f6480",
+          "title": "Cancer treatment left me unable to get out of bed - I've now sailed the Atlantic solo",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-22T06:17:20+00:00",
+          "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
         },
         {
           "id": "dda43683ac46",
@@ -797,20 +839,6 @@
           "words": 20
         },
         {
-          "id": "dd9303cb1c66",
-          "title": "Train GPs to spot signs of bipolar to speed up diagnoses, experts urge",
-          "url": "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Rachel Hall",
-          "published": "2026-12-21T14:00:39+00:00",
-          "summary": "One in 50 people in the UK have bipolar but more than half lack a diagnosis, prompting calls to improve training for doctors Training GPs to spot the signs of bipolar could dramatically reduce the nine-and-a-half-year average wait for a diagnosis, and help tackle high…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
           "id": "c14cc7f3ef41",
           "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
@@ -823,34 +851,6 @@
           "license": "",
           "license_url": "",
           "words": 32
-        },
-        {
-          "id": "05f23391c07e",
-          "title": "Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine",
-          "url": "https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "Ashley Mizuo",
-          "published": "2026-12-21T10:00:00+00:00",
-          "summary": "Health and Human Services Secretary Robert F. Kennedy Jr. continues his mixed messaging around the measles vaccine.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "bb6c2e59008d",
-          "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
-          "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Life Kit",
-          "published": "2026-12-20T17:02:00+00:00",
-          "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
         }
       ]
     }
