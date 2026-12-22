@@ -2,73 +2,73 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-22",
-    "date_long": "Tuesday, 22 December 2026",
+    "date": "2026-12-23",
+    "date_long": "Wednesday, 23 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-22T19:55+05:30",
+    "generated_at": "2026-12-23T04:53+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 48,
+    "total_articles": 46,
     "reading_minutes": 9,
-    "source_count": 27,
+    "source_count": 26,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 7,
+      "surgery": 6,
       "gastroenterology": 8,
       "medical-trends": 8,
-      "lectures": 2,
+      "lectures": 1,
       "related-articles": 8
     },
     "keywords": [
       {
         "term": "health",
-        "count": 10
+        "count": 7
       },
       {
-        "term": "cancer",
-        "count": 7
+        "term": "patients",
+        "count": 6
+      },
+      {
+        "term": "medicine",
+        "count": 6
+      },
+      {
+        "term": "december",
+        "count": 5
       },
       {
         "term": "disease",
         "count": 5
       },
       {
-        "term": "surgery",
+        "term": "help",
         "count": 5
       },
       {
-        "term": "patients",
+        "term": "clinical",
+        "count": 5
+      },
+      {
+        "term": "england",
         "count": 4
       },
       {
-        "term": "within",
-        "count": 4
-      },
-      {
-        "term": "science",
-        "count": 4
-      },
-      {
-        "term": "research",
-        "count": 4
-      },
-      {
-        "term": "school medicine",
-        "count": 3
-      },
-      {
-        "term": "published online",
+        "term": "plan regain",
         "count": 2
       },
       {
-        "term": "online december",
+        "term": "measles elimination",
         "count": 2
       },
       {
-        "term": "medicine volume",
+        "term": "regain measles",
+        "count": 2
+      },
+      {
+        "term": "elimination status",
         "count": 2
       }
     ],
@@ -76,52 +76,52 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9340",
-        "change_pct": -0.03,
+        "display": "0.9355",
+        "change_pct": 0.16,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
         "display": "0.7821",
-        "change_pct": 0.09,
+        "change_pct": -0.0,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.38",
-        "change_pct": 0.08,
+        "display": "92.80",
+        "change_pct": 0.45,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.62",
-        "change_pct": 0.07,
+        "display": "161.68",
+        "change_pct": 0.04,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,293.00",
-        "change_pct": 0.54,
+        "display": "48,468.00",
+        "change_pct": 7.68,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,472.28",
-        "change_pct": -0.73,
+        "display": "1,560.54",
+        "change_pct": 5.27,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Xenotransplantation",
+    "term": "Senolytic",
     "pos": "noun",
-    "domain": "Transplant medicine",
-    "definition": "Transplanting living cells, tissues or organs from one species into another, such as gene-edited pig kidneys into humans.",
+    "domain": "Geroscience",
+    "definition": "A compound that selectively clears senescent ('zombie') cells, investigated as a way to delay age-related disease.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -139,46 +139,46 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "2dad8738ab05",
-          "title": "Less than half of patients with cancer diagnosed within NHS target, analysis finds",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101802.short?rss=1",
+          "id": "1da4e789b06e",
+          "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+          "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Daniel Payne",
+          "published": "2026-12-22T17:01:52+00:00",
+          "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "c6964802c079",
+          "title": "Carr-Hill formula and GP funding: review recommends major overhaul",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101804.short?rss=1",
           "source": "The BMJ",
           "section": "vertical-thinking",
           "author": "Gareth Iacobucci",
-          "published": "2026-12-22T12:51:22+00:00",
-          "summary": "Patients have had to wait longer to find out they have cancer since a new diagnosis target was introduced in England five years ago, an analysis finds.1Almost half (44%) of people in England with cancer are not receiving their diagnosis within the 28 day NHS…",
+          "published": "2026-12-22T15:51:18+00:00",
+          "summary": "A long awaited review of the Carr-Hill formula that determines core funding for general practices in England has recommended major changes.1Practices’ funding should be linked to patients’ measured needs and whether these are met, as part of a gradual shift to a “more progressive” strategy…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "dcf0aaaca962",
-          "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
-          "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Chelsea Cirruzzo",
-          "published": "2026-12-22T11:00:00+00:00",
-          "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "c558cd608748",
-          "title": "Medicine at the end of the world",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101791.short?rss=1",
+          "id": "412386560e2a",
+          "title": "In place of fear: The NHS protects people in the UK from financial ruin, the US cannot say the same of its health system",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101803.short?rss=1",
           "source": "The BMJ",
           "section": "vertical-thinking",
-          "author": "Lakshmi Krishnan",
-          "published": "2026-12-22T10:41:30+00:00",
-          "summary": "By some accounts, 2026 was the year of AI. What was once an experimental technology accelerated into our everyday lives in record time.",
+          "author": "Lucinda Hiam",
+          "published": "2026-12-22T14:56:28+00:00",
+          "summary": "In December 2026, US vice president JD Vance told TV personality Sean Hannity that “one of the worst healthcare systems, period, is in the United Kingdom.”1 His remarks were met with condemnation.2 Earlier in the year, UK prime minister Andy Burnham said England’s social care…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 45
         },
         {
           "id": "b6c37a098b03",
@@ -286,6 +286,20 @@
       "kicker": "The Clinic",
       "articles": [
         {
+          "id": "5b236d599932",
+          "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-22T15:37:12+00:00",
+          "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
           "id": "0277f83ee79e",
           "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
           "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
@@ -300,32 +314,18 @@
           "words": 43
         },
         {
-          "id": "2b62bc2fec38",
-          "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+          "id": "1a485c7564cc",
+          "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-21T12:23:15+00:00",
-          "summary": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
+          "published": "2026-12-21T12:31:27+00:00",
+          "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 41
-        },
-        {
-          "id": "69df7d966233",
-          "title": "These 3 common sleep habits may be quietly aging your brain",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-21T01:24:24+00:00",
-          "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
+          "words": 38
         },
         {
           "id": "8122341a9ad8",
@@ -362,6 +362,20 @@
       "title": "Surgery & Operative Innovation",
       "kicker": "The Theatre",
       "articles": [
+        {
+          "id": "651b28b435ad",
+          "title": "Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation",
+          "url": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-22T19:40:03+00:00",
+          "summary": "The demand for donor organs is high; around 1 in 5 patients dies while waiting for a liver transplant.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
         {
           "id": "81f9dd55450e",
           "title": "UMSOM secures over $31 million for two fracture care trials",
@@ -431,34 +445,6 @@
           "license": "",
           "license_url": "",
           "words": 37
-        },
-        {
-          "id": "a36dc4fe0667",
-          "title": "Simple treatment could help more women keep their breast implants after cancer surgery",
-          "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
-          "source": "Medical Xpress – Surgery (Breaking)",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-17T18:00:13+00:00",
-          "summary": "For women undergoing breast reconstruction after breast cancer or risk-reducing mastectomy, losing an implant can mean further surgery, prolonged recovery and sometimes abandoning reconstruction altogether.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
-        },
-        {
-          "id": "159e9724eeb8",
-          "title": "Surgery associated with greater weight loss than GLP-1 drugs",
-          "url": "https://medicalxpress.com/news/2026-12-surgery-greater-weight-loss-glp.html",
-          "source": "Medical Xpress – Surgery (Breaking)",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-16T16:00:34+00:00",
-          "summary": "In the largest study to directly compare obesity surgery with anti-obesity medications, researchers at the University of California San Diego School of Medicine found that metabolic and bariatric surgery were associated with significantly greater weight loss over two years than the anti-obesity medications included in…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     },
@@ -587,46 +573,74 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "b7a62436bd5f",
-          "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
-          "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+          "id": "01f5c3f8b608",
+          "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
+          "url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Marissa Plescia",
+          "published": "2026-12-22T23:19:22+00:00",
+          "summary": "Arul Health’s pre-seed round was led by Redesign Health, with support from Techstars, Northwestern Medicine, the American Cancer Society and several angel investors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "bb7da169c8a2",
+          "title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work",
+          "url": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Jenna Congdon",
+          "published": "2026-12-22T22:45:19+00:00",
+          "summary": "Patients expect faster answers and more convenience than ever before, and smaller practices often struggle to keep up. This month, EverHealth announced the launch of FrontOffice+, an EHR integrated AI tool to help small practices juggle phone calls, messages, and more.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "4a4795f023c1",
+          "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+          "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Andrew Joseph",
-          "published": "2026-12-22T14:06:02+00:00",
-          "summary": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
+          "author": "Bob Herman",
+          "published": "2026-12-22T17:36:36+00:00",
+          "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 19
         },
         {
-          "id": "89bb31391e37",
-          "title": "6 Questions Biotech Leadership Teams Should Address",
-          "url": "https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Stephanie Baum",
-          "published": "2026-12-22T12:50:00+00:00",
-          "summary": "[Sponsored] A white paper from VCLS offers an executive framework for how biotechnology companies can reap the benefits of a clearly articulated strategy for how their science leads to a product that regulators approve, health systems will pay for, helps physicians and will benefit their…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "1bbebc77d756",
-          "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-          "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+          "id": "0144a8b7e60d",
+          "title": "STAT+: Money, access, power: The MEHA summit",
+          "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Lei Lei Wu",
-          "published": "2026-12-22T12:20:56+00:00",
-          "summary": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
+          "author": "John Wilkerson",
+          "published": "2026-12-22T16:14:29+00:00",
+          "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 20
+        },
+        {
+          "id": "47e427b104dc",
+          "title": "Ethic and legal management of high fidelity synthetic clinical data",
+          "url": "https://www.nature.com/articles/s41746-026-03614-1",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-22T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
         },
         {
           "id": "67c051bd9a38",
@@ -641,34 +655,6 @@
           "license": "",
           "license_url": "",
           "words": 0
-        },
-        {
-          "id": "d7fe37015b85",
-          "title": "A systematic scoping review and maturity framework for digital twins in the intensive care unit",
-          "url": "https://www.nature.com/articles/s41746-026-03646-7",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-22T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "e3f739859360",
-          "title": "FDA Approves Mineralys Hypertension Drug, Rival to a New AstraZeneca Pill",
-          "url": "https://medcitynews.com/2026/12/uncontrolled-hypertension-fda-approval-mineralys-aldosterone-synthase-inhibitor-lorundrostat-lohypto-mlys/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Frank Vinluan",
-          "published": "2026-12-21T23:45:36+00:00",
-          "summary": "Mineralys Therapeutics’ Lohypto is now approved for treating uncontrolled hypertension. It’s the second aldosterone synthase inhibitor approved this year, joining AstraZeneca’s Baxfendy, which cleared the regulatory bar this past spring.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
         },
         {
           "id": "a6ce6c799899",
@@ -706,32 +692,18 @@
       "kicker": "The Lecture Hall",
       "articles": [
         {
-          "id": "91a0678187a9",
-          "title": "The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen",
-          "url": "http://go.ted.com/davidandmatt",
+          "id": "aed0fe5889be",
+          "title": "My $60 million science experiment | Mark Rober (re-release)",
+          "url": "http://go.ted.com/markrober",
           "source": "TED Talks (health & science)",
           "section": "lectures",
           "author": "",
-          "published": "2026-12-15T16:00:00+00:00",
-          "summary": "What did Earth sound like before life emerged? Biologist David George Haskell and field recordist Matthew Mikkelsen tell the four-billion-year story of sound on our planet, from the wilds of the Amazon rainforest to the depths of the Pacific Ocean.",
+          "published": "2026-12-22T16:00:00+00:00",
+          "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
-        },
-        {
-          "id": "deec3138b80d",
-          "title": "Embryo screening is advancing fast. Where's the line? | Noor Siddiqui",
-          "url": "http://go.ted.com/noorsiddiqui26",
-          "source": "TED Talks (health & science)",
-          "section": "lectures",
-          "author": "",
-          "published": "2026-12-12T16:00:00+00:00",
-          "summary": "What if parents could know more about their future baby's health before a pregnancy even began?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
+          "words": 37
         }
       ]
     },
@@ -741,46 +713,88 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "3dbc6e19c7d9",
-          "title": "A&E waiting times target missed ahead of busy festive period",
-          "url": "https://www.bbc.co.uk/news/articles/ckg556dypyyro?at_medium=RSS&at_campaign=rss",
+          "id": "e117cdd7a451",
+          "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Maria Godoy",
+          "published": "2026-12-22T23:17:45+00:00",
+          "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "44c2f26e7586",
+          "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-22T12:24:03+00:00",
-          "summary": "Figures for the week ending 13 December showed just 57.6% of patients were dealt with within four hours.",
+          "published": "2026-12-22T22:47:21+00:00",
+          "summary": "Estimates suggest one in four pregnancies end in miscarriage - with some people not sharing their grief.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "07d588d6e45b",
+          "title": "DEA has to reschedule psychedelics after an FDA decision",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Will Stone",
+          "published": "2026-12-22T22:05:36+00:00",
+          "summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "4f08b6c43282",
+          "title": "'Significant number of gaps' in Christmas pharmacy rotas",
+          "url": "https://www.bbc.co.uk/news/articles/c6y443d2ln57o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-22T19:03:06+00:00",
+          "summary": "A large number of pharmacies across Northern Ireland are still left without cover for the Christmas period.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "7db9146b855e",
+          "title": "Rural healthcare provision must improve | Letters",
+          "url": "https://www.theguardian.com/society/2026/dec/22/rural-healthcare-provision-must-improve",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Guardian Staff",
+          "published": "2026-12-22T17:48:59+00:00",
+          "summary": "One reader shares her experience of living in the Yorkshire Dales and making long journeys with her terminally ill husband.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "bb71260762c8",
+          "title": "Is the UN still fit for purpose, and how do we fix it?",
+          "url": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Ramesh Thakur, Emeritus Professor of International Relations, Australian National University",
+          "published": "2026-12-22T16:15:43+00:00",
+          "summary": "The difficulty in finding a new UN chief underscores the problems facing whoever succeeds outgoing secretary-general António Guterres.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "fad7c03602a8",
-          "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Durrie Bouscaren",
-          "published": "2026-12-22T12:20:54+00:00",
-          "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "040fc71a7766",
-          "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Michael Sainato",
-          "published": "2026-12-22T11:00:03+00:00",
-          "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
         },
         {
           "id": "905fdb0f1df1",
@@ -809,48 +823,6 @@
           "license": "",
           "license_url": "",
           "words": 21
-        },
-        {
-          "id": "3248e32f6480",
-          "title": "Cancer treatment left me unable to get out of bed - I've now sailed the Atlantic solo",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-22T06:17:20+00:00",
-          "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "dda43683ac46",
-          "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
-          "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Shirvin Zeinalzadeh, Graduate Teaching Associate, School of Politics and Global Studies, Arizona State University",
-          "published": "2026-12-21T14:53:48+00:00",
-          "summary": "On Dec. 28, 2025, market traders went on strike, sparking a mass movement against the government that was brutally suppressed.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "c14cc7f3ef41",
-          "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Maria Godoy",
-          "published": "2026-12-21T10:00:00+00:00",
-          "summary": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
         }
       ]
     }
@@ -900,13 +872,6 @@
     },
     {
       "name": "Medical Xpress – Surgery",
-      "site": "https://medicalxpress.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Medical Xpress – Surgery (Breaking)",
       "site": "https://medicalxpress.com",
       "license": "",
       "license_url": "",
