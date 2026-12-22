@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-21",
-    "date_long": "Monday, 21 December 2026",
+    "date": "2026-12-22",
+    "date_long": "Tuesday, 22 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-21T21:22+05:30",
+    "generated_at": "2026-12-22T06:22+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
+    "total_articles": 48,
     "reading_minutes": 9,
     "source_count": 27,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 5,
+      "surgery": 7,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 2,
@@ -25,18 +25,26 @@
     "keywords": [
       {
         "term": "health",
-        "count": 11
+        "count": 15
       },
       {
-        "term": "disease",
+        "term": "cancer",
         "count": 6
       },
       {
-        "term": "medicine",
+        "term": "help",
         "count": 5
       },
       {
-        "term": "research",
+        "term": "surgery",
+        "count": 5
+      },
+      {
+        "term": "trial",
+        "count": 4
+      },
+      {
+        "term": "disease",
         "count": 4
       },
       {
@@ -44,23 +52,15 @@
         "count": 4
       },
       {
-        "term": "trial",
-        "count": 4
-      },
-      {
-        "term": "cancer",
-        "count": 4
-      },
-      {
         "term": "human",
         "count": 4
       },
       {
-        "term": "confirmed china",
+        "term": "clinical trials",
         "count": 2
       },
       {
-        "term": "social media",
+        "term": "published online",
         "count": 2
       },
       {
@@ -68,7 +68,7 @@
         "count": 2
       },
       {
-        "term": "published online",
+        "term": "medicine volume",
         "count": 2
       }
     ],
@@ -76,58 +76,58 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9342",
-        "change_pct": 0.07,
+        "display": "0.9340",
+        "change_pct": -0.03,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7815",
-        "change_pct": -0.17,
+        "display": "0.7821",
+        "change_pct": 0.09,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.31",
-        "change_pct": 0.01,
+        "display": "92.38",
+        "change_pct": 0.08,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.50",
-        "change_pct": 0.19,
+        "display": "161.62",
+        "change_pct": 0.07,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "45,171.00",
-        "change_pct": -2.64,
+        "display": "45,024.00",
+        "change_pct": -2.3,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,478.84",
-        "change_pct": -3.49,
+        "display": "1,485.72",
+        "change_pct": -2.7,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Telesurgery",
+    "term": "Xenotransplantation",
     "pos": "noun",
-    "domain": "Surgery",
-    "definition": "Surgery performed by a surgeon who is geographically distant from the patient, using robotic systems and low-latency networks.",
+    "domain": "Transplant medicine",
+    "definition": "Transplanting living cells, tissues or organs from one species into another, such as gene-edited pig kidneys into humans.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 21",
-    "definition": "edit · refresh · view Word of the day for December 21 incessant adj Not ceasing or ending; without pause or stop, especially to the point of annoyance; ceaseless, unceasing. (obsolete) Lasting indefinitely; endless, everlasting, unending. incessant adv (dated) Synonym…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261221000000/en",
+    "word": "Word of the day for December 22",
+    "definition": "edit · refresh · view Word of the day for December 22 chopstick n (usually in the plural) One of a pair of slender sticks, commonly made of metal, plastic, or wood, traditionally used in East Asia as an eating…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261222000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,18 +139,32 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "e9ed5ba33fd0",
-          "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-          "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+          "id": "d278cc8a2fb4",
+          "title": "NIH launches first long Covid drug trial for young people",
+          "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Amanda Erickson, Andrew Joseph,and John Wilkerson",
-          "published": "2026-12-21T14:46:55+00:00",
-          "summary": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area.",
+          "author": "Isabella Cueto",
+          "published": "2026-12-21T17:53:08+00:00",
+          "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 28
+        },
+        {
+          "id": "38e64b59a2b7",
+          "title": "Ehlers-Danlos syndromes: Journal pulls controversial reclassification papers after backlash",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101795.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Gareth Iacobucci",
+          "published": "2026-12-21T15:36:17+00:00",
+          "summary": "Two controversial papers calling for a renaming of hypermobile Ehlers-Danlos syndrome have been removed by the American Journal of Medical Genetics (AJMG).12First announced last week by the non-profit Ehlers-Danlos Society,3 the withdrawal follows a backlash against the proposed changes from patient groups and the doctors…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "1bd237229331",
@@ -165,20 +179,6 @@
           "license": "",
           "license_url": "",
           "words": 40
-        },
-        {
-          "id": "2568a5a53e3b",
-          "title": "Malhotra covid vaccine claims: GMC formally warns cardiologist but will take no further action",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101792.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Gareth Iacobucci",
-          "published": "2026-12-21T12:11:13+00:00",
-          "summary": "The controversial cardiologist Aseem Malhotra has been issued a formal warning by the doctors’ regulator over comments and social media posts regarding covid vaccines.These included claims linking mRNA covid vaccines to cancers in the British royal family, which Malhotra presented in a speech at Reform…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "b6c37a098b03",
@@ -363,6 +363,62 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "2b56f9234a40",
+          "title": "Weight-loss drugs trim costs and racial gaps, while surgery lasts longer",
+          "url": "https://medicalxpress.com/news/2026-12-weight-loss-drugs-trim-racial.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-21T22:40:06+00:00",
+          "summary": "For older adults with obesity, weight-loss surgery appears to pack more value and add more healthy years of life than GLP-1 drugs, but the medication holds the advantage when it comes to narrowing racial gaps in health outcomes, a University of Michigan–led study finds.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "4a90924fb291",
+          "title": "Gut bacteria may help explain why diabetes goes into remission after weight-loss surgery",
+          "url": "https://www.news-medical.net/news/20261221/Gut-bacteria-may-help-explain-why-diabetes-goes-into-remission-after-weight-loss-surgery.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-21T22:32:00+00:00",
+          "summary": "Gastric bypass produced larger and more consistent changes in the gut microbiome than sleeve gastrectomy, yet only after sleeve gastrectomy were particular microbial changes associated with type 2 diabetes remission five years later.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "ef35428c5c1e",
+          "title": "Researchers uncover how cancer immunotherapy triggers rare hormone deficiency",
+          "url": "https://www.news-medical.net/news/20261221/Researchers-uncover-how-cancer-immunotherapy-triggers-rare-hormone-deficiency.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-21T17:49:23+00:00",
+          "summary": "Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "f00f710b36ca",
+          "title": "Neurosurgeons applaud Congress for passing major bipartisan health care bill",
+          "url": "https://www.news-medical.net/news/20261221/Neurosurgeons-applaud-Congress-for-passing-major-bipartisan-health-care-bill.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-21T16:58:37+00:00",
+          "summary": "Today, the American Association of Neurological Surgeons (AANS) and the Congress of Neurological Surgeons (CNS) applauded Congress for passing the Health Care Extenders and Improvement Act (H.R. 2290), a comprehensive bipartisan legislative package that incorporates several of organized neurosurgery's longstanding federal advocacy priorities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 43
+        },
+        {
           "id": "b34619abe34e",
           "title": "Social and behavioral factors affect surgery recovery in veterans",
           "url": "https://medicalxpress.com/news/2026-12-social-behavioral-factors-affect-surgery.html",
@@ -375,34 +431,6 @@
           "license": "",
           "license_url": "",
           "words": 37
-        },
-        {
-          "id": "9976603b804d",
-          "title": "Collaborative transplant program saves over 300 lives across West Texas",
-          "url": "https://www.news-medical.net/news/20261221/Collaborative-transplant-program-saves-over-300-lives-across-West-Texas.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-21T13:17:06+00:00",
-          "summary": "Living in Floydada, Texas, a town of less than 3,000 people about 50 miles northeast of Lubbock, Brandon Wickware thought his options were limited when he found out that he would need a kidney transplant.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
-        },
-        {
-          "id": "655b8434981b",
-          "title": "Research at Karl Landsteiner University suggests a new way of assessing screw anchorage before surgery",
-          "url": "https://www.news-medical.net/news/20261221/Research-at-Karl-Landsteiner-University-suggests-a-new-way-of-assessing-screw-anchorage-before-surgery.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-21T06:57:00+00:00",
-          "summary": "How securely a bone screw will hold could one day be assessed before surgery using clinical CT scans.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "a36dc4fe0667",
@@ -559,6 +587,62 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "d7fe37015b85",
+          "title": "A systematic scoping review and maturity framework for digital twins in the intensive care unit",
+          "url": "https://www.nature.com/articles/s41746-026-03646-7",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-22T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "e41137c52d70",
+          "title": "Serum vitamin D levels and dental caries experience among Iranian adults: results from the PERSIAN Guilan Cohort Study",
+          "url": "https://www.nature.com/articles/s41598-026-60390-4",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-22T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "e3f739859360",
+          "title": "FDA Approves Mineralys Hypertension Drug, Rival to a New AstraZeneca Pill",
+          "url": "https://medcitynews.com/2026/12/uncontrolled-hypertension-fda-approval-mineralys-aldosterone-synthase-inhibitor-lorundrostat-lohypto-mlys/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Frank Vinluan",
+          "published": "2026-12-21T23:45:36+00:00",
+          "summary": "Mineralys Therapeutics’ Lohypto is now approved for treating uncontrolled hypertension. It’s the second aldosterone synthase inhibitors approved this year, joining AstraZeneca’s Baxfendy, which cleared the regulatory bar this past spring.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
+          "id": "237bb548f961",
+          "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
+          "url": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Jenna Congdon",
+          "published": "2026-12-21T23:02:14+00:00",
+          "summary": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
           "id": "ec0891a63496",
           "title": "STAT+: Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth",
           "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
@@ -573,20 +657,6 @@
           "words": 14
         },
         {
-          "id": "a91685ceaf66",
-          "title": "Closing the Discharge Gap: How Care Navigation Speeds Long-Term Care Placement",
-          "url": "https://medcitynews.com/2026/12/closing-the-discharge-gap-how-care-navigation-speeds-long-term-care-placement/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "lfaubert",
-          "published": "2026-12-21T14:59:15+00:00",
-          "summary": "[Sponsored] Hospital discharge delays aren’t just a bed shortage – they’re a planning failure. See how early care navigation helps families decide faster and frees up beds.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
           "id": "8f154e92950d",
           "title": "STAT+: FDA raises concerns about bias with Praxis trial",
           "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
@@ -599,48 +669,6 @@
           "license": "",
           "license_url": "",
           "words": 25
-        },
-        {
-          "id": "47f5ebbc2465",
-          "title": "AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing",
-          "url": "https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Nargiza Noimann Zander",
-          "published": "2026-12-21T14:09:00+00:00",
-          "summary": "Every draft also forces a small decision: send it, edit it, or discard it and start again. Across a full inbox, those decisions add up to constant switching that rarely shows up in time logs.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
-        },
-        {
-          "id": "d6bc1de7ca5e",
-          "title": "Global population diversity improves facial image analysis in rare diseases",
-          "url": "https://www.nature.com/articles/s41588-026-02852-z",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-21T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "643d3b0ee6cf",
-          "title": "Factors associated with digital health literacy: A cross-sectional study",
-          "url": "https://www.nature.com/articles/s41746-026-03542-0",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-21T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "a6ce6c799899",
@@ -713,6 +741,48 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "f221f6e9591f",
+          "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-22T00:08:36+00:00",
+          "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "3248e32f6480",
+          "title": "Dad who beat cancer sails solo across the Atlantic less than a year after diagnosis",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-21T23:02:58+00:00",
+          "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 16
+        },
+        {
+          "id": "48180455fb25",
+          "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
+          "url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Lauren Sausser",
+          "published": "2026-12-21T17:25:46+00:00",
+          "summary": "Three South Carolina health insurance leaders are suing to stop a state agency from releasing records containing their names and salaries. The public records dispute comes as insurance companies across the country face scrutiny over high premiums and frequent denials.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
           "id": "dda43683ac46",
           "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
           "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
@@ -725,20 +795,6 @@
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "5c278901398b",
-          "title": "Why a very early Alzheimer's jab trial is showing promise",
-          "url": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-21T14:44:25+00:00",
-          "summary": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
         },
         {
           "id": "dd9303cb1c66",
@@ -755,20 +811,6 @@
           "words": 45
         },
         {
-          "id": "05f23391c07e",
-          "title": "Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine",
-          "url": "https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "Ashley Mizuo",
-          "published": "2026-12-21T10:00:00+00:00",
-          "summary": "Health and Human Services Secretary Robert F. Kennedy Jr. continues his mixed messaging around the measles vaccine.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
           "id": "c14cc7f3ef41",
           "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
@@ -783,32 +825,18 @@
           "words": 32
         },
         {
-          "id": "1eb43ef7ee78",
-          "title": "Tripp’s Tale: A Bowel Disease Often Kills Babies. This Is Life for a Toddler Who Survived.",
-          "url": "https://kffhealthnews.org/health-care-costs/nec-necrotizing-enterocolitis-premature-infants-preemies-bowel-disease-lawsuits-texas/",
+          "id": "05f23391c07e",
+          "title": "Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine",
+          "url": "https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/",
           "source": "KFF Health News",
           "section": "related-articles",
-          "author": "Hannah Norman",
+          "author": "Ashley Mizuo",
           "published": "2026-12-21T10:00:00+00:00",
-          "summary": "Hundreds of infants die each year from necrotizing enterocolitis. Tripp made it out of the NICU and is now a lively toddler. His mom cares for him full-time, guarding constantly against lethal infection.",
+          "summary": "Health and Human Services Secretary Robert F. Kennedy Jr. continues his mixed messaging around the measles vaccine.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "4ff1b0c81361",
-          "title": "'It is possible to get out' of cocaine addiction at a young age",
-          "url": "https://www.bbc.co.uk/news/videos/cvrlgggw7wnlo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-21T06:52:47+00:00",
-          "summary": "Callum's cocaine addiction began when he was 16 years old.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 10
+          "words": 17
         },
         {
           "id": "bb6c2e59008d",
