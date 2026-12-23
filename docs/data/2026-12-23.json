@@ -5,70 +5,70 @@
     "date": "2026-12-23",
     "date_long": "Wednesday, 23 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-23T04:53+05:30",
+    "generated_at": "2026-12-23T19:36+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
-    "reading_minutes": 9,
-    "source_count": 26,
+    "total_articles": 45,
+    "reading_minutes": 8,
+    "source_count": 25,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 5,
+      "medicine": 3,
       "surgery": 6,
       "gastroenterology": 8,
       "medical-trends": 8,
-      "lectures": 1,
+      "lectures": 2,
       "related-articles": 8
     },
     "keywords": [
       {
         "term": "health",
-        "count": 7
+        "count": 8
+      },
+      {
+        "term": "cancer",
+        "count": 6
       },
       {
         "term": "patients",
         "count": 6
       },
       {
-        "term": "medicine",
-        "count": 6
-      },
-      {
-        "term": "december",
-        "count": 5
-      },
-      {
         "term": "disease",
         "count": 5
       },
       {
-        "term": "help",
+        "term": "surgery",
         "count": 5
       },
       {
-        "term": "clinical",
-        "count": 5
-      },
-      {
-        "term": "england",
+        "term": "cell",
         "count": 4
       },
       {
-        "term": "plan regain",
+        "term": "help",
+        "count": 4
+      },
+      {
+        "term": "study",
+        "count": 4
+      },
+      {
+        "term": "published online",
+        "count": 3
+      },
+      {
+        "term": "online december",
+        "count": 3
+      },
+      {
+        "term": "nature medicine",
         "count": 2
       },
       {
-        "term": "measles elimination",
-        "count": 2
-      },
-      {
-        "term": "regain measles",
-        "count": 2
-      },
-      {
-        "term": "elimination status",
+        "term": "medicine published",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,468.00",
-        "change_pct": 7.68,
+        "display": "46,888.00",
+        "change_pct": 3.48,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,560.54",
-        "change_pct": 5.27,
+        "display": "1,508.36",
+        "change_pct": 2.37,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 22",
-    "definition": "edit · refresh · view Word of the day for December 22 chopstick n (usually in the plural) One of a pair of slender sticks, commonly made of metal, plastic, or wood, traditionally used in East Asia as an eating…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261222000000/en",
+    "word": "Word of the day for December 23",
+    "definition": "edit · refresh · view Word of the day for December 23 comfy adj (informal) Synonym of comfortable. ← yesterday | About Word of the Day Nominate a word Leave feedback | tomorrow →",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261223000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,46 +139,46 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "1da4e789b06e",
-          "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
-          "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+          "id": "c3e10c69fa74",
+          "title": "Is AI about to repeat global health’s mistake: principles first, access never?",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101693.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Kent Buse",
+          "published": "2026-12-23T11:56:12+00:00",
+          "summary": "In November a mathematician at Anthropic, working with an unreleased AI model, announced a proof of the Riemann hypothesis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "3959b59e6ecc",
+          "title": "Cannabis use and risk of falls",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101719.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Killian Welch",
+          "published": "2026-12-23T10:16:29+00:00",
+          "summary": "Cannabis has had quite a decade.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 6
+        },
+        {
+          "id": "27ac887e9392",
+          "title": "3 numbers to watch in the struggle against chronic disease",
+          "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Daniel Payne",
-          "published": "2026-12-22T17:01:52+00:00",
-          "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+          "author": "Isabella Cueto and Elizabeth Cooney",
+          "published": "2026-12-23T09:30:00+00:00",
+          "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "c6964802c079",
-          "title": "Carr-Hill formula and GP funding: review recommends major overhaul",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101804.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Gareth Iacobucci",
-          "published": "2026-12-22T15:51:18+00:00",
-          "summary": "A long awaited review of the Carr-Hill formula that determines core funding for general practices in England has recommended major changes.1Practices’ funding should be linked to patients’ measured needs and whether these are met, as part of a gradual shift to a “more progressive” strategy…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "412386560e2a",
-          "title": "In place of fear: The NHS protects people in the UK from financial ruin, the US cannot say the same of its health system",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101803.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Lucinda Hiam",
-          "published": "2026-12-22T14:56:28+00:00",
-          "summary": "In December 2026, US vice president JD Vance told TV personality Sean Hannity that “one of the worst healthcare systems, period, is in the United Kingdom.”1 His remarks were met with condemnation.2 Earlier in the year, UK prime minister Andy Burnham said England’s social care…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
+          "words": 18
         },
         {
           "id": "b6c37a098b03",
@@ -251,6 +251,20 @@
           "words": 228
         },
         {
+          "id": "b65654ba2d88",
+          "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+          "url": "https://www.nature.com/articles/s41591-026-04802-y",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Stephan Grupp",
+          "published": "2026-12-15T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
           "id": "1e46b62ffdbb",
           "title": "[Comment] OX40–OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place",
           "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01711-3/fulltext?rss=yes",
@@ -263,20 +277,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "724817b94b20",
-          "title": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy",
-          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2603021?af=R&rss=currentIssue",
-          "source": "NEJM",
-          "section": "vertical-thinking",
-          "author": "Ahmad Masri Martin S. Maron Ankit Bhatia Maria Luisa Peña-Peña Mark V. Sherrid Estevao Lanna Figueiredo Michael Arad Roberto Barriales-Villa Lubna Choudhury Brian L. Claggett Caroline J. Coats Edileide de Barros Correia Juan Pablo Costabel Perry M. Elliott Jorge E. Silva Enciso Pablo Garcia-Pavia Junbo Ge Sheila M. Hegde Gregory D. Lewis Renato D. Lopes Matthew W. Martinez Mathew S. Maurer Zi Michael Miao Michelle Michels Sumeet S. Mitter Jesus E. Pino Moreno Iacopo Olivotto Anjali T. Owens Steen H. Poulsen Florian Rader Ethan J. Rowin P. Christian Schulze Robert Sepp Nikhil Sikand Scott D. Solomon John A. Spertus Charles Teale Xiaoyan Zhao Punag H. Divanji Stephen B. Heitner Daniel L. Jacoby Stuart Kupfer Fady I. Malik Joel Salazar-Mendiguchía Amy Wohltman Shu Zhuo and Carolyn Y. Hothe ACACIA-HCM Investigators*",
-          "published": "2026-08-28T09:45:08+00:00",
-          "summary": "New England Journal of Medicine, Volume 395, Issue 24, Page 2412-2423, December 17, 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
         }
       ]
     },
@@ -298,34 +298,6 @@
           "license": "",
           "license_url": "",
           "words": 36
-        },
-        {
-          "id": "0277f83ee79e",
-          "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-21T12:46:52+00:00",
-          "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many connected to the immune system.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 43
-        },
-        {
-          "id": "1a485c7564cc",
-          "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-21T12:31:27+00:00",
-          "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
         },
         {
           "id": "8122341a9ad8",
@@ -363,6 +335,48 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "33a97e296fc9",
+          "title": "One in eight still on opioids months after surgery",
+          "url": "https://www.news-medical.net/news/20261223/One-in-eight-still-on-opioids-months-after-surgery.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T12:10:00+00:00",
+          "summary": "Thousands of patients in England are still being prescribed powerful opioid painkillers months after surgery, raising concerns about the risks of prolonged use, a study by University of Manchester researchers has revealed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "9d162bbb7c9f",
+          "title": "Leucine-based hydrogel offers new approach to repairing severe muscle injuries",
+          "url": "https://www.news-medical.net/news/20261222/Leucine-based-hydrogel-offers-new-approach-to-repairing-severe-muscle-injuries.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T03:11:00+00:00",
+          "summary": "Skeletal muscle injuries from trauma, burns, or surgery can exceed the tissue's regenerative capacity, often resulting in chronic disability.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "527bd39fd3b5",
+          "title": "New guidelines standardize pathological assessment of pancreatic cancer",
+          "url": "https://www.news-medical.net/news/20261222/New-guidelines-standardize-pathological-assessment-of-pancreatic-cancer.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T02:47:00+00:00",
+          "summary": "Pancreatic ductal adenocarcinoma (PDAC) and its variants account for about 90% of adult pancreatic tumors, and surgery remains the only potentially curative treatment.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
           "id": "651b28b435ad",
           "title": "Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation",
           "url": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
@@ -375,48 +389,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "81f9dd55450e",
-          "title": "UMSOM secures over $31 million for two fracture care trials",
-          "url": "https://www.news-medical.net/news/20261222/UMSOM-secures-over-2431-million-for-two-fracture-care-trials.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-22T06:26:08+00:00",
-          "summary": "The University of Maryland School of Medicine (UMSOM) has been approved for more than $31 million in funding from the Patient-Centered Outcomes Research Institute (PCORI) for two clinical studies aimed at improving outcomes for patients undergoing treatment for serious bone fractures.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
-        },
-        {
-          "id": "f51c28d3525b",
-          "title": "3D modeling and AI improve monitoring of rare brain tumors",
-          "url": "https://www.news-medical.net/news/20261222/3D-modeling-and-AI-improve-monitoring-of-rare-brain-tumors.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-22T05:29:45+00:00",
-          "summary": "NF2-related schwannomatosis (NF2) is a rare genetic disease that causes brain tumors. The tumors, called vestibular schwannomas, are benign, meaning they won't spread to other parts of the body. But they do increase in size, especially during adolescence.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "e981456daeca",
-          "title": "Custom 3D-printed guides advance surgery for recurrent kneecap dislocations",
-          "url": "https://www.news-medical.net/news/20261221/Custom-3D-printed-guides-advance-surgery-for-recurrent-kneecap-dislocations.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-22T04:48:00+00:00",
-          "summary": "For people with chronic kneecap dislocations, simple everyday movements can feel unpredictable and painful. When physical therapy fails to resolve knee instability, orthopedic surgeons will often permanently realign the joint.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
         },
         {
           "id": "2b56f9234a40",
@@ -482,6 +454,20 @@
           "words": 45
         },
         {
+          "id": "85eb6395f17b",
+          "title": "Scientists uncover how rare gene variants trigger Crohn's disease",
+          "url": "https://www.news-medical.net/news/20261223/Scientists-uncover-how-rare-gene-variants-trigger-Crohns-disease.aspx",
+          "source": "News-Medical – Gastroenterology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-12-23T11:03:11+00:00",
+          "summary": "​A rare form of Crohn's disease—one of the two main types of inflammatory bowel disease (IBD)—is caused by variants in a single gene, according to an international study published in Gastroenterology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
           "id": "07968be44817",
           "title": "Reply to Antonelli et al and to Maida et al",
           "url": "https://www.gastrojournal.org/article/S0016-5085(26)07901-1/fulltext?rss=yes",
@@ -524,20 +510,6 @@
           "words": 34
         },
         {
-          "id": "d89b9b58c3d7",
-          "title": "New digital destination connects clinicians to trusted IBD research",
-          "url": "https://www.news-medical.net/news/20261217/New-digital-destination-connects-clinicians-to-trusted-IBD-research.aspx",
-          "source": "News-Medical – Gastroenterology",
-          "section": "gastroenterology",
-          "author": "",
-          "published": "2026-12-17T07:27:18+00:00",
-          "summary": "As the science and treatment of inflammatory bowel disease (IBD) continue to evolve, healthcare professionals need efficient access to trusted research, news, clinical guidance, and education.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
-        },
-        {
           "id": "60ed44cef1d6",
           "title": "T cells engineered to carry a high-affinity HBV-specific T cell receptor: a potent weapon against advanced HBV-related HCC",
           "url": "http://gut.bmj.com/cgi/content/short/76/1/1?rss=1",
@@ -573,6 +545,90 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "29c6819e1e7a",
+          "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+          "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Paul Knoepfler",
+          "published": "2026-12-23T09:30:00+00:00",
+          "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "2b61190487bd",
+          "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+          "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Kenneth D. Mandl",
+          "published": "2026-12-23T09:30:00+00:00",
+          "summary": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "acf88ea6dbbd",
+          "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+          "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Bob Herman",
+          "published": "2026-12-23T09:30:00+00:00",
+          "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "8370df15580b",
+          "title": "What if Healthcare Didn’t Have to Wait for Frontier Models to Improve?",
+          "url": "https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Arundhati Parmar",
+          "published": "2026-12-23T02:10:26+00:00",
+          "summary": "A British company with offices in South San Francisco believes it has developed an AI platform that can improve accuracy and usability of LLMs as well as be cost-efficient for the healthcare industry to use.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "4bcc4b063022",
+          "title": "Therapeutic challenges of primary coenzyme Q10 deficiency",
+          "url": "https://www.nature.com/articles/s43856-026-02076-6",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "538eb520f9b8",
+          "title": "Conformal prediction as a framework for evaluating uncertainty in real world clinical AI",
+          "url": "https://www.nature.com/articles/s41746-026-03536-y",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
           "id": "01f5c3f8b608",
           "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
           "url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
@@ -599,90 +655,6 @@
           "license": "",
           "license_url": "",
           "words": 41
-        },
-        {
-          "id": "4a4795f023c1",
-          "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
-          "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Bob Herman",
-          "published": "2026-12-22T17:36:36+00:00",
-          "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "0144a8b7e60d",
-          "title": "STAT+: Money, access, power: The MEHA summit",
-          "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "John Wilkerson",
-          "published": "2026-12-22T16:14:29+00:00",
-          "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "47e427b104dc",
-          "title": "Ethic and legal management of high fidelity synthetic clinical data",
-          "url": "https://www.nature.com/articles/s41746-026-03614-1",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-22T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "67c051bd9a38",
-          "title": "AI-enhanced lossless compression of medical images using adaptive wavelet transforms and neural entropy coding",
-          "url": "https://www.nature.com/articles/s41598-026-83810-x",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-22T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "a6ce6c799899",
-          "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
-          "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
-          "source": "World Health Organization",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-10-10T07:49:45+00:00",
-          "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 40
-        },
-        {
-          "id": "7a2810effc06",
-          "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
-          "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
-          "source": "World Health Organization",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2020-10-06T16:42:38+00:00",
-          "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
         }
       ]
     },
@@ -691,6 +663,20 @@
       "title": "Thought-Provoking Lectures in Medical Science",
       "kicker": "The Lecture Hall",
       "articles": [
+        {
+          "id": "43b2f72bfa12",
+          "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+          "url": "http://go.ted.com/mayahiga",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-12-23T05:00:00+00:00",
+          "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
         {
           "id": "aed0fe5889be",
           "title": "My $60 million science experiment | Mark Rober (re-release)",
@@ -713,18 +699,88 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "e117cdd7a451",
-          "title": "CDC unveils plan to regain measles elimination status amid rising cases",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
-          "source": "NPR – Health",
+          "id": "b5c148aaa55c",
+          "title": "‘So many systemic failings’: vulnerable prison leavers need support, say bereaved London family",
+          "url": "https://www.theguardian.com/society/2026/dec/23/colleen-madden-vulnerable-prison-leavers-support-london",
+          "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Maria Godoy",
-          "published": "2026-12-22T23:17:45+00:00",
-          "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
+          "author": "Jessica Murray Social affairs correspondent",
+          "published": "2026-12-23T13:31:24+00:00",
+          "summary": "Case of Colleen Madden, a woman with complex needs who died in a hotel room, highlights exposure of ex-offenders to homelessness and early death Colleen Madden, a young woman in London, had been recalled to prison four times between September 2024 and January 2025 –…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 45
+        },
+        {
+          "id": "48fd17c1f85e",
+          "title": "Family donates 19ft Christmas tree to cathedral in memory of mum",
+          "url": "https://www.bbc.co.uk/news/articles/cwp99rpeee17o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-23T12:02:03+00:00",
+          "summary": "Helen Phillips, 38, from Ystradowen, died from breast cancer in September 2014.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "70297038444c",
+          "title": "Listen to the Latest ‘KFF Health News Minute’",
+          "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-23T10:01:06+00:00",
+          "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "7cd16b311f1c",
+          "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Rhitu Chatterjee",
+          "published": "2026-12-23T10:00:00+00:00",
+          "summary": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "2605401ca830",
+          "title": "Fit To Fly? ICE Doesn’t Always Check, Leading to Botched Deportations and Sicker Detainees",
+          "url": "https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Rae Ellen Bichell",
+          "published": "2026-12-23T10:00:00+00:00",
+          "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in transit.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "a280a6424577",
+          "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Will Stone",
+          "published": "2026-12-23T10:00:00+00:00",
+          "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
         },
         {
           "id": "44c2f26e7586",
@@ -733,96 +789,26 @@
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-22T22:47:21+00:00",
-          "summary": "Estimates suggest one in four pregnancies end in miscarriage - with some people not sharing their grief.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "07d588d6e45b",
-          "title": "DEA has to reschedule psychedelics after an FDA decision",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Will Stone",
-          "published": "2026-12-22T22:05:36+00:00",
-          "summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
-          "id": "4f08b6c43282",
-          "title": "'Significant number of gaps' in Christmas pharmacy rotas",
-          "url": "https://www.bbc.co.uk/news/articles/c6y443d2ln57o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-22T19:03:06+00:00",
-          "summary": "A large number of pharmacies across Northern Ireland are still left without cover for the Christmas period.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "7db9146b855e",
-          "title": "Rural healthcare provision must improve | Letters",
-          "url": "https://www.theguardian.com/society/2026/dec/22/rural-healthcare-provision-must-improve",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Guardian Staff",
-          "published": "2026-12-22T17:48:59+00:00",
-          "summary": "One reader shares her experience of living in the Yorkshire Dales and making long journeys with her terminally ill husband.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "bb71260762c8",
-          "title": "Is the UN still fit for purpose, and how do we fix it?",
-          "url": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Ramesh Thakur, Emeritus Professor of International Relations, Australian National University",
-          "published": "2026-12-22T16:15:43+00:00",
-          "summary": "The difficulty in finding a new UN chief underscores the problems facing whoever succeeds outgoing secretary-general António Guterres.",
+          "published": "2026-12-23T06:32:54+00:00",
+          "summary": "Kacey Lukins says her dream of having a baby this year was \"ripped away\" by her eighth miscarriage.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 18
         },
         {
-          "id": "905fdb0f1df1",
-          "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
-          "url": "https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/",
-          "source": "KFF Health News",
+          "id": "f5efca71abcf",
+          "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+          "url": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
+          "source": "The Conversation",
           "section": "related-articles",
-          "author": "Jackie Fortiér",
-          "published": "2026-12-22T10:00:00+00:00",
-          "summary": "Most of the money pays for a program that helps elderly and disabled people.",
+          "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University",
+          "published": "2026-12-23T02:19:34+00:00",
+          "summary": "Eastwood, who died at 96, could have been content with simply being a movie star. Instead, he made a lifelong contribution to cinema.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "5f87ff0ea5d7",
-          "title": "Watch: A Bowel Disease Often Kills Babies. This Toddler Survived.",
-          "url": "https://kffhealthnews.org/health-care-costs/watch-a-bowel-disease-often-kills-babies-this-toddler-survived/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "David Hilzenrath",
-          "published": "2026-12-22T10:00:00+00:00",
-          "summary": "Tripp survived the bowel disease necrotizing enterocolitis, or NEC, which is often deadly for infants, and is now a lively toddler.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
+          "words": 23
         }
       ]
     }
@@ -997,13 +983,6 @@
       "full_text": false
     },
     {
-      "name": "World Health Organization",
-      "site": "https://www.who.int",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
       "name": "eLife – Medicine",
       "site": "https://elifesciences.org",
       "license": "CC BY 4.0",
@@ -1020,6 +999,7 @@
     "BMC Surgery: feed contained no entries",
     "ScienceDaily – Digestive Disorders: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/digestive_disorders.xml",
     "Healthcare IT News: 403 Client Error: Forbidden for url: https://www.healthcareitnews.com/feed",
+    "World Health Organization: feed contained no entries",
     "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
