@@ -1,0 +1,1029 @@
+{
+  "edition": {
+    "name": "The Daily Differential",
+    "tagline": "Think deep. Diagnose wide.",
+    "date": "2026-12-24",
+    "date_long": "Thursday, 24 December 2026",
+    "timezone": "Asia/Kolkata",
+    "generated_at": "2026-12-24T04:49+05:30",
+    "is_sample": false
+  },
+  "dashboard": {
+    "total_articles": 46,
+    "reading_minutes": 8,
+    "source_count": 26,
+    "full_text_count": 2,
+    "per_section": {
+      "vertical-thinking": 10,
+      "medicine": 5,
+      "surgery": 5,
+      "gastroenterology": 8,
+      "medical-trends": 8,
+      "lectures": 2,
+      "related-articles": 8
+    },
+    "keywords": [
+      {
+        "term": "cancer",
+        "count": 8
+      },
+      {
+        "term": "risk",
+        "count": 6
+      },
+      {
+        "term": "study",
+        "count": 6
+      },
+      {
+        "term": "disease",
+        "count": 5
+      },
+      {
+        "term": "patients",
+        "count": 5
+      },
+      {
+        "term": "cell",
+        "count": 4
+      },
+      {
+        "term": "treatment",
+        "count": 4
+      },
+      {
+        "term": "help",
+        "count": 4
+      },
+      {
+        "term": "published online",
+        "count": 3
+      },
+      {
+        "term": "online december",
+        "count": 3
+      },
+      {
+        "term": "clinical trial",
+        "count": 3
+      },
+      {
+        "term": "global health",
+        "count": 2
+      }
+    ],
+    "markets": [
+      {
+        "label": "USD/EUR",
+        "group": "Currencies",
+        "display": "0.9365",
+        "change_pct": 0.11,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/GBP",
+        "group": "Currencies",
+        "display": "0.7836",
+        "change_pct": 0.19,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/INR",
+        "group": "Currencies",
+        "display": "92.85",
+        "change_pct": 0.05,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "USD/JPY",
+        "group": "Currencies",
+        "display": "161.76",
+        "change_pct": 0.05,
+        "source": "ECB via Frankfurter"
+      },
+      {
+        "label": "Bitcoin (USD)",
+        "group": "Crypto",
+        "display": "47,044.00",
+        "change_pct": -2.7,
+        "source": "CoinGecko"
+      },
+      {
+        "label": "Ethereum (USD)",
+        "group": "Crypto",
+        "display": "1,522.52",
+        "change_pct": -2.2,
+        "source": "CoinGecko"
+      }
+    ]
+  },
+  "word_of_the_day": {
+    "term": "Epigenetic clock",
+    "pos": "noun",
+    "domain": "Geroscience",
+    "definition": "A biomarker that estimates biological age from chemical (methylation) patterns on DNA rather than from years lived.",
+    "source": "The Daily Differential glossary"
+  },
+  "dictionary_word": {
+    "word": "Word of the day for December 23",
+    "definition": "edit · refresh · view Word of the day for December 23 comfy adj (informal) Synonym of comfortable. ← yesterday | About Word of the Day Nominate a word Leave feedback | tomorrow →",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261223000000/en",
+    "source": "Wiktionary",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "id": "vertical-thinking",
+      "title": "Vertical Thinking in Medical Science",
+      "kicker": "Depth Over Breadth",
+      "articles": [
+        {
+          "id": "e9875d5bb128",
+          "title": "New vaccine tested in mice may prevent stomach cancer",
+          "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Angus Chen",
+          "published": "2026-12-23T19:00:00+00:00",
+          "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "bfec1f379936",
+          "title": "Consultant paediatrician who previously took laughing gas on shift is suspended after sexually harassing colleagues at Christmas parties",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101806.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Elisabeth Mahase",
+          "published": "2026-12-23T14:51:12+00:00",
+          "summary": "A consultant paediatrician has been suspended for a year after sexually harassing female colleagues during Christmas parties and work events.1Jonathan Chahal was a consultant at Alder Hey Children’s Hospital Trust in Liverpool from October 2015 to December 2023, at which point he was sacked.Chahal previously…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "c3e10c69fa74",
+          "title": "Is AI about to repeat global health’s mistake: principles first, access never?",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101693.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Kent Buse",
+          "published": "2026-12-23T11:56:12+00:00",
+          "summary": "In November a mathematician at Anthropic, working with an unreleased AI model, announced a proof of the Riemann hypothesis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "b6c37a098b03",
+          "title": "Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
+          "url": "https://www.nature.com/articles/s41591-026-04865-x",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Yakeel T. Quiroz",
+          "published": "2026-12-21T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 21 December 2026; doi:10.1038/s41591-026-04865-x Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "ce4e31d5fdc3",
+          "title": "[Editorial] Science cannot be judged by volume or speed",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "The Lancet",
+          "published": "2026-12-19T00:00:00+00:00",
+          "summary": "A recent report from Elsevier (The Lancet's publisher) and Jisc found that annual global research output has grown eight-fold from approximately 500 000 publications in 1975 to 4 million in 2025, and is showing no signs of slowing down.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "d9413e47874c",
+          "title": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005314",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Karla Hemming",
+          "published": "2026-12-18T14:00:00+00:00",
+          "summary": "by Amanda J. Daley, Henrietta Graham, Yixin Wang, Sara N. Bleich, Susan A. Jebb, Christina Roberto, James Martin, Karla Hemming Background Interventions to reduce overconsumption of energy are a key strategy to decrease obesity rates.",
+          "full_html": "<p>by Amanda J. Daley, Henrietta Graham, Yixin Wang, Sara N. Bleich, Susan A. Jebb, Christina Roberto, James Martin, Karla Hemming</p>\nBackground <p>Interventions to reduce overconsumption of energy are a key strategy to decrease obesity rates. Nutrition labels in out-of-home settings may be one way to achieve this. Evidence indicates that the impact of nutrition labelling on kilocalories purchased is small, which may be because consumers find it difficult to understand the meaning of calorie information. Presenting calorie information in a more understandable way, specifically as a physical activity calorie equivalent (PACE), may have a greater impact on consumer choices. We assessed the effects of PACE labelling on consumers’ choice of hot beverages (e.g., cappuccino, hot chocolate, and americano) from vending machines compared to no labelling.</p> Methods and findings <p>A stepped-wedge cluster randomised trial was conducted where PACE labelling was placed on hot beverage vending machines in public buildings on a large university campus. Buildings (clusters of vending machines) were randomly allocated to one of eight cluster sequences over 34 weeks. The sequence dictated the duration for which building clusters displayed PACE labelling on the vending machines. The total intervention period lasted up to 24 weeks. The primary outcome was the average number of calories per hot beverage transaction and mixed effects linear regression with an identity link was used to estimate the mean difference. Pre-specified subgroup analyses tested the effects of type of building, number of vending machines in a cluster, and average baseline mocha transactions per cluster (most calorific hot beverage) on the primary outcome. Trial registration: ClinicalTrials.gov Identifier: NCT06072300. Based on 377,589 transactions from 39 vending machines in 25 buildings, PACE labelling did not significantly reduce average calories per hot beverage transaction (−1.02, 95% CI: −3.75 to 1.72, <i>P</i> = 0.467), total number of transactions (IRR: 1.00, 95% CI: −0.87 to 1.15, <i>P</i> = 0.988) or total number of high calorie transactions (IRR: 0.99, 95% CI: 0.86 to 1.15, <i>P</i> = 0.925). Subgroup analyses showed no evidence of an interaction by number of vending machines in a cluster (<i>P</i>-value for interaction test <i>p</i> = 0.503), or average baseline mocha transactions per cluster (<i>P</i> = 0.235), but indicated effects might vary by building type (<i>P</i> &lt; 0.001). The study took place on a university campus which may limit the generalisability of the results.</p> Conclusions <p>In the primary analysis, there was no evidence that PACE labelling significantly reduced average number of calories per hot beverage transaction from vending machines.</p>",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 409
+        },
+        {
+          "id": "3474e3ee5499",
+          "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Xiuning Le Lin Wu Gennaro Daniele Tsung-Ying Yang Shun Lu Herbert Loong Yuki Shinno Lin Li Silvia Novello Yong Fang Xiaorong Dong Gerrina Ruiter Jun Zhao Nicolas Girard Liyun Miao Seigo Katakura Kazumi Nishino Ingel Demedts Pasi A. Jänne Koichi Goto Hye Ryun Kim Boon Cher Goh Daniel S.W. Tan Rui Li Andreas Schlicker Vadim Bernard-Gauthier Paolo Grassi Tae Min Kim and Arsela Prelajthe SOHO-01 Investigators*",
+          "published": "2026-12-16T10:00:01+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 24, Page 2424-2435, December 17, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "c40f09ffaf53",
+          "title": "A surviving beta cell subpopulation enriched in patients with T1D",
+          "url": "https://elifesciences.org/articles/112006",
+          "source": "eLife – Medicine",
+          "section": "vertical-thinking",
+          "author": "kevan.herold@yale.edu (Zuzuna Tobiasova)",
+          "published": "2026-12-16T00:00:00+00:00",
+          "summary": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset.",
+          "full_html": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset. Studying these surviving cells is challenging, and thus how they escape immune killing remains poorly understood. Here, we applied a gene regulatory network inference-based clustering approach on existing islet scRNAseq data from cadaveric donors with T1D, autoantibody-positive donors at risk for T1D, and non-diabetic donors to analyze beta cells from patients with established T1D. This approach identified a novel beta cell subtype enriched in T1D donors defined by the activity of several transcription factors which have well-characterized roles in beta cell survival, most notably IRF1. We found increased expression of immunomodulatory genes (e.g. <i>SOCS1/3</i>, <i>HLA-E</i>) as well as decreased expression of autoantigens and secretory genes, suggesting loss of cellular identity. We identified inflammatory cytokines as a driver of this phenotype by reanalyzing public data from primary human beta cells stimulated with inflammatory cytokines in vitro. We find a similar transcriptional program active in a subset of alpha cells, consistent with cell-extrinsic inflammatory cytokine signaling in vivo. We additionally use immunofluorescence to validate these findings. Overall, this study defines the features of surviving beta cells in patients with T1D, revealing several genes and pathways active in these cells as potential targets for T1D prevention and reversal.",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 228
+        },
+        {
+          "id": "b65654ba2d88",
+          "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+          "url": "https://www.nature.com/articles/s41591-026-04802-y",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Stephan Grupp",
+          "published": "2026-12-15T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "1e46b62ffdbb",
+          "title": "[Comment] OX40–OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01711-3/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Maddalena Napolitano, Cataldo Patruno",
+          "published": "2026-11-30T23:30:02+00:00",
+          "summary": "The OX40–OX40 ligand (OX40L) pathway has attracted interest in atopic dermatitis because this costimulatory axis regulates T-cell activation, survival, and memory formation.1,2 The pathway promotes persistence of activated and memory T-cell populations and sustains T-cell-mediated inflammation across multiple immune pathways.3 In principle, modulating these responses…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "title": "Medicine & Therapeutics",
+      "kicker": "The Clinic",
+      "articles": [
+        {
+          "id": "75231b8e244b",
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-23T17:09:57+00:00",
+          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "6b8c7b187033",
+          "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-23T11:51:31+00:00",
+          "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "4a59b7f8ac1f",
+          "title": "Eating less sugar early in life may protect your mental health for decades",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-22T18:58:35+00:00",
+          "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "8122341a9ad8",
+          "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-12-18T22:34:36+00:00",
+          "summary": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "3aba32cb3f1c",
+          "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+          "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+          "source": "FDA – Press Announcements",
+          "section": "medicine",
+          "author": "FDA",
+          "published": "2026-12-18T16:47:26+00:00",
+          "summary": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
+          "full_html": null,
+          "license": "US Government work (public domain)",
+          "license_url": "",
+          "words": 40
+        }
+      ]
+    },
+    {
+      "id": "surgery",
+      "title": "Surgery & Operative Innovation",
+      "kicker": "The Theatre",
+      "articles": [
+        {
+          "id": "86928b7dc8fb",
+          "title": "Childhood appendectomy linked to higher risk for subsequent inflammatory bowel disease",
+          "url": "https://medicalxpress.com/news/2026-12-childhood-appendectomy-linked-higher-subsequent.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T22:00:04+00:00",
+          "summary": "Childhood appendectomy is associated with a higher subsequent hazard of inflammatory bowel disease (IBD), according to a study published in JAMA Pediatrics.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "d29d2ff8b308",
+          "title": "Researchers identify immune patterns that signal high-risk oral precancers",
+          "url": "https://www.news-medical.net/news/20261223/Researchers-identify-immune-patterns-that-signal-high-risk-oral-precancers.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T19:02:58+00:00",
+          "summary": "As cancer screens have become more effective, they are finding more tissue in precancerous stages, leaving patients with a difficult choice: wait and risk that cancer will develop, or have surgery that could cause lasting harm.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
+          "id": "33a97e296fc9",
+          "title": "One in eight still on opioids months after surgery",
+          "url": "https://www.news-medical.net/news/20261223/One-in-eight-still-on-opioids-months-after-surgery.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T12:10:00+00:00",
+          "summary": "Thousands of patients in England are still being prescribed powerful opioid painkillers months after surgery, raising concerns about the risks of prolonged use, a study by University of Manchester researchers has revealed.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
+          "id": "9d162bbb7c9f",
+          "title": "Leucine-based hydrogel offers new approach to repairing severe muscle injuries",
+          "url": "https://www.news-medical.net/news/20261222/Leucine-based-hydrogel-offers-new-approach-to-repairing-severe-muscle-injuries.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T03:11:00+00:00",
+          "summary": "Skeletal muscle injuries from trauma, burns, or surgery can exceed the tissue's regenerative capacity, often resulting in chronic disability.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "651b28b435ad",
+          "title": "Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation",
+          "url": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
+          "source": "Medical Xpress – Surgery (Breaking)",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-22T19:40:03+00:00",
+          "summary": "The demand for donor organs is high; around 1 in 5 patients dies while waiting for a liver transplant.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        }
+      ]
+    },
+    {
+      "id": "gastroenterology",
+      "title": "Gastroenterology & Hepatology",
+      "kicker": "The Gut Instinct",
+      "articles": [
+        {
+          "id": "36a24fb4e85c",
+          "title": "[Editorial] Acute-on-chronic liver failure: together at last",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00331-6/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "The Lancet Gastroenterology & Hepatology",
+          "published": "2027-01-01T00:00:00+00:00",
+          "summary": "October 2026 saw the arrival of the first unified definition of acute-on-chronic liver failure (ACLF).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "c65d6a393eae",
+          "title": "[Comment] Anal cancer in minority sexual and gender groups: health inequity and path towards prevention",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00305-5/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Ashish A Deshmukh, Elinor Laffargue, Haluk Damgacioglu, Joel M Palefsky, Keith Sigel",
+          "published": "2027-01-01T00:00:00+00:00",
+          "summary": "Squamous cell carcinoma of the anus represents the majority of anal cancers and is attributable to human papillomavirus (HPV) infection.1 It develops through a well defined sequence: persistent HPV infection, high-grade squamous intraepithelial lesions (anal precancer), and invasive anal cancer.1 This makes anal cancer amenable…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "85eb6395f17b",
+          "title": "Scientists uncover how rare gene variants trigger Crohn's disease",
+          "url": "https://www.news-medical.net/news/20261223/Scientists-uncover-how-rare-gene-variants-trigger-Crohns-disease.aspx",
+          "source": "News-Medical – Gastroenterology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-12-23T11:03:11+00:00",
+          "summary": "​A rare form of Crohn's disease—one of the two main types of inflammatory bowel disease (IBD)—is caused by variants in a single gene, according to an international study published in Gastroenterology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "0d8e2ac6880e",
+          "title": "Impact of Organized Colorectal Cancer Screening on Cancer Incidence and Mortality Disparities by Sex and Race/Ethnicity",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07893-5/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Douglas A. Corley, Chun R. Chao, Christopher D. Jensen, Theodore R. Levin, Jeffrey K. Lee, Wei K. Zhao, Natalia Udaltsova, Heather K. Jones, Nirupa R. Ghai, Richard Contreras, Kimberly L. Cannavale, Iris Lansdorp-Vogelaar, Kevin Selby, Mira L. Katz, Aldenise P. Ewing, Charles P. Quesenberry, Chyke A. Doubeni",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "Limited evidence exists regarding the sustainability and differential long-term benefits of screening on colorectal cancer incidence and mortality for men vs. women and by racial/ethnic groups and socioeconomic status.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "07968be44817",
+          "title": "Reply to Antonelli et al and to Maida et al",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07901-1/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Jason A. Dominitz, Andrew J. Gawron, Tonya Kaltenbach",
+          "published": "2026-12-22T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "fc9c4125a652",
+          "title": "From fundamental knowledge to clinical research: intertwined steps forward in the gut microbiome",
+          "url": "https://www.nature.com/articles/s41575-026-01301-w",
+          "source": "Nature Reviews Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Gianluca Ianiro",
+          "published": "2026-12-21T00:00:00+00:00",
+          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 21 December 2026; doi:10.1038/s41575-026-01301-w Some of the key microbiome research in 2026 spanned the evolutionary history of our microbial community, mechanisms of antitumour immunity, and clinical interventions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "60ed44cef1d6",
+          "title": "T cells engineered to carry a high-affinity HBV-specific T cell receptor: a potent weapon against advanced HBV-related HCC",
+          "url": "http://gut.bmj.com/cgi/content/short/76/1/1?rss=1",
+          "source": "Gut (BMJ)",
+          "section": "gastroenterology",
+          "author": "Thimme, R., Neumann-Haefelin, C.",
+          "published": "2026-12-08T07:45:52+00:00",
+          "summary": "Hepatocellular carcinoma (HCC) is the sixth most common cancer and the third most common cause of cancer-related death worldwide, and the incidence is predicted to further increase substantially within the next 20 years in all regions of the world.1 HCC surveillance in individuals at risk…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "b3253ce5505c",
+          "title": "FODMAPs and functional dyspepsia: emerging evidence but unanswered questions",
+          "url": "http://gut.bmj.com/cgi/content/short/76/1/3?rss=1",
+          "source": "Gut (BMJ)",
+          "section": "gastroenterology",
+          "author": "Black, C., Staudacher, H.",
+          "published": "2026-12-08T07:45:52+00:00",
+          "summary": "Functional dyspepsia (FD) is a common disorder of gut-brain interaction (DGBI) characterised by symptoms of epigastric pain or burning, referred to as epigastric pain syndrome, and bothersome postprandial fullness or early satiation, referred to as postprandial distress syndrome (PDS).1 Colloquially, of course, such symptoms are…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        }
+      ]
+    },
+    {
+      "id": "medical-trends",
+      "title": "Emerging Medical Trends & New Vocabulary",
+      "kicker": "Frontiers & Phrases",
+      "articles": [
+        {
+          "id": "c5c6e4ff164e",
+          "title": "Robotic Procedures On the Rise, But OR Infrastructure Still Lags",
+          "url": "https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Jenna Congdon",
+          "published": "2026-12-23T21:50:04+00:00",
+          "summary": "Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "8ffb746956fc",
+          "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+          "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "O. Rose Broderick",
+          "published": "2026-12-23T19:00:00+00:00",
+          "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "30bafee80bde",
+          "title": "Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support",
+          "url": "https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Marissa Plescia",
+          "published": "2026-12-23T18:45:53+00:00",
+          "summary": "Calm Health and Birches Health are launching a program in 2027 to help people recognize and overcome gambling addiction.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "719e36b44158",
+          "title": "MediciNova’s Molecule Fails to Beat Placebo in Late-Stage Test in ALS",
+          "url": "https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Frank Vinluan",
+          "published": "2026-12-23T17:51:59+00:00",
+          "summary": "MediciNova said the numerical changes reported for its oral small molecule, MN-166, were not enough to be statistically significant in the pivotal ALS clinical trial. The study drug is an old anti-inflammatory medication that MediciNova is trying to repurpose for neurological applications.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "f7c09f71a13a",
+          "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
+          "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Ed Silverman",
+          "published": "2026-12-23T15:28:21+00:00",
+          "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
+          "id": "4bcc4b063022",
+          "title": "Therapeutic challenges of primary coenzyme Q10 deficiency",
+          "url": "https://www.nature.com/articles/s43856-026-02076-6",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "538eb520f9b8",
+          "title": "Conformal prediction as a framework for evaluating uncertainty in real world clinical AI",
+          "url": "https://www.nature.com/articles/s41746-026-03536-y",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "255e6aad9267",
+          "title": "Association of multimorbidity phenotypes with rehabilitation outcomes in patients with chronic spine pain",
+          "url": "https://www.nature.com/articles/s41598-026-78949-6",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        }
+      ]
+    },
+    {
+      "id": "lectures",
+      "title": "Thought-Provoking Lectures in Medical Science",
+      "kicker": "The Lecture Hall",
+      "articles": [
+        {
+          "id": "43b2f72bfa12",
+          "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+          "url": "http://go.ted.com/mayahiga",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-12-23T05:00:00+00:00",
+          "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "aed0fe5889be",
+          "title": "My $60 million science experiment | Mark Rober (re-release)",
+          "url": "http://go.ted.com/markrober",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-12-22T16:00:00+00:00",
+          "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        }
+      ]
+    },
+    {
+      "id": "related-articles",
+      "title": "Related Articles",
+      "kicker": "Further Reading",
+      "articles": [
+        {
+          "id": "0a34c8392f85",
+          "title": "I struggle to eat since having cancer - Christmas is daunting",
+          "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-23T23:00:04+00:00",
+          "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "1cd44f4be2bc",
+          "title": "The doctor taking on India's healthcare giants to save children",
+          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-23T22:54:43+00:00",
+          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "dd3c7ef654cd",
+          "title": "This Christmas, eat, drink and be merry – in moderation | Letter",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/23/this-christmas-eat-drink-and-be-merry-in-moderation",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Guardian Staff",
+          "published": "2026-12-23T18:11:40+00:00",
+          "summary": "John Putt on the absurdities of consumption in the modern world An absolute highlight of becoming a subscriber again is the letters page.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "567e44c5a7f5",
+          "title": "Why we can’t get enough of dystopian stories",
+          "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation",
+          "published": "2026-12-23T16:05:31+00:00",
+          "summary": "Today on The Conversation Weekly, we ask why we’re so drawn to fictional dystopias when the real world already feels increasingly bleak.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "92442ae184bf",
+          "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
+          "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Sarah Jane Tribble",
+          "published": "2026-12-23T15:53:30+00:00",
+          "summary": "Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "a268e81b27a6",
+          "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Selena Simmons-Duffin",
+          "published": "2026-12-23T11:41:34+00:00",
+          "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "70297038444c",
+          "title": "Listen to the Latest ‘KFF Health News Minute’",
+          "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-23T10:01:06+00:00",
+          "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "a280a6424577",
+          "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Will Stone",
+          "published": "2026-12-23T10:00:00+00:00",
+          "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC News – Health",
+      "site": "https://feeds.bbci.co.uk",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "FDA – Press Announcements",
+      "site": "https://www.fda.gov",
+      "license": "US Government work (public domain)",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Gastroenterology (AGA)",
+      "site": "https://www.gastrojournal.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Gut (BMJ)",
+      "site": "https://gut.bmj.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "KFF Health News",
+      "site": "https://kffhealthnews.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "MedCity News",
+      "site": "https://medcitynews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery (Breaking)",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "NEJM",
+      "site": "https://www.nejm.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "NPR – Health",
+      "site": "https://feeds.npr.org",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Medicine",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Reviews Gastroenterology & Hepatology",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature – Medical Research",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "News-Medical – Gastroenterology",
+      "site": "https://www.news-medical.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "News-Medical – Surgery",
+      "site": "https://www.news-medical.net",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "PLOS Medicine",
+      "site": "https://journals.plos.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
+    },
+    {
+      "name": "STAT",
+      "site": "https://www.statnews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "STAT – Research",
+      "site": "https://www.statnews.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "ScienceDaily – Health & Medicine",
+      "site": "https://www.sciencedaily.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "TED Talks (health & science)",
+      "site": "https://www.ted.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The BMJ",
+      "site": "https://www.bmj.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Conversation",
+      "site": "https://theconversation.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Guardian – Health",
+      "site": "https://www.theguardian.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Lancet",
+      "site": "https://www.thelancet.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "The Lancet Gastroenterology & Hepatology",
+      "site": "https://www.thelancet.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "eLife – Medicine",
+      "site": "https://elifesciences.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
+    }
+  ],
+  "errors": [
+    "NIH – News Releases: 403 Client Error: Forbidden for url: https://www.nih.gov/news-events/news-releases/rss.xml",
+    "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
+    "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
+    "ScienceDaily – Surgery: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/surgery.xml",
+    "Fierce Biotech – Medtech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/medtech/rss/xml",
+    "BMC Surgery: feed contained no entries",
+    "ScienceDaily – Digestive Disorders: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/digestive_disorders.xml",
+    "Healthcare IT News: 403 Client Error: Forbidden for url: https://www.healthcareitnews.com/feed",
+    "World Health Organization: feed contained no entries",
+    "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
+    "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
+    "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+  ]
+}

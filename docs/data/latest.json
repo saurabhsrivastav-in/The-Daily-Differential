@@ -2,21 +2,21 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-23",
-    "date_long": "Wednesday, 23 December 2026",
+    "date": "2026-12-24",
+    "date_long": "Thursday, 24 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-23T19:36+05:30",
+    "generated_at": "2026-12-24T04:49+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 45,
+    "total_articles": 46,
     "reading_minutes": 8,
-    "source_count": 25,
+    "source_count": 26,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 3,
-      "surgery": 6,
+      "medicine": 5,
+      "surgery": 5,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 2,
@@ -24,15 +24,15 @@
     },
     "keywords": [
       {
-        "term": "health",
+        "term": "cancer",
         "count": 8
       },
       {
-        "term": "cancer",
+        "term": "risk",
         "count": 6
       },
       {
-        "term": "patients",
+        "term": "study",
         "count": 6
       },
       {
@@ -40,7 +40,7 @@
         "count": 5
       },
       {
-        "term": "surgery",
+        "term": "patients",
         "count": 5
       },
       {
@@ -48,11 +48,11 @@
         "count": 4
       },
       {
-        "term": "help",
+        "term": "treatment",
         "count": 4
       },
       {
-        "term": "study",
+        "term": "help",
         "count": 4
       },
       {
@@ -64,11 +64,11 @@
         "count": 3
       },
       {
-        "term": "nature medicine",
-        "count": 2
+        "term": "clinical trial",
+        "count": 3
       },
       {
-        "term": "medicine published",
+        "term": "global health",
         "count": 2
       }
     ],
@@ -76,52 +76,52 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9355",
-        "change_pct": 0.16,
+        "display": "0.9365",
+        "change_pct": 0.11,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7821",
-        "change_pct": -0.0,
+        "display": "0.7836",
+        "change_pct": 0.19,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.80",
-        "change_pct": 0.45,
+        "display": "92.85",
+        "change_pct": 0.05,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.68",
-        "change_pct": 0.04,
+        "display": "161.76",
+        "change_pct": 0.05,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "46,888.00",
-        "change_pct": 3.48,
+        "display": "47,044.00",
+        "change_pct": -2.7,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,508.36",
-        "change_pct": 2.37,
+        "display": "1,522.52",
+        "change_pct": -2.2,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Senolytic",
+    "term": "Epigenetic clock",
     "pos": "noun",
     "domain": "Geroscience",
-    "definition": "A compound that selectively clears senescent ('zombie') cells, investigated as a way to delay age-related disease.",
+    "definition": "A biomarker that estimates biological age from chemical (methylation) patterns on DNA rather than from years lived.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -139,6 +139,34 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
+          "id": "e9875d5bb128",
+          "title": "New vaccine tested in mice may prevent stomach cancer",
+          "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Angus Chen",
+          "published": "2026-12-23T19:00:00+00:00",
+          "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "bfec1f379936",
+          "title": "Consultant paediatrician who previously took laughing gas on shift is suspended after sexually harassing colleagues at Christmas parties",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101806.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Elisabeth Mahase",
+          "published": "2026-12-23T14:51:12+00:00",
+          "summary": "A consultant paediatrician has been suspended for a year after sexually harassing female colleagues during Christmas parties and work events.1Jonathan Chahal was a consultant at Alder Hey Children’s Hospital Trust in Liverpool from October 2015 to December 2023, at which point he was sacked.Chahal previously…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
           "id": "c3e10c69fa74",
           "title": "Is AI about to repeat global health’s mistake: principles first, access never?",
           "url": "http://www.bmj.com/content/395/bmj-2026-101693.short?rss=1",
@@ -151,34 +179,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "3959b59e6ecc",
-          "title": "Cannabis use and risk of falls",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101719.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Killian Welch",
-          "published": "2026-12-23T10:16:29+00:00",
-          "summary": "Cannabis has had quite a decade.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 6
-        },
-        {
-          "id": "27ac887e9392",
-          "title": "3 numbers to watch in the struggle against chronic disease",
-          "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Isabella Cueto and Elizabeth Cooney",
-          "published": "2026-12-23T09:30:00+00:00",
-          "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "b6c37a098b03",
@@ -286,18 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "5b236d599932",
-          "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+          "id": "75231b8e244b",
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-22T15:37:12+00:00",
-          "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+          "published": "2026-12-23T17:09:57+00:00",
+          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 36
+          "words": 39
+        },
+        {
+          "id": "6b8c7b187033",
+          "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-23T11:51:31+00:00",
+          "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "4a59b7f8ac1f",
+          "title": "Eating less sugar early in life may protect your mental health for decades",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-22T18:58:35+00:00",
+          "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
         },
         {
           "id": "8122341a9ad8",
@@ -335,6 +363,34 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "86928b7dc8fb",
+          "title": "Childhood appendectomy linked to higher risk for subsequent inflammatory bowel disease",
+          "url": "https://medicalxpress.com/news/2026-12-childhood-appendectomy-linked-higher-subsequent.html",
+          "source": "Medical Xpress – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T22:00:04+00:00",
+          "summary": "Childhood appendectomy is associated with a higher subsequent hazard of inflammatory bowel disease (IBD), according to a study published in JAMA Pediatrics.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "d29d2ff8b308",
+          "title": "Researchers identify immune patterns that signal high-risk oral precancers",
+          "url": "https://www.news-medical.net/news/20261223/Researchers-identify-immune-patterns-that-signal-high-risk-oral-precancers.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-23T19:02:58+00:00",
+          "summary": "As cancer screens have become more effective, they are finding more tissue in precancerous stages, leaving patients with a difficult choice: wait and risk that cancer will develop, or have surgery that could cause lasting harm.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 36
+        },
+        {
           "id": "33a97e296fc9",
           "title": "One in eight still on opioids months after surgery",
           "url": "https://www.news-medical.net/news/20261223/One-in-eight-still-on-opioids-months-after-surgery.aspx",
@@ -363,24 +419,10 @@
           "words": 19
         },
         {
-          "id": "527bd39fd3b5",
-          "title": "New guidelines standardize pathological assessment of pancreatic cancer",
-          "url": "https://www.news-medical.net/news/20261222/New-guidelines-standardize-pathological-assessment-of-pancreatic-cancer.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-23T02:47:00+00:00",
-          "summary": "Pancreatic ductal adenocarcinoma (PDAC) and its variants account for about 90% of adult pancreatic tumors, and surgery remains the only potentially curative treatment.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
-        },
-        {
           "id": "651b28b435ad",
           "title": "Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation",
           "url": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
-          "source": "Medical Xpress – Surgery",
+          "source": "Medical Xpress – Surgery (Breaking)",
           "section": "surgery",
           "author": "",
           "published": "2026-12-22T19:40:03+00:00",
@@ -389,34 +431,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "2b56f9234a40",
-          "title": "Weight-loss drugs trim costs and racial gaps, while surgery lasts longer",
-          "url": "https://medicalxpress.com/news/2026-12-weight-loss-drugs-trim-racial.html",
-          "source": "Medical Xpress – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-21T22:40:06+00:00",
-          "summary": "For older adults with obesity, weight-loss surgery appears to pack more value and add more healthy years of life than GLP-1 drugs, but the medication holds the advantage when it comes to narrowing racial gaps in health outcomes, a University of Michigan–led study finds.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 44
-        },
-        {
-          "id": "b34619abe34e",
-          "title": "Social and behavioral factors affect surgery recovery in veterans",
-          "url": "https://medicalxpress.com/news/2026-12-social-behavioral-factors-affect-surgery.html",
-          "source": "Medical Xpress – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-21T15:20:01+00:00",
-          "summary": "In a new study published in the Annals of Surgery, Yale School of Medicine researchers looked at U.S. veterans who underwent gastrointestinal surgery to see if social or behavioral factors had an impact on their post-surgery recovery.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -468,26 +482,26 @@
           "words": 31
         },
         {
+          "id": "0d8e2ac6880e",
+          "title": "Impact of Organized Colorectal Cancer Screening on Cancer Incidence and Mortality Disparities by Sex and Race/Ethnicity",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07893-5/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Douglas A. Corley, Chun R. Chao, Christopher D. Jensen, Theodore R. Levin, Jeffrey K. Lee, Wei K. Zhao, Natalia Udaltsova, Heather K. Jones, Nirupa R. Ghai, Richard Contreras, Kimberly L. Cannavale, Iris Lansdorp-Vogelaar, Kevin Selby, Mira L. Katz, Aldenise P. Ewing, Charles P. Quesenberry, Chyke A. Doubeni",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "Limited evidence exists regarding the sustainability and differential long-term benefits of screening on colorectal cancer incidence and mortality for men vs. women and by racial/ethnic groups and socioeconomic status.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
           "id": "07968be44817",
           "title": "Reply to Antonelli et al and to Maida et al",
           "url": "https://www.gastrojournal.org/article/S0016-5085(26)07901-1/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
           "author": "Jason A. Dominitz, Andrew J. Gawron, Tonya Kaltenbach",
-          "published": "2026-12-22T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "daa3cd091270",
-          "title": "Does Computer-Aided Detection Change the Meaning of Adenoma Detection Rate?",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07899-6/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Marcello Maida, Louis H.S. Lau, Giulio Calabrese",
           "published": "2026-12-22T00:00:00+00:00",
           "summary": "",
           "full_html": null,
@@ -545,60 +559,74 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "29c6819e1e7a",
-          "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
-          "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
-          "source": "STAT",
+          "id": "c5c6e4ff164e",
+          "title": "Robotic Procedures On the Rise, But OR Infrastructure Still Lags",
+          "url": "https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/",
+          "source": "MedCity News",
           "section": "medical-trends",
-          "author": "Paul Knoepfler",
-          "published": "2026-12-23T09:30:00+00:00",
-          "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+          "author": "Jenna Congdon",
+          "published": "2026-12-23T21:50:04+00:00",
+          "summary": "Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 21
+          "words": 34
         },
         {
-          "id": "2b61190487bd",
-          "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
-          "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+          "id": "8ffb746956fc",
+          "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+          "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Kenneth D. Mandl",
-          "published": "2026-12-23T09:30:00+00:00",
-          "summary": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
+          "author": "O. Rose Broderick",
+          "published": "2026-12-23T19:00:00+00:00",
+          "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "30bafee80bde",
+          "title": "Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support",
+          "url": "https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Marissa Plescia",
+          "published": "2026-12-23T18:45:53+00:00",
+          "summary": "Calm Health and Birches Health are launching a program in 2027 to help people recognize and overcome gambling addiction.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 19
         },
         {
-          "id": "acf88ea6dbbd",
-          "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
-          "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Bob Herman",
-          "published": "2026-12-23T09:30:00+00:00",
-          "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "8370df15580b",
-          "title": "What if Healthcare Didn’t Have to Wait for Frontier Models to Improve?",
-          "url": "https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/",
+          "id": "719e36b44158",
+          "title": "MediciNova’s Molecule Fails to Beat Placebo in Late-Stage Test in ALS",
+          "url": "https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/",
           "source": "MedCity News",
           "section": "medical-trends",
-          "author": "Arundhati Parmar",
-          "published": "2026-12-23T02:10:26+00:00",
-          "summary": "A British company with offices in South San Francisco believes it has developed an AI platform that can improve accuracy and usability of LLMs as well as be cost-efficient for the healthcare industry to use.",
+          "author": "Frank Vinluan",
+          "published": "2026-12-23T17:51:59+00:00",
+          "summary": "MediciNova said the numerical changes reported for its oral small molecule, MN-166, were not enough to be statistically significant in the pivotal ALS clinical trial. The study drug is an old anti-inflammatory medication that MediciNova is trying to repurpose for neurological applications.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 35
+          "words": 42
+        },
+        {
+          "id": "f7c09f71a13a",
+          "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
+          "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Ed Silverman",
+          "published": "2026-12-23T15:28:21+00:00",
+          "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
         },
         {
           "id": "4bcc4b063022",
@@ -629,32 +657,18 @@
           "words": 0
         },
         {
-          "id": "01f5c3f8b608",
-          "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
-          "url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
-          "source": "MedCity News",
+          "id": "255e6aad9267",
+          "title": "Association of multimorbidity phenotypes with rehabilitation outcomes in patients with chronic spine pain",
+          "url": "https://www.nature.com/articles/s41598-026-78949-6",
+          "source": "Nature – Medical Research",
           "section": "medical-trends",
-          "author": "Marissa Plescia",
-          "published": "2026-12-22T23:19:22+00:00",
-          "summary": "Arul Health’s pre-seed round was led by Redesign Health, with support from Techstars, Northwestern Medicine, the American Cancer Society and several angel investors.",
+          "author": "",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
-        },
-        {
-          "id": "bb7da169c8a2",
-          "title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work",
-          "url": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Jenna Congdon",
-          "published": "2026-12-22T22:45:19+00:00",
-          "summary": "Patients expect faster answers and more convenience than ever before, and smaller practices often struggle to keep up. This month, EverHealth announced the launch of FrontOffice+, an EHR integrated AI tool to help small practices juggle phone calls, messages, and more.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 41
+          "words": 0
         }
       ]
     },
@@ -699,32 +713,88 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "b5c148aaa55c",
-          "title": "‘So many systemic failings’: vulnerable prison leavers need support, say bereaved London family",
-          "url": "https://www.theguardian.com/society/2026/dec/23/colleen-madden-vulnerable-prison-leavers-support-london",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Jessica Murray Social affairs correspondent",
-          "published": "2026-12-23T13:31:24+00:00",
-          "summary": "Case of Colleen Madden, a woman with complex needs who died in a hotel room, highlights exposure of ex-offenders to homelessness and early death Colleen Madden, a young woman in London, had been recalled to prison four times between September 2024 and January 2025 –…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "48fd17c1f85e",
-          "title": "Family donates 19ft Christmas tree to cathedral in memory of mum",
-          "url": "https://www.bbc.co.uk/news/articles/cwp99rpeee17o?at_medium=RSS&at_campaign=rss",
+          "id": "0a34c8392f85",
+          "title": "I struggle to eat since having cancer - Christmas is daunting",
+          "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-23T12:02:03+00:00",
-          "summary": "Helen Phillips, 38, from Ystradowen, died from breast cancer in September 2014.",
+          "published": "2026-12-23T23:00:04+00:00",
+          "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 12
+          "words": 14
+        },
+        {
+          "id": "1cd44f4be2bc",
+          "title": "The doctor taking on India's healthcare giants to save children",
+          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-23T22:54:43+00:00",
+          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
+        },
+        {
+          "id": "dd3c7ef654cd",
+          "title": "This Christmas, eat, drink and be merry – in moderation | Letter",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/23/this-christmas-eat-drink-and-be-merry-in-moderation",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Guardian Staff",
+          "published": "2026-12-23T18:11:40+00:00",
+          "summary": "John Putt on the absurdities of consumption in the modern world An absolute highlight of becoming a subscriber again is the letters page.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
+        },
+        {
+          "id": "567e44c5a7f5",
+          "title": "Why we can’t get enough of dystopian stories",
+          "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+          "source": "The Conversation",
+          "section": "related-articles",
+          "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation",
+          "published": "2026-12-23T16:05:31+00:00",
+          "summary": "Today on The Conversation Weekly, we ask why we’re so drawn to fictional dystopias when the real world already feels increasingly bleak.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 22
+        },
+        {
+          "id": "92442ae184bf",
+          "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
+          "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Sarah Jane Tribble",
+          "published": "2026-12-23T15:53:30+00:00",
+          "summary": "Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
+          "id": "a268e81b27a6",
+          "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Selena Simmons-Duffin",
+          "published": "2026-12-23T11:41:34+00:00",
+          "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
         },
         {
           "id": "70297038444c",
@@ -741,36 +811,8 @@
           "words": 20
         },
         {
-          "id": "7cd16b311f1c",
-          "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Rhitu Chatterjee",
-          "published": "2026-12-23T10:00:00+00:00",
-          "summary": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "2605401ca830",
-          "title": "Fit To Fly? ICE Doesn’t Always Check, Leading to Botched Deportations and Sicker Detainees",
-          "url": "https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "Rae Ellen Bichell",
-          "published": "2026-12-23T10:00:00+00:00",
-          "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in transit.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
           "id": "a280a6424577",
-          "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
+          "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
           "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
           "source": "NPR – Health",
           "section": "related-articles",
@@ -781,34 +823,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "44c2f26e7586",
-          "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-23T06:32:54+00:00",
-          "summary": "Kacey Lukins says her dream of having a baby this year was \"ripped away\" by her eighth miscarriage.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "f5efca71abcf",
-          "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
-          "url": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University",
-          "published": "2026-12-23T02:19:34+00:00",
-          "summary": "Eastwood, who died at 96, could have been content with simply being a movie star. Instead, he made a lifelong contribution to cinema.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 23
         }
       ]
     }
@@ -858,6 +872,13 @@
     },
     {
       "name": "Medical Xpress – Surgery",
+      "site": "https://medicalxpress.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Medical Xpress – Surgery (Breaking)",
       "site": "https://medicalxpress.com",
       "license": "",
       "license_url": "",
