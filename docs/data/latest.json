@@ -2,73 +2,73 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-24",
-    "date_long": "Thursday, 24 December 2026",
+    "date": "2026-12-25",
+    "date_long": "Friday, 25 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-24T19:39+05:30",
+    "generated_at": "2026-12-25T04:37+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 45,
     "reading_minutes": 9,
-    "source_count": 26,
+    "source_count": 24,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 5,
+      "surgery": 6,
       "gastroenterology": 8,
       "medical-trends": 7,
-      "lectures": 2,
+      "lectures": 1,
       "related-articles": 8
     },
     "keywords": [
-      {
-        "term": "disease",
-        "count": 6
-      },
       {
         "term": "cancer",
         "count": 6
       },
       {
-        "term": "risk",
-        "count": 5
-      },
-      {
-        "term": "help",
-        "count": 5
-      },
-      {
-        "term": "major",
-        "count": 4
-      },
-      {
-        "term": "trial",
-        "count": 4
-      },
-      {
         "term": "patients",
+        "count": 5
+      },
+      {
+        "term": "work",
         "count": 4
       },
       {
-        "term": "cell",
+        "term": "research",
         "count": 4
       },
       {
-        "term": "published online",
+        "term": "found",
+        "count": 4
+      },
+      {
+        "term": "scientists",
+        "count": 4
+      },
+      {
+        "term": "treatment",
+        "count": 4
+      },
+      {
+        "term": "medical",
+        "count": 4
+      },
+      {
+        "term": "inflammatory bowel",
         "count": 3
       },
       {
-        "term": "online december",
-        "count": 3
-      },
-      {
-        "term": "mental health",
+        "term": "bowel disease",
         "count": 3
       },
       {
         "term": "health care",
+        "count": 2
+      },
+      {
+        "term": "children hospital",
         "count": 2
       }
     ],
@@ -76,52 +76,52 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9365",
-        "change_pct": 0.11,
+        "display": "0.9350",
+        "change_pct": -0.16,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7836",
-        "change_pct": 0.19,
+        "display": "0.7828",
+        "change_pct": -0.1,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.85",
-        "change_pct": 0.05,
+        "display": "92.89",
+        "change_pct": 0.04,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.76",
-        "change_pct": 0.05,
+        "display": "161.95",
+        "change_pct": 0.12,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,403.00",
-        "change_pct": 3.08,
+        "display": "49,035.00",
+        "change_pct": 4.46,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,561.68",
-        "change_pct": 3.31,
+        "display": "1,557.15",
+        "change_pct": 2.76,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Epigenetic clock",
+    "term": "Number needed to treat (NNT)",
     "pos": "noun",
-    "domain": "Geroscience",
-    "definition": "A biomarker that estimates biological age from chemical (methylation) patterns on DNA rather than from years lived.",
+    "domain": "Biostatistics",
+    "definition": "The number of patients who must receive an intervention for one additional patient to benefit, compared with control.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -153,6 +153,20 @@
           "words": 13
         },
         {
+          "id": "ed7de8522a00",
+          "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+          "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "John Wilkerson",
+          "published": "2026-12-24T09:30:00+00:00",
+          "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
           "id": "bfec1f379936",
           "title": "Consultant paediatrician who previously took laughing gas on shift is suspended after sexually harassing colleagues at Christmas parties",
           "url": "http://www.bmj.com/content/395/bmj-2026-101806.short?rss=1",
@@ -179,20 +193,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "b6c37a098b03",
-          "title": "Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
-          "url": "https://www.nature.com/articles/s41591-026-04865-x",
-          "source": "Nature Medicine",
-          "section": "vertical-thinking",
-          "author": "Yakeel T. Quiroz",
-          "published": "2026-12-21T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 21 December 2026; doi:10.1038/s41591-026-04865-x Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         },
         {
           "id": "ce4e31d5fdc3",
@@ -251,20 +251,6 @@
           "words": 228
         },
         {
-          "id": "b65654ba2d88",
-          "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
-          "url": "https://www.nature.com/articles/s41591-026-04802-y",
-          "source": "Nature Medicine",
-          "section": "vertical-thinking",
-          "author": "Stephan Grupp",
-          "published": "2026-12-15T00:00:00+00:00",
-          "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
           "id": "1e46b62ffdbb",
           "title": "[Comment] OX40–OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place",
           "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01711-3/fulltext?rss=yes",
@@ -277,6 +263,20 @@
           "license": "",
           "license_url": "",
           "words": 45
+        },
+        {
+          "id": "724817b94b20",
+          "title": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2603021?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Ahmad Masri Martin S. Maron Ankit Bhatia Maria Luisa Peña-Peña Mark V. Sherrid Estevao Lanna Figueiredo Michael Arad Roberto Barriales-Villa Lubna Choudhury Brian L. Claggett Caroline J. Coats Edileide de Barros Correia Juan Pablo Costabel Perry M. Elliott Jorge E. Silva Enciso Pablo Garcia-Pavia Junbo Ge Sheila M. Hegde Gregory D. Lewis Renato D. Lopes Matthew W. Martinez Mathew S. Maurer Zi Michael Miao Michelle Michels Sumeet S. Mitter Jesus E. Pino Moreno Iacopo Olivotto Anjali T. Owens Steen H. Poulsen Florian Rader Ethan J. Rowin P. Christian Schulze Robert Sepp Nikhil Sikand Scott D. Solomon John A. Spertus Charles Teale Xiaoyan Zhao Punag H. Divanji Stephen B. Heitner Daniel L. Jacoby Stuart Kupfer Fady I. Malik Joel Salazar-Mendiguchía Amy Wohltman Shu Zhuo and Carolyn Y. Hothe ACACIA-HCM Investigators*",
+          "published": "2026-08-28T09:45:08+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 24, Page 2412-2423, December 17, 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 14
         }
       ]
     },
@@ -285,6 +285,34 @@
       "title": "Medicine & Therapeutics",
       "kicker": "The Clinic",
       "articles": [
+        {
+          "id": "5c4e5b1fecc9",
+          "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-24T14:22:59+00:00",
+          "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
+          "id": "552ab63d30cc",
+          "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-24T05:33:48+00:00",
+          "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
         {
           "id": "75231b8e244b",
           "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
@@ -298,34 +326,6 @@
           "license": "",
           "license_url": "",
           "words": 39
-        },
-        {
-          "id": "6b8c7b187033",
-          "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-23T11:51:31+00:00",
-          "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 42
-        },
-        {
-          "id": "4a59b7f8ac1f",
-          "title": "Eating less sugar early in life may protect your mental health for decades",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-22T18:58:35+00:00",
-          "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         },
         {
           "id": "8122341a9ad8",
@@ -363,6 +363,48 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "d14299612ad3",
+          "title": "Uninsured patients regain mobility through free holiday joint replacement program",
+          "url": "https://www.news-medical.net/news/20261224/Uninsured-patients-regain-mobility-through-free-holiday-joint-replacement-program.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-24T19:00:06+00:00",
+          "summary": "Monmouth Medical Center (MMC), an RWJBarnabas Health facility, has partnered with Operation Walk USA and Seaview Orthopaedics to give three patients the gift of mobility this holiday season through free joint replacement surgeries.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "037dee8a62d7",
+          "title": "Revisional muscle surgery improves control and embodiment of bionic knees",
+          "url": "https://www.news-medical.net/news/20261224/Revisional-muscle-surgery-improves-control-and-embodiment-of-bionic-knees.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-24T18:57:11+00:00",
+          "summary": "By surgically revising residual muscles in two people with above-knee amputations, scientists have found that they can empower the participants' ability to control a bionic knee prosthesis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "f8dd0cb5bf32",
+          "title": "Personalized AI speeches temporarily reduce deep-rooted negative thinking patterns",
+          "url": "https://www.news-medical.net/news/20261224/Personalized-AI-speeches-temporarily-reduce-deep-rooted-negative-thinking-patterns.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-24T18:29:00+00:00",
+          "summary": "Personalized audio experiences generated by AI can temporarily quiet deep-rooted patterns of negative thinking, according to new research published by JMIR Publications in JMIR AI.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
+        },
+        {
           "id": "86928b7dc8fb",
           "title": "Childhood appendectomy linked to higher risk for subsequent inflammatory bowel disease",
           "url": "https://medicalxpress.com/news/2026-12-childhood-appendectomy-linked-higher-subsequent.html",
@@ -377,48 +419,6 @@
           "words": 22
         },
         {
-          "id": "d29d2ff8b308",
-          "title": "Researchers identify immune patterns that signal high-risk oral precancers",
-          "url": "https://www.news-medical.net/news/20261223/Researchers-identify-immune-patterns-that-signal-high-risk-oral-precancers.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-23T19:02:58+00:00",
-          "summary": "As cancer screens have become more effective, they are finding more tissue in precancerous stages, leaving patients with a difficult choice: wait and risk that cancer will develop, or have surgery that could cause lasting harm.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 36
-        },
-        {
-          "id": "33a97e296fc9",
-          "title": "One in eight still on opioids months after surgery",
-          "url": "https://www.news-medical.net/news/20261223/One-in-eight-still-on-opioids-months-after-surgery.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-23T12:10:00+00:00",
-          "summary": "Thousands of patients in England are still being prescribed powerful opioid painkillers months after surgery, raising concerns about the risks of prolonged use, a study by University of Manchester researchers has revealed.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
-        },
-        {
-          "id": "9d162bbb7c9f",
-          "title": "Leucine-based hydrogel offers new approach to repairing severe muscle injuries",
-          "url": "https://www.news-medical.net/news/20261222/Leucine-based-hydrogel-offers-new-approach-to-repairing-severe-muscle-injuries.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-23T03:11:00+00:00",
-          "summary": "Skeletal muscle injuries from trauma, burns, or surgery can exceed the tissue's regenerative capacity, often resulting in chronic disability.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
           "id": "651b28b435ad",
           "title": "Targeted treatment of 'unsuitable' donor livers: Active substance improves organ function prior to transplantation",
           "url": "https://medicalxpress.com/news/2026-12-treatment-unsuitable-donor-livers-substance.html",
@@ -431,6 +431,20 @@
           "license": "",
           "license_url": "",
           "words": 19
+        },
+        {
+          "id": "a36dc4fe0667",
+          "title": "Simple treatment could help more women keep their breast implants after cancer surgery",
+          "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
+          "source": "Medical Xpress – Surgery (Breaking)",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-17T18:00:13+00:00",
+          "summary": "For women undergoing breast reconstruction after breast cancer or risk-reducing mastectomy, losing an implant can mean further surgery, prolonged recovery and sometimes abandoning reconstruction altogether.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
         }
       ]
     },
@@ -482,6 +496,20 @@
           "words": 37
         },
         {
+          "id": "85eb6395f17b",
+          "title": "Scientists uncover how rare gene variants trigger Crohn's disease",
+          "url": "https://www.news-medical.net/news/20261223/Scientists-uncover-how-rare-gene-variants-trigger-Crohns-disease.aspx",
+          "source": "News-Medical – Gastroenterology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-12-23T11:03:11+00:00",
+          "summary": "​A rare form of Crohn's disease—one of the two main types of inflammatory bowel disease (IBD)—is caused by variants in a single gene, according to an international study published in Gastroenterology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
           "id": "431d8738baa1",
           "title": "Hepatokine DPP4 flares gut inflammation during MASLD-comorbid-IBD",
           "url": "https://www.gastrojournal.org/article/S0016-5085(26)07942-4/fulltext?rss=yes",
@@ -508,20 +536,6 @@
           "license": "",
           "license_url": "",
           "words": 29
-        },
-        {
-          "id": "fc9c4125a652",
-          "title": "From fundamental knowledge to clinical research: intertwined steps forward in the gut microbiome",
-          "url": "https://www.nature.com/articles/s41575-026-01301-w",
-          "source": "Nature Reviews Gastroenterology & Hepatology",
-          "section": "gastroenterology",
-          "author": "Gianluca Ianiro",
-          "published": "2026-12-21T00:00:00+00:00",
-          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 21 December 2026; doi:10.1038/s41575-026-01301-w Some of the key microbiome research in 2026 spanned the evolutionary history of our microbial community, mechanisms of antitumour immunity, and clinical interventions.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
         },
         {
           "id": "60ed44cef1d6",
@@ -559,6 +573,62 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "4e0628faa127",
+          "title": "New Legislation Aims to Get Breakthrough Medtech to Patients Faster",
+          "url": "https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Jenna Congdon",
+          "published": "2026-12-24T21:01:06+00:00",
+          "summary": "The House and Senate approved legislation earlier this week which would allow for faster Medicare coverage approval for new medical technologies, meaning that patients could benefit sooner.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "bd7390139303",
+          "title": "Newly Public Oak Hill Bio Aims to Succeed Where a Rival Failed in a Rare Genetic Disease",
+          "url": "https://medcitynews.com/2026/12/oak-hill-bio-spac-merger-angelman-syndrome-rugonersen-aso-racc-oakh/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Frank Vinluan",
+          "published": "2026-12-24T20:01:56+00:00",
+          "summary": "Oak Hill Bio calls its drug, rugonersen, potentially best in its class of medicines in development for Angelman syndrome. The ongoing Phase 3 trial will be financed with $176 million secured following the SPAC merger that took the young biotech public.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
+          "id": "30305a46ec73",
+          "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+          "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Katie Palmer",
+          "published": "2026-12-24T19:00:00+00:00",
+          "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "142bbd058b42",
+          "title": "One VC Firm’s 5 Healthcare Predictions for 2027",
+          "url": "https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Marissa Plescia",
+          "published": "2026-12-24T16:00:00+00:00",
+          "summary": "Executives at LRVHealth shared their top expectations for 2027.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 9
+        },
+        {
           "id": "6a49d2468fbf",
           "title": "Opinion: Women’s health needs more than recognition. It needs science",
           "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
@@ -571,62 +641,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "ed7de8522a00",
-          "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
-          "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "John Wilkerson",
-          "published": "2026-12-24T09:30:00+00:00",
-          "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
-        },
-        {
-          "id": "dd48a76244ed",
-          "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
-          "url": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Arundhati Parmar",
-          "published": "2026-12-24T02:18:22+00:00",
-          "summary": "A Kaiser Permanente nurse who works in the health system’s San Francisco location described AI tools that she believes is jeopardizing patient safety and diminishing the judgment of nurses.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
-        },
-        {
-          "id": "c5c6e4ff164e",
-          "title": "Robotic Procedures On the Rise, But OR Infrastructure Still Lags",
-          "url": "https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Jenna Congdon",
-          "published": "2026-12-23T21:50:04+00:00",
-          "summary": "Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
-          "id": "30bafee80bde",
-          "title": "Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support",
-          "url": "https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Marissa Plescia",
-          "published": "2026-12-23T18:45:53+00:00",
-          "summary": "Calm Health and Birches Health are launching a program in 2027 to help people recognize and overcome gambling addiction.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
         },
         {
           "id": "a6ce6c799899",
@@ -676,20 +690,6 @@
           "license": "",
           "license_url": "",
           "words": 18
-        },
-        {
-          "id": "aed0fe5889be",
-          "title": "My $60 million science experiment | Mark Rober (re-release)",
-          "url": "http://go.ted.com/markrober",
-          "source": "TED Talks (health & science)",
-          "section": "lectures",
-          "author": "",
-          "published": "2026-12-22T16:00:00+00:00",
-          "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         }
       ]
     },
@@ -699,46 +699,46 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "aae5ec67a0a6",
-          "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+          "id": "971151a76ec2",
+          "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-24T12:08:05+00:00",
-          "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+          "published": "2026-12-24T22:28:24+00:00",
+          "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 19
+          "words": 16
         },
         {
-          "id": "ad1a574985b0",
-          "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
-          "url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+          "id": "0ba152fc7ee6",
+          "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Seham Tantesh in Gaza and Tess McClure",
-          "published": "2026-12-24T12:00:24+00:00",
-          "summary": "Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies survive In the white-panelled room lie seven small arcs, beeping.",
+          "author": "Ian Sample Science editor",
+          "published": "2026-12-24T19:00:31+00:00",
+          "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 30
+          "words": 45
         },
         {
-          "id": "aa8c71d9904a",
-          "title": "Asking public to make their own way to hospital 'not something we take lightly'",
-          "url": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o?at_medium=RSS&at_campaign=rss",
+          "id": "a5988fd03dfe",
+          "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
+          "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-24T11:22:05+00:00",
-          "summary": "The Northern Ireland Ambulance service said it has been experiencing a \"significant increase in demand\" in recent days.",
+          "published": "2026-12-24T17:34:32+00:00",
+          "summary": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 16
         },
         {
           "id": "8e403875b50e",
@@ -885,20 +885,6 @@
       "full_text": false
     },
     {
-      "name": "Nature Medicine",
-      "site": "https://www.nature.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
-      "name": "Nature Reviews Gastroenterology & Hepatology",
-      "site": "https://www.nature.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
       "name": "News-Medical – Gastroenterology",
       "site": "https://www.news-medical.net",
       "license": "",
@@ -998,18 +984,20 @@
     }
   ],
   "errors": [
+    "Nature Medicine: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nm.rss",
     "NIH – News Releases: 403 Client Error: Forbidden for url: https://www.nih.gov/news-events/news-releases/rss.xml",
     "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
     "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
     "ScienceDaily – Surgery: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/surgery.xml",
     "Fierce Biotech – Medtech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/medtech/rss/xml",
     "BMC Surgery: 503 Server Error: Backend is unhealthy for url: https://bmcsurg.biomedcentral.com/articles/most-recent/rss.xml",
+    "Nature Reviews Gastroenterology & Hepatology: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nrgastro.rss",
     "ScienceDaily – Digestive Disorders: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/digestive_disorders.xml",
     "Healthcare IT News: 403 Client Error: Forbidden for url: https://www.healthcareitnews.com/feed",
     "Nature – Medical Research: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/subjects/medical-research.rss",
     "Nature Podcast: 503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f342842ccb0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
