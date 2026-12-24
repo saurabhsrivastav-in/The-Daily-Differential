@@ -5,12 +5,12 @@
     "date": "2026-12-24",
     "date_long": "Thursday, 24 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-24T04:49+05:30",
+    "generated_at": "2026-12-24T19:39+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 46,
-    "reading_minutes": 8,
+    "total_articles": 45,
+    "reading_minutes": 9,
     "source_count": 26,
     "full_text_count": 2,
     "per_section": {
@@ -18,41 +18,41 @@
       "medicine": 5,
       "surgery": 5,
       "gastroenterology": 8,
-      "medical-trends": 8,
+      "medical-trends": 7,
       "lectures": 2,
       "related-articles": 8
     },
     "keywords": [
       {
+        "term": "disease",
+        "count": 6
+      },
+      {
         "term": "cancer",
-        "count": 8
+        "count": 6
       },
       {
         "term": "risk",
-        "count": 6
-      },
-      {
-        "term": "study",
-        "count": 6
-      },
-      {
-        "term": "disease",
         "count": 5
-      },
-      {
-        "term": "patients",
-        "count": 5
-      },
-      {
-        "term": "cell",
-        "count": 4
-      },
-      {
-        "term": "treatment",
-        "count": 4
       },
       {
         "term": "help",
+        "count": 5
+      },
+      {
+        "term": "major",
+        "count": 4
+      },
+      {
+        "term": "trial",
+        "count": 4
+      },
+      {
+        "term": "patients",
+        "count": 4
+      },
+      {
+        "term": "cell",
         "count": 4
       },
       {
@@ -64,11 +64,11 @@
         "count": 3
       },
       {
-        "term": "clinical trial",
+        "term": "mental health",
         "count": 3
       },
       {
-        "term": "global health",
+        "term": "health care",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,044.00",
-        "change_pct": -2.7,
+        "display": "48,403.00",
+        "change_pct": 3.08,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,522.52",
-        "change_pct": -2.2,
+        "display": "1,561.68",
+        "change_pct": 3.31,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 23",
-    "definition": "edit · refresh · view Word of the day for December 23 comfy adj (informal) Synonym of comfortable. ← yesterday | About Word of the Day Nominate a word Leave feedback | tomorrow →",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261223000000/en",
+    "word": "Word of the day for December 24",
+    "definition": "edit · refresh · view Word of the day for December 24 convivial adj Of or relating to, or befitting, a banquet or feast; festive. Of an atmosphere, event, etc.: friendly and lively, and thus enjoyable.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261224000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,18 +139,18 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "e9875d5bb128",
-          "title": "New vaccine tested in mice may prevent stomach cancer",
-          "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+          "id": "d87323a8b7d3",
+          "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+          "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Angus Chen",
-          "published": "2026-12-23T19:00:00+00:00",
-          "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+          "author": "Daniel Payne",
+          "published": "2026-12-24T09:30:00+00:00",
+          "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 13
         },
         {
           "id": "bfec1f379936",
@@ -468,18 +468,32 @@
           "words": 45
         },
         {
-          "id": "85eb6395f17b",
-          "title": "Scientists uncover how rare gene variants trigger Crohn's disease",
-          "url": "https://www.news-medical.net/news/20261223/Scientists-uncover-how-rare-gene-variants-trigger-Crohns-disease.aspx",
+          "id": "87c3b9d59f44",
+          "title": "Bedfont® Scientific Ltd. celebrates a decade-long partnership with Laborie",
+          "url": "https://www.news-medical.net/news/20261224/Bedfontc2ae-Scientific-Ltd-celebrates-a-decade-long-partnership-with-Laborie.aspx",
           "source": "News-Medical – Gastroenterology",
           "section": "gastroenterology",
           "author": "",
-          "published": "2026-12-23T11:03:11+00:00",
-          "summary": "​A rare form of Crohn's disease—one of the two main types of inflammatory bowel disease (IBD)—is caused by variants in a single gene, according to an international study published in Gastroenterology.",
+          "published": "2026-12-24T12:15:00+00:00",
+          "summary": "2016 was a significant year for Bedfont®; it celebrated 40 years as a world leader in breath analysis and became a 2nd-generation family business, with Jason Smith taking over as Managing Director from his father, Trevor Smith.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 37
+        },
+        {
+          "id": "431d8738baa1",
+          "title": "Hepatokine DPP4 flares gut inflammation during MASLD-comorbid-IBD",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07942-4/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Mohammad Athar, Ratulananda Bhadury, Chayanika Gogoi, Prity Kumari, Pooja Mishra, Manisha Yadav, Vasundhra Bindal, Mukesh Singh, Abhishak Gupta, Jaswinder Singh Maras, Vineet Ahuja, Devram S. Ghorpade",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "Epidemiological and clinical studies highlight an increased incidence of inflammatory bowel disease (IBD) paralleling metabolic dysfunction syndrome. The hepatic endocrine system, a signalling network via hepatokines has been recognised as a driver of metabolic comorbidities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
         },
         {
           "id": "0d8e2ac6880e",
@@ -494,20 +508,6 @@
           "license": "",
           "license_url": "",
           "words": 29
-        },
-        {
-          "id": "07968be44817",
-          "title": "Reply to Antonelli et al and to Maida et al",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07901-1/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Jason A. Dominitz, Andrew J. Gawron, Tonya Kaltenbach",
-          "published": "2026-12-22T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "fc9c4125a652",
@@ -559,6 +559,48 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "6a49d2468fbf",
+          "title": "Opinion: Women’s health needs more than recognition. It needs science",
+          "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Sarah Temkin",
+          "published": "2026-12-24T09:30:00+00:00",
+          "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "ed7de8522a00",
+          "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+          "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "John Wilkerson",
+          "published": "2026-12-24T09:30:00+00:00",
+          "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
+          "id": "dd48a76244ed",
+          "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
+          "url": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/",
+          "source": "MedCity News",
+          "section": "medical-trends",
+          "author": "Arundhati Parmar",
+          "published": "2026-12-24T02:18:22+00:00",
+          "summary": "A Kaiser Permanente nurse who works in the health system’s San Francisco location described AI tools that she believes is jeopardizing patient safety and diminishing the judgment of nurses.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
           "id": "c5c6e4ff164e",
           "title": "Robotic Procedures On the Rise, But OR Infrastructure Still Lags",
           "url": "https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/",
@@ -571,20 +613,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "8ffb746956fc",
-          "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
-          "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "O. Rose Broderick",
-          "published": "2026-12-23T19:00:00+00:00",
-          "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
         },
         {
           "id": "30bafee80bde",
@@ -601,74 +629,32 @@
           "words": 19
         },
         {
-          "id": "719e36b44158",
-          "title": "MediciNova’s Molecule Fails to Beat Placebo in Late-Stage Test in ALS",
-          "url": "https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Frank Vinluan",
-          "published": "2026-12-23T17:51:59+00:00",
-          "summary": "MediciNova said the numerical changes reported for its oral small molecule, MN-166, were not enough to be statistically significant in the pivotal ALS clinical trial. The study drug is an old anti-inflammatory medication that MediciNova is trying to repurpose for neurological applications.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 42
-        },
-        {
-          "id": "f7c09f71a13a",
-          "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
-          "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Ed Silverman",
-          "published": "2026-12-23T15:28:21+00:00",
-          "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
-          "id": "4bcc4b063022",
-          "title": "Therapeutic challenges of primary coenzyme Q10 deficiency",
-          "url": "https://www.nature.com/articles/s43856-026-02076-6",
-          "source": "Nature – Medical Research",
+          "id": "a6ce6c799899",
+          "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+          "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+          "source": "World Health Organization",
           "section": "medical-trends",
           "author": "",
-          "published": "2026-12-23T00:00:00+00:00",
-          "summary": "",
+          "published": "2026-10-10T07:49:45+00:00",
+          "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
+          "words": 40
         },
         {
-          "id": "538eb520f9b8",
-          "title": "Conformal prediction as a framework for evaluating uncertainty in real world clinical AI",
-          "url": "https://www.nature.com/articles/s41746-026-03536-y",
-          "source": "Nature – Medical Research",
+          "id": "7a2810effc06",
+          "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+          "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
+          "source": "World Health Organization",
           "section": "medical-trends",
           "author": "",
-          "published": "2026-12-23T00:00:00+00:00",
-          "summary": "",
+          "published": "2020-10-06T16:42:38+00:00",
+          "summary": "The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "255e6aad9267",
-          "title": "Association of multimorbidity phenotypes with rehabilitation outcomes in patients with chronic spine pain",
-          "url": "https://www.nature.com/articles/s41598-026-78949-6",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-23T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
+          "words": 30
         }
       ]
     },
@@ -713,46 +699,74 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "0a34c8392f85",
-          "title": "I struggle to eat since having cancer - Christmas is daunting",
-          "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
+          "id": "aae5ec67a0a6",
+          "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-23T23:00:04+00:00",
-          "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
+          "published": "2026-12-24T12:08:05+00:00",
+          "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 14
+          "words": 19
         },
         {
-          "id": "1cd44f4be2bc",
-          "title": "The doctor taking on India's healthcare giants to save children",
-          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-23T22:54:43+00:00",
-          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
-        },
-        {
-          "id": "dd3c7ef654cd",
-          "title": "This Christmas, eat, drink and be merry – in moderation | Letter",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/23/this-christmas-eat-drink-and-be-merry-in-moderation",
+          "id": "ad1a574985b0",
+          "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+          "url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Guardian Staff",
-          "published": "2026-12-23T18:11:40+00:00",
-          "summary": "John Putt on the absurdities of consumption in the modern world An absolute highlight of becoming a subscriber again is the letters page.",
+          "author": "Seham Tantesh in Gaza and Tess McClure",
+          "published": "2026-12-24T12:00:24+00:00",
+          "summary": "Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies survive In the white-panelled room lie seven small arcs, beeping.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 30
+        },
+        {
+          "id": "aa8c71d9904a",
+          "title": "Asking public to make their own way to hospital 'not something we take lightly'",
+          "url": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-24T11:22:05+00:00",
+          "summary": "The Northern Ireland Ambulance service said it has been experiencing a \"significant increase in demand\" in recent days.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "8e403875b50e",
+          "title": "13 Disease Briefings in 16 Months: A Peek at How RFK Jr. Spent His Time",
+          "url": "https://kffhealthnews.org/public-health/rfk-jr-disease-briefings-how-he-spends-workdays/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Maia Rosenfeld",
+          "published": "2026-12-24T10:00:00+00:00",
+          "summary": "Joe Rogan, Kid Rock, and “personal days”: The health secretary’s recently released public schedule offers a peek at how he spent his time in his first 16 months — and how his work hours differ from those of his predecessors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "391fab39491d",
+          "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+          "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Ruchi Kumar",
+          "published": "2026-12-24T10:00:00+00:00",
+          "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
         },
         {
           "id": "567e44c5a7f5",
@@ -795,34 +809,6 @@
           "license": "",
           "license_url": "",
           "words": 24
-        },
-        {
-          "id": "70297038444c",
-          "title": "Listen to the Latest ‘KFF Health News Minute’",
-          "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-23T10:01:06+00:00",
-          "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 20
-        },
-        {
-          "id": "a280a6424577",
-          "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Will Stone",
-          "published": "2026-12-23T10:00:00+00:00",
-          "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
         }
       ]
     }
@@ -913,13 +899,6 @@
       "full_text": false
     },
     {
-      "name": "Nature – Medical Research",
-      "site": "https://www.nature.com",
-      "license": "",
-      "license_url": "",
-      "full_text": false
-    },
-    {
       "name": "News-Medical – Gastroenterology",
       "site": "https://www.news-medical.net",
       "license": "",
@@ -1004,6 +983,13 @@
       "full_text": false
     },
     {
+      "name": "World Health Organization",
+      "site": "https://www.who.int",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
       "name": "eLife – Medicine",
       "site": "https://elifesciences.org",
       "license": "CC BY 4.0",
@@ -1017,13 +1003,13 @@
     "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
     "ScienceDaily – Surgery: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/surgery.xml",
     "Fierce Biotech – Medtech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/medtech/rss/xml",
-    "BMC Surgery: feed contained no entries",
+    "BMC Surgery: 503 Server Error: Backend is unhealthy for url: https://bmcsurg.biomedcentral.com/articles/most-recent/rss.xml",
     "ScienceDaily – Digestive Disorders: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/digestive_disorders.xml",
     "Healthcare IT News: 403 Client Error: Forbidden for url: https://www.healthcareitnews.com/feed",
-    "World Health Organization: feed contained no entries",
-    "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
+    "Nature – Medical Research: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/subjects/medical-research.rss",
+    "Nature Podcast: 503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f342842ccb0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }
