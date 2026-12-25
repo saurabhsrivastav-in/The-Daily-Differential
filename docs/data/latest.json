@@ -2,10 +2,10 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-25",
-    "date_long": "Friday, 25 December 2026",
+    "date": "2026-12-26",
+    "date_long": "Saturday, 26 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-25T19:37+05:30",
+    "generated_at": "2026-12-26T04:34+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -24,15 +24,19 @@
     },
     "keywords": [
       {
+        "term": "patients",
+        "count": 7
+      },
+      {
+        "term": "time",
+        "count": 6
+      },
+      {
         "term": "trial",
         "count": 5
       },
       {
         "term": "cancer",
-        "count": 5
-      },
-      {
-        "term": "patients",
         "count": 5
       },
       {
@@ -48,27 +52,23 @@
         "count": 4
       },
       {
-        "term": "treatment",
-        "count": 4
-      },
-      {
-        "term": "risk",
-        "count": 4
+        "term": "stat",
+        "count": 3
       },
       {
         "term": "health care",
         "count": 2
       },
       {
-        "term": "page december",
-        "count": 2
-      },
-      {
-        "term": "medicine volume",
+        "term": "hospital trust",
         "count": 2
       },
       {
         "term": "issue page",
+        "count": 2
+      },
+      {
+        "term": "page december",
         "count": 2
       }
     ],
@@ -104,24 +104,24 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,723.00",
-        "change_pct": 2.59,
+        "display": "49,982.00",
+        "change_pct": 1.87,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,587.48",
-        "change_pct": 1.57,
+        "display": "1,591.59",
+        "change_pct": 2.18,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Number needed to treat (NNT)",
+    "term": "Anchoring bias",
     "pos": "noun",
-    "domain": "Biostatistics",
-    "definition": "The number of patients who must receive an intervention for one additional patient to benefit, compared with control.",
+    "domain": "Clinical reasoning",
+    "definition": "The tendency to lock onto an early diagnostic impression and under-weight evidence that contradicts it.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -181,6 +181,20 @@
           "words": 45
         },
         {
+          "id": "c3e10c69fa74",
+          "title": "Is AI about to repeat global health’s mistake: principles first, access never?",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101693.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Kent Buse",
+          "published": "2026-12-23T11:56:12+00:00",
+          "summary": "In November a mathematician at Anthropic, working with an unreleased AI model, announced a proof of the Riemann hypothesis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 19
+        },
+        {
           "id": "ce4e31d5fdc3",
           "title": "[Editorial] Science cannot be judged by volume or speed",
           "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes",
@@ -207,20 +221,6 @@
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "words": 409
-        },
-        {
-          "id": "88963533abef",
-          "title": "Re-engaging men in HIV care: Lessons from the IDEaL trial",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005294",
-          "source": "PLOS Medicine",
-          "section": "vertical-thinking",
-          "author": "Aaloke Mody",
-          "published": "2026-12-18T14:00:00+00:00",
-          "summary": "by Kombatende Sikombe, Aaloke Mody The Identifying Efficient Linkage Strategies for Men (IDEaL) trial shows that re-engaging men in HIV care may depend less on where antiretroviral therapy is delivered and more on how men seeking care are received.",
-          "full_html": null,
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 39
         },
         {
           "id": "3474e3ee5499",
@@ -286,6 +286,34 @@
       "kicker": "The Clinic",
       "articles": [
         {
+          "id": "1c532e105ab8",
+          "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-25T12:33:38+00:00",
+          "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 44
+        },
+        {
+          "id": "525b352c8c76",
+          "title": "Ozempic may become less effective every time you stop and restart it",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-25T08:56:25+00:00",
+          "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
           "id": "5c4e5b1fecc9",
           "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
           "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
@@ -294,34 +322,6 @@
           "author": "",
           "published": "2026-12-24T14:22:59+00:00",
           "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "552ab63d30cc",
-          "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-24T05:33:48+00:00",
-          "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "75231b8e244b",
-          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-23T17:09:57+00:00",
-          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -699,6 +699,20 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "e0a3356d0391",
+          "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+          "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Andrew Gregory Health editor",
+          "published": "2026-12-25T18:06:22+00:00",
+          "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
           "id": "dd8e342756b6",
           "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
           "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
@@ -795,20 +809,6 @@
           "license": "",
           "license_url": "",
           "words": 22
-        },
-        {
-          "id": "92442ae184bf",
-          "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
-          "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
-          "source": "KFF Health News",
-          "section": "related-articles",
-          "author": "Sarah Jane Tribble",
-          "published": "2026-12-23T15:53:30+00:00",
-          "summary": "Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
         }
       ]
     }
