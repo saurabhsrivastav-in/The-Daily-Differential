@@ -5,7 +5,7 @@
     "date": "2026-12-25",
     "date_long": "Friday, 25 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-25T04:37+05:30",
+    "generated_at": "2026-12-25T19:37+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -17,18 +17,26 @@
       "vertical-thinking": 10,
       "medicine": 5,
       "surgery": 6,
-      "gastroenterology": 8,
+      "gastroenterology": 7,
       "medical-trends": 7,
-      "lectures": 1,
+      "lectures": 2,
       "related-articles": 8
     },
     "keywords": [
       {
+        "term": "trial",
+        "count": 5
+      },
+      {
         "term": "cancer",
-        "count": 6
+        "count": 5
       },
       {
         "term": "patients",
+        "count": 5
+      },
+      {
+        "term": "disease",
         "count": 5
       },
       {
@@ -36,15 +44,7 @@
         "count": 4
       },
       {
-        "term": "research",
-        "count": 4
-      },
-      {
-        "term": "found",
-        "count": 4
-      },
-      {
-        "term": "scientists",
+        "term": "cell",
         "count": 4
       },
       {
@@ -52,23 +52,23 @@
         "count": 4
       },
       {
-        "term": "medical",
+        "term": "risk",
         "count": 4
-      },
-      {
-        "term": "inflammatory bowel",
-        "count": 3
-      },
-      {
-        "term": "bowel disease",
-        "count": 3
       },
       {
         "term": "health care",
         "count": 2
       },
       {
-        "term": "children hospital",
+        "term": "page december",
+        "count": 2
+      },
+      {
+        "term": "medicine volume",
+        "count": 2
+      },
+      {
+        "term": "issue page",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,035.00",
-        "change_pct": 4.46,
+        "display": "49,723.00",
+        "change_pct": 2.59,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,557.15",
-        "change_pct": 2.76,
+        "display": "1,587.48",
+        "change_pct": 1.57,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 24",
-    "definition": "edit · refresh · view Word of the day for December 24 convivial adj Of or relating to, or befitting, a banquet or feast; festive. Of an atmosphere, event, etc.: friendly and lively, and thus enjoyable.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261224000000/en",
+    "word": "Word of the day for December 25",
+    "definition": "edit · refresh · view Word of the day for December 25 Christmas beetle n (Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around Christmas time. (South Africa, regional)…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261225000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -181,20 +181,6 @@
           "words": 45
         },
         {
-          "id": "c3e10c69fa74",
-          "title": "Is AI about to repeat global health’s mistake: principles first, access never?",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101693.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Kent Buse",
-          "published": "2026-12-23T11:56:12+00:00",
-          "summary": "In November a mathematician at Anthropic, working with an unreleased AI model, announced a proof of the Riemann hypothesis.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 19
-        },
-        {
           "id": "ce4e31d5fdc3",
           "title": "[Editorial] Science cannot be judged by volume or speed",
           "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes",
@@ -221,6 +207,20 @@
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "words": 409
+        },
+        {
+          "id": "88963533abef",
+          "title": "Re-engaging men in HIV care: Lessons from the IDEaL trial",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005294",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Aaloke Mody",
+          "published": "2026-12-18T14:00:00+00:00",
+          "summary": "by Kombatende Sikombe, Aaloke Mody The Identifying Efficient Linkage Strategies for Men (IDEaL) trial shows that re-engaging men in HIV care may depend less on where antiretroviral therapy is delivered and more on how men seeking care are received.",
+          "full_html": null,
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 39
         },
         {
           "id": "3474e3ee5499",
@@ -482,6 +482,34 @@
           "words": 45
         },
         {
+          "id": "2e918646667c",
+          "title": "[Correspondence] The PROFILE trial after 5 years",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00275-X/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Arno R Bourgonje, Marijn C Visschedijk, Eleonora A M Festen, Gerard Dijkstra",
+          "published": "2027-01-01T00:00:00+00:00",
+          "summary": "We congratulate Nurulamin M Noor and colleagues on reporting the 5-year PROFILE follow-up data.1 Previously, we highlighted the absence of long-term evidence.2 Now, the lower rates of abdominal surgery, disease progression, and hospital admission support long-term benefit of an immediate top-down infliximab plus immunomodulator strategy.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "300b2a0555ee",
+          "title": "Beyond good and bad: context-dependent effects of gut microbial metabolites on CAR-T cell therapy",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07943-6/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Margherita Ferrari, Gianluca Ianiro",
+          "published": "2026-12-25T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
           "id": "87c3b9d59f44",
           "title": "Bedfont® Scientific Ltd. celebrates a decade-long partnership with Laborie",
           "url": "https://www.news-medical.net/news/20261224/Bedfontc2ae-Scientific-Ltd-celebrates-a-decade-long-partnership-with-Laborie.aspx",
@@ -494,48 +522,6 @@
           "license": "",
           "license_url": "",
           "words": 37
-        },
-        {
-          "id": "85eb6395f17b",
-          "title": "Scientists uncover how rare gene variants trigger Crohn's disease",
-          "url": "https://www.news-medical.net/news/20261223/Scientists-uncover-how-rare-gene-variants-trigger-Crohns-disease.aspx",
-          "source": "News-Medical – Gastroenterology",
-          "section": "gastroenterology",
-          "author": "",
-          "published": "2026-12-23T11:03:11+00:00",
-          "summary": "​A rare form of Crohn's disease—one of the two main types of inflammatory bowel disease (IBD)—is caused by variants in a single gene, according to an international study published in Gastroenterology.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "431d8738baa1",
-          "title": "Hepatokine DPP4 flares gut inflammation during MASLD-comorbid-IBD",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07942-4/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Mohammad Athar, Ratulananda Bhadury, Chayanika Gogoi, Prity Kumari, Pooja Mishra, Manisha Yadav, Vasundhra Bindal, Mukesh Singh, Abhishak Gupta, Jaswinder Singh Maras, Vineet Ahuja, Devram S. Ghorpade",
-          "published": "2026-12-23T00:00:00+00:00",
-          "summary": "Epidemiological and clinical studies highlight an increased incidence of inflammatory bowel disease (IBD) paralleling metabolic dysfunction syndrome. The hepatic endocrine system, a signalling network via hepatokines has been recognised as a driver of metabolic comorbidities.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
-        },
-        {
-          "id": "0d8e2ac6880e",
-          "title": "Impact of Organized Colorectal Cancer Screening on Cancer Incidence and Mortality Disparities by Sex and Race/Ethnicity",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07893-5/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Douglas A. Corley, Chun R. Chao, Christopher D. Jensen, Theodore R. Levin, Jeffrey K. Lee, Wei K. Zhao, Natalia Udaltsova, Heather K. Jones, Nirupa R. Ghai, Richard Contreras, Kimberly L. Cannavale, Iris Lansdorp-Vogelaar, Kevin Selby, Mira L. Katz, Aldenise P. Ewing, Charles P. Quesenberry, Chyke A. Doubeni",
-          "published": "2026-12-23T00:00:00+00:00",
-          "summary": "Limited evidence exists regarding the sustainability and differential long-term benefits of screening on colorectal cancer incidence and mortality for men vs. women and by racial/ethnic groups and socioeconomic status.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
         },
         {
           "id": "60ed44cef1d6",
@@ -690,6 +676,20 @@
           "license": "",
           "license_url": "",
           "words": 18
+        },
+        {
+          "id": "aed0fe5889be",
+          "title": "My $60 million science experiment | Mark Rober (re-release)",
+          "url": "http://go.ted.com/markrober",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2026-12-22T16:00:00+00:00",
+          "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
         }
       ]
     },
@@ -699,6 +699,48 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "dd8e342756b6",
+          "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Linda Geddes",
+          "published": "2026-12-25T11:00:51+00:00",
+          "summary": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a myrrh-scented candle, rather than chunks…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "e19028e5c516",
+          "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Rob Stein",
+          "published": "2026-12-25T09:46:26+00:00",
+          "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "144c849b753e",
+          "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-25T00:06:55+00:00",
+          "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
           "id": "971151a76ec2",
           "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
           "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
@@ -707,34 +749,6 @@
           "author": "",
           "published": "2026-12-24T22:28:24+00:00",
           "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
-          "id": "0ba152fc7ee6",
-          "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Ian Sample Science editor",
-          "published": "2026-12-24T19:00:31+00:00",
-          "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "a5988fd03dfe",
-          "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-24T17:34:32+00:00",
-          "summary": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -795,20 +809,6 @@
           "license": "",
           "license_url": "",
           "words": 25
-        },
-        {
-          "id": "a268e81b27a6",
-          "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Selena Simmons-Duffin",
-          "published": "2026-12-23T11:41:34+00:00",
-          "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         }
       ]
     }
