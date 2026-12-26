@@ -2,23 +2,23 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-26",
-    "date_long": "Saturday, 26 December 2026",
+    "date": "2026-12-27",
+    "date_long": "Sunday, 27 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-26T19:00+05:30",
+    "generated_at": "2026-12-27T03:40+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 45,
-    "reading_minutes": 9,
+    "total_articles": 43,
+    "reading_minutes": 8,
     "source_count": 24,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 6,
+      "surgery": 5,
       "gastroenterology": 8,
-      "medical-trends": 6,
+      "medical-trends": 5,
       "lectures": 2,
       "related-articles": 8
     },
@@ -28,15 +28,11 @@
         "count": 7
       },
       {
-        "term": "patients",
-        "count": 7
-      },
-      {
         "term": "trial",
         "count": 5
       },
       {
-        "term": "time",
+        "term": "patients",
         "count": 5
       },
       {
@@ -44,23 +40,27 @@
         "count": 4
       },
       {
-        "term": "scientists",
+        "term": "time",
         "count": 4
       },
       {
-        "term": "study",
+        "term": "help",
         "count": 4
       },
       {
-        "term": "treatment",
-        "count": 4
+        "term": "inflammatory bowel",
+        "count": 3
       },
       {
         "term": "bowel disease",
         "count": 3
       },
       {
-        "term": "inflammatory bowel",
+        "term": "stat",
+        "count": 3
+      },
+      {
+        "term": "work",
         "count": 3
       },
       {
@@ -104,24 +104,24 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,297.00",
-        "change_pct": -0.49,
+        "display": "49,340.00",
+        "change_pct": -1.58,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,576.33",
-        "change_pct": -0.52,
+        "display": "1,577.90",
+        "change_pct": -1.44,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Anchoring bias",
+    "term": "Premature closure",
     "pos": "noun",
     "domain": "Clinical reasoning",
-    "definition": "The tendency to lock onto an early diagnostic impression and under-weight evidence that contradicts it.",
+    "definition": "Accepting a diagnosis before it has been fully verified, so that other possibilities are never considered.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -286,6 +286,20 @@
       "kicker": "The Clinic",
       "articles": [
         {
+          "id": "c17a49148f65",
+          "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-26T13:54:53+00:00",
+          "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
           "id": "1c532e105ab8",
           "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
           "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
@@ -312,20 +326,6 @@
           "license": "",
           "license_url": "",
           "words": 30
-        },
-        {
-          "id": "5c4e5b1fecc9",
-          "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-24T14:22:59+00:00",
-          "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
         },
         {
           "id": "8122341a9ad8",
@@ -363,46 +363,32 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "87081aa2bef8",
+          "title": "Flexible nerve cuff could help restore bladder and bowel function after spinal injury",
+          "url": "https://www.news-medical.net/news/20261226/Flexible-nerve-cuff-could-help-restore-bladder-and-bowel-function-after-spinal-injury.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-26T14:40:26+00:00",
+          "summary": "Researchers have developed a flexible nerve 'cuff' that could one day help restore independent bladder and bowel function in people who have been paralyzed following a spinal cord injury.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
           "id": "976ac583398e",
           "title": "Expert consensus outlines clinical applications of confocal endomicroscopy in colorectal diseases",
           "url": "https://www.news-medical.net/news/20261225/Expert-consensus-outlines-clinical-applications-of-confocal-endomicroscopy-in-colorectal-diseases.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-26T02:51:10+00:00",
+          "published": "2026-12-26T02:51:00+00:00",
           "summary": "Colorectal diseases-including colorectal cancer (CRC), polyps, and inflammatory bowel disease (IBD)-impose a major health burden. CRC is the third most common malignancy worldwide, and early detection is central to reducing its burden.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 32
-        },
-        {
-          "id": "d14299612ad3",
-          "title": "Uninsured patients regain mobility through free holiday joint replacement program",
-          "url": "https://www.news-medical.net/news/20261224/Uninsured-patients-regain-mobility-through-free-holiday-joint-replacement-program.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-24T19:00:06+00:00",
-          "summary": "Monmouth Medical Center (MMC), an RWJBarnabas Health facility, has partnered with Operation Walk USA and Seaview Orthopaedics to give three patients the gift of mobility this holiday season through free joint replacement surgeries.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
-        },
-        {
-          "id": "037dee8a62d7",
-          "title": "Revisional muscle surgery improves control and embodiment of bionic knees",
-          "url": "https://www.news-medical.net/news/20261224/Revisional-muscle-surgery-improves-control-and-embodiment-of-bionic-knees.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-24T18:57:11+00:00",
-          "summary": "By surgically revising residual muscles in two people with above-knee amputations, scientists have found that they can empower the participants' ability to control a bionic knee prosthesis.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
         },
         {
           "id": "86928b7dc8fb",
@@ -615,20 +601,6 @@
           "words": 21
         },
         {
-          "id": "142bbd058b42",
-          "title": "One VC Firm’s 5 Healthcare Predictions for 2027",
-          "url": "https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/",
-          "source": "MedCity News",
-          "section": "medical-trends",
-          "author": "Marissa Plescia",
-          "published": "2026-12-24T16:00:00+00:00",
-          "summary": "Executives at LRVHealth shared their top expectations for 2027.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 9
-        },
-        {
           "id": "a6ce6c799899",
           "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
           "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
@@ -699,6 +671,34 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "6ec1bbf3b1af",
+          "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+          "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Phillip Inman",
+          "published": "2026-12-26T16:00:26+00:00",
+          "summary": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year plan Successive governments have run scared of tackling Britain’s drug epidemic, and it’s harming the economy.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "1963134254e9",
+          "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Marc Silver",
+          "published": "2026-12-26T15:10:21+00:00",
+          "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
           "id": "f8ff97e1807b",
           "title": "At least 14 elderly people killed in retirement home fire in Brazil",
           "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
@@ -711,34 +711,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "e0a3356d0391",
-          "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-          "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Andrew Gregory Health editor",
-          "published": "2026-12-25T18:06:22+00:00",
-          "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "dd8e342756b6",
-          "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Linda Geddes",
-          "published": "2026-12-25T11:00:51+00:00",
-          "summary": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a myrrh-scented candle, rather than chunks…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "e19028e5c516",
@@ -998,6 +970,6 @@
     "Nature Podcast: 503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f42c18c7ce0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }
