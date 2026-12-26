@@ -5,7 +5,7 @@
     "date": "2026-12-26",
     "date_long": "Saturday, 26 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-26T04:34+05:30",
+    "generated_at": "2026-12-26T19:00+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -17,42 +17,50 @@
       "vertical-thinking": 10,
       "medicine": 5,
       "surgery": 6,
-      "gastroenterology": 7,
-      "medical-trends": 7,
+      "gastroenterology": 8,
+      "medical-trends": 6,
       "lectures": 2,
       "related-articles": 8
     },
     "keywords": [
       {
-        "term": "patients",
+        "term": "cancer",
         "count": 7
       },
       {
-        "term": "time",
-        "count": 6
+        "term": "patients",
+        "count": 7
       },
       {
         "term": "trial",
         "count": 5
       },
       {
-        "term": "cancer",
+        "term": "time",
         "count": 5
-      },
-      {
-        "term": "disease",
-        "count": 5
-      },
-      {
-        "term": "work",
-        "count": 4
       },
       {
         "term": "cell",
         "count": 4
       },
       {
-        "term": "stat",
+        "term": "scientists",
+        "count": 4
+      },
+      {
+        "term": "study",
+        "count": 4
+      },
+      {
+        "term": "treatment",
+        "count": 4
+      },
+      {
+        "term": "bowel disease",
+        "count": 3
+      },
+      {
+        "term": "inflammatory bowel",
         "count": 3
       },
       {
@@ -60,15 +68,7 @@
         "count": 2
       },
       {
-        "term": "hospital trust",
-        "count": 2
-      },
-      {
-        "term": "issue page",
-        "count": 2
-      },
-      {
-        "term": "page december",
+        "term": "major health",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,982.00",
-        "change_pct": 1.87,
+        "display": "49,297.00",
+        "change_pct": -0.49,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,591.59",
-        "change_pct": 2.18,
+        "display": "1,576.33",
+        "change_pct": -0.52,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 25",
-    "definition": "edit · refresh · view Word of the day for December 25 Christmas beetle n (Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around Christmas time. (South Africa, regional)…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261225000000/en",
+    "word": "Word of the day for December 26",
+    "definition": "edit · refresh · view Word of the day for December 26 Christmahanukwanzakah n (US, humorous) A fictional holiday in December combining aspects of Christmas, Hanukkah, and Kwanzaa into one festival.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261226000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -363,6 +363,20 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "976ac583398e",
+          "title": "Expert consensus outlines clinical applications of confocal endomicroscopy in colorectal diseases",
+          "url": "https://www.news-medical.net/news/20261225/Expert-consensus-outlines-clinical-applications-of-confocal-endomicroscopy-in-colorectal-diseases.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-26T02:51:10+00:00",
+          "summary": "Colorectal diseases-including colorectal cancer (CRC), polyps, and inflammatory bowel disease (IBD)-impose a major health burden. CRC is the third most common malignancy worldwide, and early detection is central to reducing its burden.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
           "id": "d14299612ad3",
           "title": "Uninsured patients regain mobility through free holiday joint replacement program",
           "url": "https://www.news-medical.net/news/20261224/Uninsured-patients-regain-mobility-through-free-holiday-joint-replacement-program.aspx",
@@ -389,20 +403,6 @@
           "license": "",
           "license_url": "",
           "words": 27
-        },
-        {
-          "id": "f8dd0cb5bf32",
-          "title": "Personalized AI speeches temporarily reduce deep-rooted negative thinking patterns",
-          "url": "https://www.news-medical.net/news/20261224/Personalized-AI-speeches-temporarily-reduce-deep-rooted-negative-thinking-patterns.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-24T18:29:00+00:00",
-          "summary": "Personalized audio experiences generated by AI can temporarily quiet deep-rooted patterns of negative thinking, according to new research published by JMIR Publications in JMIR AI.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
         },
         {
           "id": "86928b7dc8fb",
@@ -524,6 +524,20 @@
           "words": 37
         },
         {
+          "id": "85eb6395f17b",
+          "title": "Scientists uncover how rare gene variants trigger Crohn's disease",
+          "url": "https://www.news-medical.net/news/20261223/Scientists-uncover-how-rare-gene-variants-trigger-Crohns-disease.aspx",
+          "source": "News-Medical – Gastroenterology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-12-23T11:03:11+00:00",
+          "summary": "​A rare form of Crohn's disease—one of the two main types of inflammatory bowel disease (IBD)—is caused by variants in a single gene, according to an international study published in Gastroenterology.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
           "id": "60ed44cef1d6",
           "title": "T cells engineered to carry a high-affinity HBV-specific T cell receptor: a potent weapon against advanced HBV-related HCC",
           "url": "http://gut.bmj.com/cgi/content/short/76/1/1?rss=1",
@@ -615,20 +629,6 @@
           "words": 9
         },
         {
-          "id": "6a49d2468fbf",
-          "title": "Opinion: Women’s health needs more than recognition. It needs science",
-          "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Sarah Temkin",
-          "published": "2026-12-24T09:30:00+00:00",
-          "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
           "id": "a6ce6c799899",
           "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
           "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
@@ -699,6 +699,20 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "f8ff97e1807b",
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-26T12:10:29+00:00",
+          "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 17
+        },
+        {
           "id": "e0a3356d0391",
           "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
           "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
@@ -755,20 +769,6 @@
           "words": 21
         },
         {
-          "id": "971151a76ec2",
-          "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-24T22:28:24+00:00",
-          "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
-        },
-        {
           "id": "8e403875b50e",
           "title": "13 Disease Briefings in 16 Months: A Peek at How RFK Jr. Spent His Time",
           "url": "https://kffhealthnews.org/public-health/rfk-jr-disease-briefings-how-he-spends-workdays/",
@@ -783,20 +783,6 @@
           "words": 40
         },
         {
-          "id": "391fab39491d",
-          "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-          "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Ruchi Kumar",
-          "published": "2026-12-24T10:00:00+00:00",
-          "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
-        },
-        {
           "id": "567e44c5a7f5",
           "title": "Why we can’t get enough of dystopian stories",
           "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
@@ -809,6 +795,20 @@
           "license": "",
           "license_url": "",
           "words": 22
+        },
+        {
+          "id": "92442ae184bf",
+          "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
+          "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
+          "source": "KFF Health News",
+          "section": "related-articles",
+          "author": "Sarah Jane Tribble",
+          "published": "2026-12-23T15:53:30+00:00",
+          "summary": "Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 25
         }
       ]
     }
