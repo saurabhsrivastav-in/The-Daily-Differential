@@ -2,20 +2,20 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-27",
-    "date_long": "Sunday, 27 December 2026",
+    "date": "2026-12-28",
+    "date_long": "Monday, 28 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-27T19:13+05:30",
+    "generated_at": "2026-12-28T04:00+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 41,
+    "total_articles": 43,
     "reading_minutes": 8,
-    "source_count": 24,
-    "full_text_count": 2,
+    "source_count": 23,
+    "full_text_count": 1,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 3,
+      "medicine": 5,
       "surgery": 5,
       "gastroenterology": 8,
       "medical-trends": 5,
@@ -28,27 +28,27 @@
         "count": 7
       },
       {
-        "term": "inflammatory bowel",
-        "count": 4
+        "term": "help",
+        "count": 5
       },
       {
         "term": "bowel disease",
         "count": 4
       },
       {
-        "term": "cell",
+        "term": "inflammatory bowel",
         "count": 4
       },
       {
-        "term": "patients",
+        "term": "found",
         "count": 4
       },
       {
-        "term": "help",
+        "term": "trial",
         "count": 4
       },
       {
-        "term": "world",
+        "term": "early",
         "count": 4
       },
       {
@@ -56,19 +56,19 @@
         "count": 3
       },
       {
-        "term": "december",
-        "count": 3
-      },
-      {
         "term": "took",
         "count": 3
       },
       {
-        "term": "major health",
-        "count": 2
+        "term": "december",
+        "count": 3
       },
       {
         "term": "health care",
+        "count": 2
+      },
+      {
+        "term": "major health",
         "count": 2
       }
     ],
@@ -104,24 +104,24 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,422.00",
-        "change_pct": 0.28,
+        "display": "49,616.00",
+        "change_pct": 1.14,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,576.84",
-        "change_pct": 0.1,
+        "display": "1,585.29",
+        "change_pct": 1.05,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Premature closure",
+    "term": "Intraoperative neuromonitoring",
     "pos": "noun",
-    "domain": "Clinical reasoning",
-    "definition": "Accepting a diagnosis before it has been fully verified, so that other possibilities are never considered.",
+    "domain": "Surgery",
+    "definition": "Real-time electrophysiological monitoring of nerves and the spinal cord during an operation to prevent injury.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -223,6 +223,20 @@
           "words": 409
         },
         {
+          "id": "88963533abef",
+          "title": "Re-engaging men in HIV care: Lessons from the IDEaL trial",
+          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005294",
+          "source": "PLOS Medicine",
+          "section": "vertical-thinking",
+          "author": "Aaloke Mody",
+          "published": "2026-12-18T14:00:00+00:00",
+          "summary": "by Kombatende Sikombe, Aaloke Mody The Identifying Efficient Linkage Strategies for Men (IDEaL) trial shows that re-engaging men in HIV care may depend less on where antiretroviral therapy is delivered and more on how men seeking care are received.",
+          "full_html": null,
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 39
+        },
+        {
           "id": "3474e3ee5499",
           "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer",
           "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue",
@@ -235,20 +249,6 @@
           "license": "",
           "license_url": "",
           "words": 14
-        },
-        {
-          "id": "c40f09ffaf53",
-          "title": "A surviving beta cell subpopulation enriched in patients with T1D",
-          "url": "https://elifesciences.org/articles/112006",
-          "source": "eLife – Medicine",
-          "section": "vertical-thinking",
-          "author": "kevan.herold@yale.edu (Zuzuna Tobiasova)",
-          "published": "2026-12-16T00:00:00+00:00",
-          "summary": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset.",
-          "full_html": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset. Studying these surviving cells is challenging, and thus how they escape immune killing remains poorly understood. Here, we applied a gene regulatory network inference-based clustering approach on existing islet scRNAseq data from cadaveric donors with T1D, autoantibody-positive donors at risk for T1D, and non-diabetic donors to analyze beta cells from patients with established T1D. This approach identified a novel beta cell subtype enriched in T1D donors defined by the activity of several transcription factors which have well-characterized roles in beta cell survival, most notably IRF1. We found increased expression of immunomodulatory genes (e.g. <i>SOCS1/3</i>, <i>HLA-E</i>) as well as decreased expression of autoantigens and secretory genes, suggesting loss of cellular identity. We identified inflammatory cytokines as a driver of this phenotype by reanalyzing public data from primary human beta cells stimulated with inflammatory cytokines in vitro. We find a similar transcriptional program active in a subset of alpha cells, consistent with cell-extrinsic inflammatory cytokine signaling in vivo. We additionally use immunofluorescence to validate these findings. Overall, this study defines the features of surviving beta cells in patients with T1D, revealing several genes and pathways active in these cells as potential targets for T1D prevention and reversal.",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 228
         },
         {
           "id": "1e46b62ffdbb",
@@ -286,18 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "c17a49148f65",
-          "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "id": "d66b264cfd4e",
+          "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-26T13:54:53+00:00",
-          "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+          "published": "2026-12-27T16:03:59+00:00",
+          "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 44
+        },
+        {
+          "id": "e16c4b036426",
+          "title": "Blocking just one protein supercharges the immune system against cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-27T01:41:20+00:00",
+          "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 37
+        },
+        {
+          "id": "85adabc87153",
+          "title": "Autism’s many genetic causes may share a surprising biological connection",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-27T00:46:06+00:00",
+          "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
         },
         {
           "id": "8122341a9ad8",
@@ -643,18 +671,46 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "1c11407a592d",
-          "title": "Nostalgia is in – but constantly hankering for the past has made me miserable",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/nostalgia-is-in-but-constantly-hankering-for-the-past-has-made-me-miserable",
-          "source": "The Guardian – Health",
+          "id": "4cc88245fbc9",
+          "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+          "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
           "section": "related-articles",
-          "author": "Patrick Smith",
-          "published": "2026-12-27T12:00:51+00:00",
-          "summary": "The 90s and 00s are undergoing a rose-tinted revival, but for me looking back has always been painful. Can I learn to break the cycle and find happiness in the here and now? On my fourth birthday, I had a meltdown.",
+          "author": "",
+          "published": "2026-12-27T21:37:11+00:00",
+          "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 41
+          "words": 15
+        },
+        {
+          "id": "5a3b93d83b4f",
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "The Associated Press",
+          "published": "2026-12-27T19:07:38+00:00",
+          "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
+        },
+        {
+          "id": "1e43075247db",
+          "title": "How snacks are attempting a healthy makeover with a protein injection",
+          "url": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Esther Addley",
+          "published": "2026-12-27T16:20:42+00:00",
+          "summary": "Some experts worry consumers are paying a heavy premium to meet a need many don’t have There are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "229195b05035",
@@ -671,20 +727,6 @@
           "words": 26
         },
         {
-          "id": "56e6bbd69a49",
-          "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-          "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Life Kit",
-          "published": "2026-12-27T10:01:00+00:00",
-          "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 35
-        },
-        {
           "id": "7655249f4d97",
           "title": "Why 2027 could be a bumpy year for NI's health service",
           "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
@@ -697,20 +739,6 @@
           "license": "",
           "license_url": "",
           "words": 20
-        },
-        {
-          "id": "f8ff97e1807b",
-          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-26T12:10:29+00:00",
-          "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 17
         },
         {
           "id": "8e403875b50e",
@@ -918,17 +946,11 @@
       "license": "",
       "license_url": "",
       "full_text": false
-    },
-    {
-      "name": "eLife – Medicine",
-      "site": "https://elifesciences.org",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "full_text": true
     }
   ],
   "errors": [
     "Nature Medicine: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nm.rss",
+    "eLife – Medicine: feed contained no entries",
     "NIH – News Releases: 403 Client Error: Forbidden for url: https://www.nih.gov/news-events/news-releases/rss.xml",
     "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
     "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
