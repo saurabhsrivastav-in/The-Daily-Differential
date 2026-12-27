@@ -5,17 +5,17 @@
     "date": "2026-12-27",
     "date_long": "Sunday, 27 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-27T03:40+05:30",
+    "generated_at": "2026-12-27T19:13+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 43,
+    "total_articles": 41,
     "reading_minutes": 8,
     "source_count": 24,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 5,
+      "medicine": 3,
       "surgery": 5,
       "gastroenterology": 8,
       "medical-trends": 5,
@@ -28,19 +28,19 @@
         "count": 7
       },
       {
-        "term": "trial",
-        "count": 5
+        "term": "inflammatory bowel",
+        "count": 4
       },
       {
-        "term": "patients",
-        "count": 5
+        "term": "bowel disease",
+        "count": 4
       },
       {
         "term": "cell",
         "count": 4
       },
       {
-        "term": "time",
+        "term": "patients",
         "count": 4
       },
       {
@@ -48,27 +48,27 @@
         "count": 4
       },
       {
-        "term": "inflammatory bowel",
-        "count": 3
-      },
-      {
-        "term": "bowel disease",
-        "count": 3
+        "term": "world",
+        "count": 4
       },
       {
         "term": "stat",
         "count": 3
       },
       {
-        "term": "work",
+        "term": "december",
         "count": 3
       },
       {
-        "term": "health care",
-        "count": 2
+        "term": "took",
+        "count": 3
       },
       {
         "term": "major health",
+        "count": 2
+      },
+      {
+        "term": "health care",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,340.00",
-        "change_pct": -1.58,
+        "display": "49,422.00",
+        "change_pct": 0.28,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,577.90",
-        "change_pct": -1.44,
+        "display": "1,576.84",
+        "change_pct": 0.1,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 26",
-    "definition": "edit · refresh · view Word of the day for December 26 Christmahanukwanzakah n (US, humorous) A fictional holiday in December combining aspects of Christmas, Hanukkah, and Kwanzaa into one festival.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261226000000/en",
+    "word": "Word of the day for December 27",
+    "definition": "edit · refresh · view Word of the day for December 27 go brrr v (intransitive, originally and chiefly US, Internet slang, humorous, all inflections rare except go brrr) Of a money printer (“notional 'printer' representing a government's ability to…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261227000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -300,34 +300,6 @@
           "words": 42
         },
         {
-          "id": "1c532e105ab8",
-          "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-25T12:33:38+00:00",
-          "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 44
-        },
-        {
-          "id": "525b352c8c76",
-          "title": "Ozempic may become less effective every time you stop and restart it",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-25T08:56:25+00:00",
-          "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 30
-        },
-        {
           "id": "8122341a9ad8",
           "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
           "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
@@ -468,20 +440,6 @@
           "words": 45
         },
         {
-          "id": "2e918646667c",
-          "title": "[Correspondence] The PROFILE trial after 5 years",
-          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00275-X/fulltext?rss=yes",
-          "source": "The Lancet Gastroenterology & Hepatology",
-          "section": "gastroenterology",
-          "author": "Arno R Bourgonje, Marijn C Visschedijk, Eleonora A M Festen, Gerard Dijkstra",
-          "published": "2027-01-01T00:00:00+00:00",
-          "summary": "We congratulate Nurulamin M Noor and colleagues on reporting the 5-year PROFILE follow-up data.1 Previously, we highlighted the absence of long-term evidence.2 Now, the lower rates of abdominal surgery, disease progression, and hospital admission support long-term benefit of an immediate top-down infliximab plus immunomodulator strategy.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
           "id": "300b2a0555ee",
           "title": "Beyond good and bad: context-dependent effects of gut microbial metabolites on CAR-T cell therapy",
           "url": "https://www.gastrojournal.org/article/S0016-5085(26)07943-6/fulltext?rss=yes",
@@ -522,6 +480,20 @@
           "license": "",
           "license_url": "",
           "words": 31
+        },
+        {
+          "id": "431d8738baa1",
+          "title": "Hepatokine DPP4 flares gut inflammation during MASLD-comorbid-IBD",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07942-4/fulltext?rss=yes",
+          "source": "Gastroenterology (AGA)",
+          "section": "gastroenterology",
+          "author": "Mohammad Athar, Ratulananda Bhadury, Chayanika Gogoi, Prity Kumari, Pooja Mishra, Manisha Yadav, Vasundhra Bindal, Mukesh Singh, Abhishak Gupta, Jaswinder Singh Maras, Vineet Ahuja, Devram S. Ghorpade",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "Epidemiological and clinical studies highlight an increased incidence of inflammatory bowel disease (IBD) paralleling metabolic dysfunction syndrome. The hepatic endocrine system, a signalling network via hepatokines has been recognised as a driver of metabolic comorbidities.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
         },
         {
           "id": "60ed44cef1d6",
@@ -671,32 +643,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "6ec1bbf3b1af",
-          "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-          "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+          "id": "1c11407a592d",
+          "title": "Nostalgia is in – but constantly hankering for the past has made me miserable",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/nostalgia-is-in-but-constantly-hankering-for-the-past-has-made-me-miserable",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Phillip Inman",
-          "published": "2026-12-26T16:00:26+00:00",
-          "summary": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year plan Successive governments have run scared of tackling Britain’s drug epidemic, and it’s harming the economy.",
+          "author": "Patrick Smith",
+          "published": "2026-12-27T12:00:51+00:00",
+          "summary": "The 90s and 00s are undergoing a rose-tinted revival, but for me looking back has always been painful. Can I learn to break the cycle and find happiness in the here and now? On my fourth birthday, I had a meltdown.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 34
+          "words": 41
         },
         {
-          "id": "1963134254e9",
-          "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+          "id": "229195b05035",
+          "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
           "source": "NPR – Health",
           "section": "related-articles",
-          "author": "Marc Silver",
-          "published": "2026-12-26T15:10:21+00:00",
-          "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+          "author": "Aaron Bolton",
+          "published": "2026-12-27T12:00:00+00:00",
+          "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 27
+          "words": 26
+        },
+        {
+          "id": "56e6bbd69a49",
+          "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+          "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Life Kit",
+          "published": "2026-12-27T10:01:00+00:00",
+          "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 35
+        },
+        {
+          "id": "7655249f4d97",
+          "title": "Why 2027 could be a bumpy year for NI's health service",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-27T09:28:35+00:00",
+          "summary": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
         },
         {
           "id": "f8ff97e1807b",
@@ -711,34 +711,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "e19028e5c516",
-          "title": "Cases of flu, COVID and RSV are rising. What you need to know",
-          "url": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Rob Stein",
-          "published": "2026-12-25T09:46:26+00:00",
-          "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
-        },
-        {
-          "id": "144c849b753e",
-          "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-25T00:06:55+00:00",
-          "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
         },
         {
           "id": "8e403875b50e",
@@ -970,6 +942,6 @@
     "Nature Podcast: 503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f42c18c7ce0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
