@@ -5,46 +5,46 @@
     "date": "2026-12-28",
     "date_long": "Monday, 28 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-28T04:00+05:30",
+    "generated_at": "2026-12-28T22:30+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 43,
+    "total_articles": 44,
     "reading_minutes": 8,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
-      "surgery": 5,
+      "surgery": 4,
       "gastroenterology": 8,
-      "medical-trends": 5,
+      "medical-trends": 7,
       "lectures": 2,
       "related-articles": 8
     },
     "keywords": [
       {
         "term": "cancer",
+        "count": 8
+      },
+      {
+        "term": "disease",
         "count": 7
       },
       {
-        "term": "help",
-        "count": 5
-      },
-      {
-        "term": "bowel disease",
-        "count": 4
-      },
-      {
-        "term": "inflammatory bowel",
-        "count": 4
-      },
-      {
-        "term": "found",
-        "count": 4
+        "term": "patients",
+        "count": 6
       },
       {
         "term": "trial",
+        "count": 5
+      },
+      {
+        "term": "access",
+        "count": 4
+      },
+      {
+        "term": "help",
         "count": 4
       },
       {
@@ -52,23 +52,23 @@
         "count": 4
       },
       {
-        "term": "stat",
-        "count": 3
-      },
-      {
-        "term": "took",
-        "count": 3
-      },
-      {
-        "term": "december",
-        "count": 3
+        "term": "associated",
+        "count": 4
       },
       {
         "term": "health care",
         "count": 2
       },
       {
-        "term": "major health",
+        "term": "journal medicine",
+        "count": 2
+      },
+      {
+        "term": "page december",
+        "count": 2
+      },
+      {
+        "term": "issue page",
         "count": 2
       }
     ],
@@ -76,43 +76,43 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9350",
-        "change_pct": -0.16,
+        "display": "0.9366",
+        "change_pct": 0.17,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7828",
-        "change_pct": -0.1,
+        "display": "0.7824",
+        "change_pct": -0.05,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "92.89",
-        "change_pct": 0.04,
+        "display": "93.50",
+        "change_pct": 0.66,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "161.95",
-        "change_pct": 0.12,
+        "display": "162.57",
+        "change_pct": 0.38,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,616.00",
-        "change_pct": 1.14,
+        "display": "48,572.00",
+        "change_pct": -2.62,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,585.29",
-        "change_pct": 1.05,
+        "display": "1,543.83",
+        "change_pct": -3.2,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 27",
-    "definition": "edit · refresh · view Word of the day for December 27 go brrr v (intransitive, originally and chiefly US, Internet slang, humorous, all inflections rare except go brrr) Of a money printer (“notional 'printer' representing a government's ability to…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261227000000/en",
+    "word": "Word of the day for December 28",
+    "definition": "edit · refresh · view Word of the day for December 28 overtop adv (now chiefly Canada, US) Over the top of; over; also, above the head; overhead. overtop v (transitive) To be higher than or rise over the top…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261228000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -363,32 +363,18 @@
       "kicker": "The Theatre",
       "articles": [
         {
-          "id": "87081aa2bef8",
-          "title": "Flexible nerve cuff could help restore bladder and bowel function after spinal injury",
-          "url": "https://www.news-medical.net/news/20261226/Flexible-nerve-cuff-could-help-restore-bladder-and-bowel-function-after-spinal-injury.aspx",
+          "id": "a2ebc2e60505",
+          "title": "Colorectal cancer patients with more of these gut bacteria tended to live longer",
+          "url": "https://www.news-medical.net/news/20261227/Colorectal-cancer-patients-with-more-of-these-gut-bacteria-tended-to-live-longer.aspx",
           "source": "News-Medical – Surgery",
           "section": "surgery",
           "author": "",
-          "published": "2026-12-26T14:40:26+00:00",
-          "summary": "Researchers have developed a flexible nerve 'cuff' that could one day help restore independent bladder and bowel function in people who have been paralyzed following a spinal cord injury.",
+          "published": "2026-12-28T01:07:00+00:00",
+          "summary": "Among patients with colorectal cancer, greater abundance of Bacteroides was associated with longer survival, while higher Dialister levels were linked to increased mortality later in follow-up.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
-        },
-        {
-          "id": "976ac583398e",
-          "title": "Expert consensus outlines clinical applications of confocal endomicroscopy in colorectal diseases",
-          "url": "https://www.news-medical.net/news/20261225/Expert-consensus-outlines-clinical-applications-of-confocal-endomicroscopy-in-colorectal-diseases.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-26T02:51:00+00:00",
-          "summary": "Colorectal diseases-including colorectal cancer (CRC), polyps, and inflammatory bowel disease (IBD)-impose a major health burden. CRC is the third most common malignancy worldwide, and early detection is central to reducing its burden.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 32
+          "words": 26
         },
         {
           "id": "86928b7dc8fb",
@@ -468,13 +454,41 @@
           "words": 45
         },
         {
-          "id": "300b2a0555ee",
-          "title": "Beyond good and bad: context-dependent effects of gut microbial metabolites on CAR-T cell therapy",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07943-6/fulltext?rss=yes",
+          "id": "2e918646667c",
+          "title": "[Correspondence] The PROFILE trial after 5 years",
+          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00275-X/fulltext?rss=yes",
+          "source": "The Lancet Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Arno R Bourgonje, Marijn C Visschedijk, Eleonora A M Festen, Gerard Dijkstra",
+          "published": "2027-01-01T00:00:00+00:00",
+          "summary": "We congratulate Nurulamin M Noor and colleagues on reporting the 5-year PROFILE follow-up data.1 Previously, we highlighted the absence of long-term evidence.2 Now, the lower rates of abdominal surgery, disease progression, and hospital admission support long-term benefit of an immediate top-down infliximab plus immunomodulator strategy.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
+        },
+        {
+          "id": "4ee7922fe292",
+          "title": "Switching from cattle to camels could bring an unexpected health risk in Kenya",
+          "url": "https://www.news-medical.net/news/20261227/Switching-from-cattle-to-camels-could-bring-an-unexpected-health-risk-in-Kenya.aspx",
+          "source": "News-Medical – Gastroenterology",
+          "section": "gastroenterology",
+          "author": "",
+          "published": "2026-12-28T01:21:00+00:00",
+          "summary": "Across 15 Kenyan villages, each additional year of average livestock lifespan was associated with an estimated 1.6 more human Brucella infections per 1,000 susceptible residents annually.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 26
+        },
+        {
+          "id": "387697063ad0",
+          "title": "Single-cell analysis of a treatment-naïve adult IBD inception cohort identifies a Galectin-centred inflammatory module and Galectin-9 as a marker of disease activity",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07895-9/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "Margherita Ferrari, Gianluca Ianiro",
-          "published": "2026-12-25T00:00:00+00:00",
+          "author": "Matthew Leipner, Peter Rimmer, Samantha Tull, Tariq H. Iqbal, Daniel Regan-Komito, Asif J. Iqbal, Birmingham IBD Inception Consortium, Alexandra Paun, Virginie Sandrin, Jenefa Begum, Adel Abo Mansour, Anella Saviano, Naveen Sharma, Jonathan Cheesbrough, Francesco Maione, Patrick Trenkle, Achim Klein, Sabrina Danilin",
+          "published": "2026-12-28T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -482,46 +496,18 @@
           "words": 0
         },
         {
-          "id": "87c3b9d59f44",
-          "title": "Bedfont® Scientific Ltd. celebrates a decade-long partnership with Laborie",
-          "url": "https://www.news-medical.net/news/20261224/Bedfontc2ae-Scientific-Ltd-celebrates-a-decade-long-partnership-with-Laborie.aspx",
-          "source": "News-Medical – Gastroenterology",
-          "section": "gastroenterology",
-          "author": "",
-          "published": "2026-12-24T12:15:00+00:00",
-          "summary": "2016 was a significant year for Bedfont®; it celebrated 40 years as a world leader in breath analysis and became a 2nd-generation family business, with Jason Smith taking over as Managing Director from his father, Trevor Smith.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
-        },
-        {
-          "id": "85eb6395f17b",
-          "title": "Scientists uncover how rare gene variants trigger Crohn's disease",
-          "url": "https://www.news-medical.net/news/20261223/Scientists-uncover-how-rare-gene-variants-trigger-Crohns-disease.aspx",
-          "source": "News-Medical – Gastroenterology",
-          "section": "gastroenterology",
-          "author": "",
-          "published": "2026-12-23T11:03:11+00:00",
-          "summary": "​A rare form of Crohn's disease—one of the two main types of inflammatory bowel disease (IBD)—is caused by variants in a single gene, according to an international study published in Gastroenterology.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "431d8738baa1",
-          "title": "Hepatokine DPP4 flares gut inflammation during MASLD-comorbid-IBD",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07942-4/fulltext?rss=yes",
+          "id": "6bf4e3077348",
+          "title": "Long-term Night Shift Work Is Associated with an Increased Risk of Inflammatory Bowel Disease",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07897-2/fulltext?rss=yes",
           "source": "Gastroenterology (AGA)",
           "section": "gastroenterology",
-          "author": "Mohammad Athar, Ratulananda Bhadury, Chayanika Gogoi, Prity Kumari, Pooja Mishra, Manisha Yadav, Vasundhra Bindal, Mukesh Singh, Abhishak Gupta, Jaswinder Singh Maras, Vineet Ahuja, Devram S. Ghorpade",
-          "published": "2026-12-23T00:00:00+00:00",
-          "summary": "Epidemiological and clinical studies highlight an increased incidence of inflammatory bowel disease (IBD) paralleling metabolic dysfunction syndrome. The hepatic endocrine system, a signalling network via hepatokines has been recognised as a driver of metabolic comorbidities.",
+          "author": "Jianhui Zhao, Guirong Yu, Jie Chen, Erxu Xue, Jiawei Geng, Jingwen Liu, Jingyu Ye, Judith Wellens, Rahul Kalla, Nicholas Ventham, Simon S.M. Chan, Jonas Halfvarson, Susanna C. Larsson, Evropi Theodoratou, Jack Satsangi, Hamed Khalili, Xue Li",
+          "published": "2026-12-27T00:00:00+00:00",
+          "summary": "",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 35
+          "words": 0
         },
         {
           "id": "60ed44cef1d6",
@@ -559,6 +545,48 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "2cda574730b7",
+          "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+          "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Romila Santra",
+          "published": "2026-12-28T09:30:00+00:00",
+          "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
+        },
+        {
+          "id": "22a2f39c3001",
+          "title": "Opinion: HIV prevention is being held back by American health policy",
+          "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Richard Hughes IV",
+          "published": "2026-12-28T09:30:00+00:00",
+          "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
+        },
+        {
+          "id": "10e61ffd56e5",
+          "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+          "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Megan Molteni",
+          "published": "2026-12-28T09:30:00+00:00",
+          "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
           "id": "4e0628faa127",
           "title": "New Legislation Aims to Get Breakthrough Medtech to Patients Faster",
           "url": "https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/",
@@ -585,20 +613,6 @@
           "license": "",
           "license_url": "",
           "words": 41
-        },
-        {
-          "id": "30305a46ec73",
-          "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
-          "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Katie Palmer",
-          "published": "2026-12-24T19:00:00+00:00",
-          "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
         },
         {
           "id": "a6ce6c799899",
@@ -671,74 +685,88 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "4cc88245fbc9",
-          "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
-          "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-27T21:37:11+00:00",
-          "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "5a3b93d83b4f",
-          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "The Associated Press",
-          "published": "2026-12-27T19:07:38+00:00",
-          "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
-        },
-        {
-          "id": "1e43075247db",
-          "title": "How snacks are attempting a healthy makeover with a protein injection",
-          "url": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+          "id": "1512a7422aea",
+          "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+          "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Esther Addley",
-          "published": "2026-12-27T16:20:42+00:00",
-          "summary": "Some experts worry consumers are paying a heavy premium to meet a need many don’t have There are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose…",
+          "author": "Jasper Jolly",
+          "published": "2026-12-28T14:22:56+00:00",
+          "summary": "Moves follows Treasury decision to lift tax on free ‘innovative treatments’, as UK seeks pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "229195b05035",
-          "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-          "source": "NPR – Health",
+          "id": "f252edc8b266",
+          "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
+          "url": "https://theconversation.com/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639",
+          "source": "The Conversation",
           "section": "related-articles",
-          "author": "Aaron Bolton",
-          "published": "2026-12-27T12:00:00+00:00",
-          "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+          "author": "James Trapani, Associate Lecturer of History and International Relations, Western Sydney University",
+          "published": "2026-12-28T12:47:10+00:00",
+          "summary": "Trump says it has launched strikes on a Cuban missiles program. This ramps up the US’ economic attacks on the Caribbean state.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 26
+          "words": 22
         },
         {
-          "id": "7655249f4d97",
-          "title": "Why 2027 could be a bumpy year for NI's health service",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
+          "id": "6dc9c30425c9",
+          "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-27T09:28:35+00:00",
-          "summary": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
+          "published": "2026-12-28T10:02:37+00:00",
+          "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 18
+        },
+        {
+          "id": "27bf6a4094e7",
+          "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "John Daley",
+          "published": "2026-12-28T10:00:00+00:00",
+          "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "1c61197d58df",
+          "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+          "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Marc Silver",
+          "published": "2026-12-28T10:00:00+00:00",
+          "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 38
+        },
+        {
+          "id": "131b2bc60cff",
+          "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+          "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-28T09:09:15+00:00",
+          "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 21
         },
         {
           "id": "8e403875b50e",
@@ -753,20 +781,6 @@
           "license": "",
           "license_url": "",
           "words": 40
-        },
-        {
-          "id": "567e44c5a7f5",
-          "title": "Why we can’t get enough of dystopian stories",
-          "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation",
-          "published": "2026-12-23T16:05:31+00:00",
-          "summary": "Today on The Conversation Weekly, we ask why we’re so drawn to fictional dystopias when the real world already feels increasingly bleak.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 22
         },
         {
           "id": "92442ae184bf",
