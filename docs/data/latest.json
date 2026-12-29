@@ -2,22 +2,22 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-28",
-    "date_long": "Monday, 28 December 2026",
+    "date": "2026-12-29",
+    "date_long": "Tuesday, 29 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-28T22:30+05:30",
+    "generated_at": "2026-12-29T07:30+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 44,
-    "reading_minutes": 8,
+    "total_articles": 43,
+    "reading_minutes": 7,
     "source_count": 23,
     "full_text_count": 1,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
       "surgery": 4,
-      "gastroenterology": 8,
+      "gastroenterology": 7,
       "medical-trends": 7,
       "lectures": 2,
       "related-articles": 8
@@ -25,42 +25,38 @@
     "keywords": [
       {
         "term": "cancer",
-        "count": 8
+        "count": 7
       },
       {
         "term": "disease",
         "count": 7
       },
       {
-        "term": "patients",
+        "term": "trial",
         "count": 6
       },
       {
-        "term": "trial",
+        "term": "help",
         "count": 5
       },
       {
-        "term": "access",
-        "count": 4
-      },
-      {
-        "term": "help",
-        "count": 4
-      },
-      {
-        "term": "early",
-        "count": 4
-      },
-      {
         "term": "associated",
+        "count": 5
+      },
+      {
+        "term": "patients",
+        "count": 5
+      },
+      {
+        "term": "treatment",
         "count": 4
+      },
+      {
+        "term": "major",
+        "count": 3
       },
       {
         "term": "health care",
-        "count": 2
-      },
-      {
-        "term": "journal medicine",
         "count": 2
       },
       {
@@ -69,6 +65,10 @@
       },
       {
         "term": "issue page",
+        "count": 2
+      },
+      {
+        "term": "journal medicine",
         "count": 2
       }
     ],
@@ -104,30 +104,31 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,572.00",
-        "change_pct": -2.62,
+        "display": "48,987.00",
+        "change_pct": 0.37,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,543.83",
-        "change_pct": -3.2,
+        "display": "1,573.42",
+        "change_pct": 0.53,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Intraoperative neuromonitoring",
+    "term": "Vertical thinking",
     "pos": "noun",
-    "domain": "Surgery",
-    "definition": "Real-time electrophysiological monitoring of nerves and the spinal cord during an operation to prevent injury.",
+    "domain": "Cognition",
+    "definition": "Sequential, depth-first reasoning in which each inference is justified by the last - the discipline behind a rigorous differential diagnosis - as opposed to lateral thinking, which sidesteps to new frames.",
+    "example": "Working vertically from raised troponin to mechanism, she ruled out each alternative before widening the search.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 28",
-    "definition": "edit · refresh · view Word of the day for December 28 overtop adv (now chiefly Canada, US) Over the top of; over; also, above the head; overhead. overtop v (transitive) To be higher than or rise over the top…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261228000000/en",
+    "word": "Word of the day for December 29",
+    "definition": "edit · refresh · view Word of the day for December 29 firecracker n A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce a loud bang, primarily…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261229000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -286,46 +287,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "d66b264cfd4e",
-          "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+          "id": "2b09a374e3b4",
+          "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-27T16:03:59+00:00",
-          "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+          "published": "2026-12-28T17:07:57+00:00",
+          "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 44
+          "words": 28
         },
         {
-          "id": "e16c4b036426",
-          "title": "Blocking just one protein supercharges the immune system against cancer",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+          "id": "4db2dae7ad7c",
+          "title": "A common mineral may hold the key to shutting down gut inflammation",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-27T01:41:20+00:00",
-          "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
+          "published": "2026-12-28T15:23:23+00:00",
+          "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 37
+          "words": 39
         },
         {
-          "id": "85adabc87153",
-          "title": "Autism’s many genetic causes may share a surprising biological connection",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+          "id": "ae65ca36e93e",
+          "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-27T00:46:06+00:00",
-          "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
+          "published": "2026-12-28T14:50:22+00:00",
+          "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 38
+          "words": 21
         },
         {
           "id": "8122341a9ad8",
@@ -489,20 +490,6 @@
           "section": "gastroenterology",
           "author": "Matthew Leipner, Peter Rimmer, Samantha Tull, Tariq H. Iqbal, Daniel Regan-Komito, Asif J. Iqbal, Birmingham IBD Inception Consortium, Alexandra Paun, Virginie Sandrin, Jenefa Begum, Adel Abo Mansour, Anella Saviano, Naveen Sharma, Jonathan Cheesbrough, Francesco Maione, Patrick Trenkle, Achim Klein, Sabrina Danilin",
           "published": "2026-12-28T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "6bf4e3077348",
-          "title": "Long-term Night Shift Work Is Associated with an Increased Risk of Inflammatory Bowel Disease",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(26)07897-2/fulltext?rss=yes",
-          "source": "Gastroenterology (AGA)",
-          "section": "gastroenterology",
-          "author": "Jianhui Zhao, Guirong Yu, Jie Chen, Erxu Xue, Jiawei Geng, Jingwen Liu, Jingyu Ye, Judith Wellens, Rahul Kalla, Nicholas Ventham, Simon S.M. Chan, Jonas Halfvarson, Susanna C. Larsson, Evropi Theodoratou, Jack Satsangi, Hamed Khalili, Xue Li",
-          "published": "2026-12-27T00:00:00+00:00",
           "summary": "",
           "full_html": null,
           "license": "",
@@ -685,32 +672,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "1512a7422aea",
-          "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-          "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Jasper Jolly",
-          "published": "2026-12-28T14:22:56+00:00",
-          "summary": "Moves follows Treasury decision to lift tax on free ‘innovative treatments’, as UK seeks pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "f252edc8b266",
-          "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
-          "url": "https://theconversation.com/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639",
+          "id": "70e48da1a5c1",
+          "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+          "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
           "source": "The Conversation",
           "section": "related-articles",
-          "author": "James Trapani, Associate Lecturer of History and International Relations, Western Sydney University",
-          "published": "2026-12-28T12:47:10+00:00",
-          "summary": "Trump says it has launched strikes on a Cuban missiles program. This ramps up the US’ economic attacks on the Caribbean state.",
+          "author": "Alan McPherson, Professor of History, Temple University",
+          "published": "2026-12-28T23:34:29+00:00",
+          "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of: ‘They will do as we say.’",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 27
+        },
+        {
+          "id": "b8840b6eecaa",
+          "title": "New blood test can detect changes associated with Alzheimer's disease",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Jon Hamilton",
+          "published": "2026-12-28T22:04:32+00:00",
+          "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 29
+        },
+        {
+          "id": "f7d43cd77201",
+          "title": "I travelled six hours a day to watch my husband die",
+          "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-28T21:34:45+00:00",
+          "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "b4aa9223963a",
+          "title": "Online alcohol detox programme is flawed | Letters",
+          "url": "https://www.theguardian.com/society/2026/dec/28/online-alcohol-detox-programme-is-flawed",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Guardian Staff",
+          "published": "2026-12-28T17:05:42+00:00",
+          "summary": "Peter Hart and Giovanni Musella respond to an NHS trial of an Australian treatment scheme I read with interest your article on the NHS trial of Clean Slate’s home detox programme (NHS to trial ‘game-changing’ treatment for alcohol dependence, 19 December).",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
         },
         {
           "id": "6dc9c30425c9",
@@ -739,34 +754,6 @@
           "license": "",
           "license_url": "",
           "words": 31
-        },
-        {
-          "id": "1c61197d58df",
-          "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-          "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Marc Silver",
-          "published": "2026-12-28T10:00:00+00:00",
-          "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 38
-        },
-        {
-          "id": "131b2bc60cff",
-          "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-          "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-28T09:09:15+00:00",
-          "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
         },
         {
           "id": "8e403875b50e",
