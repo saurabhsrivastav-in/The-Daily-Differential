@@ -2,30 +2,30 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-29",
-    "date_long": "Tuesday, 29 December 2026",
+    "date": "2026-12-30",
+    "date_long": "Wednesday, 30 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-29T20:45+05:30",
+    "generated_at": "2026-12-30T05:18+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 44,
+    "total_articles": 47,
     "reading_minutes": 8,
-    "source_count": 23,
+    "source_count": 26,
     "full_text_count": 1,
     "per_section": {
-      "vertical-thinking": 9,
+      "vertical-thinking": 10,
       "medicine": 5,
       "surgery": 6,
       "gastroenterology": 8,
-      "medical-trends": 6,
+      "medical-trends": 8,
       "lectures": 2,
       "related-articles": 8
     },
     "keywords": [
       {
         "term": "health",
-        "count": 10
+        "count": 8
       },
       {
         "term": "cancer",
@@ -36,39 +36,39 @@
         "count": 7
       },
       {
-        "term": "trial",
-        "count": 5
-      },
-      {
-        "term": "associated",
-        "count": 5
-      },
-      {
-        "term": "help",
-        "count": 5
-      },
-      {
         "term": "treatment",
-        "count": 4
+        "count": 6
+      },
+      {
+        "term": "risk",
+        "count": 6
+      },
+      {
+        "term": "patients",
+        "count": 5
       },
       {
         "term": "drug",
         "count": 4
       },
       {
-        "term": "issue page",
+        "term": "research",
+        "count": 4
+      },
+      {
+        "term": "online december",
+        "count": 3
+      },
+      {
+        "term": "published online",
+        "count": 3
+      },
+      {
+        "term": "medicine published",
         "count": 2
       },
       {
-        "term": "journal medicine",
-        "count": 2
-      },
-      {
-        "term": "volume issue",
-        "count": 2
-      },
-      {
-        "term": "england journal",
+        "term": "nature medicine",
         "count": 2
       }
     ],
@@ -104,25 +104,25 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,173.00",
-        "change_pct": -0.72,
+        "display": "48,061.00",
+        "change_pct": -2.16,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,543.63",
-        "change_pct": 0.27,
+        "display": "1,536.89",
+        "change_pct": -2.55,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Vertical thinking",
+    "term": "Differential diagnosis",
     "pos": "noun",
-    "domain": "Cognition",
-    "definition": "Sequential, depth-first reasoning in which each inference is justified by the last - the discipline behind a rigorous differential diagnosis - as opposed to lateral thinking, which sidesteps to new frames.",
-    "example": "Working vertically from raised troponin to mechanism, she ruled out each alternative before widening the search.",
+    "domain": "Clinical reasoning",
+    "definition": "A ranked list of the conditions that could explain a patient's findings, narrowed by history, examination and tests.",
+    "example": "Chest pain has a differential that runs from reflux to pulmonary embolism.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -182,6 +182,20 @@
           "words": 19
         },
         {
+          "id": "b6c37a098b03",
+          "title": "Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
+          "url": "https://www.nature.com/articles/s41591-026-04865-x",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Yakeel T. Quiroz",
+          "published": "2026-12-21T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 21 December 2026; doi:10.1038/s41591-026-04865-x Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
           "id": "ce4e31d5fdc3",
           "title": "[Editorial] Science cannot be judged by volume or speed",
           "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes",
@@ -210,20 +224,6 @@
           "words": 409
         },
         {
-          "id": "88963533abef",
-          "title": "Re-engaging men in HIV care: Lessons from the IDEaL trial",
-          "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005294",
-          "source": "PLOS Medicine",
-          "section": "vertical-thinking",
-          "author": "Aaloke Mody",
-          "published": "2026-12-18T14:00:00+00:00",
-          "summary": "by Kombatende Sikombe, Aaloke Mody The Identifying Efficient Linkage Strategies for Men (IDEaL) trial shows that re-engaging men in HIV care may depend less on where antiretroviral therapy is delivered and more on how men seeking care are received.",
-          "full_html": null,
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "words": 39
-        },
-        {
           "id": "3474e3ee5499",
           "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer",
           "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue",
@@ -236,6 +236,20 @@
           "license": "",
           "license_url": "",
           "words": 14
+        },
+        {
+          "id": "b65654ba2d88",
+          "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+          "url": "https://www.nature.com/articles/s41591-026-04802-y",
+          "source": "Nature Medicine",
+          "section": "vertical-thinking",
+          "author": "Stephan Grupp",
+          "published": "2026-12-15T00:00:00+00:00",
+          "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46…",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 45
         },
         {
           "id": "1e46b62ffdbb",
@@ -273,6 +287,34 @@
       "kicker": "The Clinic",
       "articles": [
         {
+          "id": "fdc7896ae18d",
+          "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-29T16:28:00+00:00",
+          "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "56613ef1b62d",
+          "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2026-12-29T09:46:34+00:00",
+          "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
           "id": "2b09a374e3b4",
           "title": "How just 20 minutes of meditation could help you make fewer mistakes",
           "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
@@ -285,34 +327,6 @@
           "license": "",
           "license_url": "",
           "words": 28
-        },
-        {
-          "id": "4db2dae7ad7c",
-          "title": "A common mineral may hold the key to shutting down gut inflammation",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-28T15:23:23+00:00",
-          "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
-          "id": "ae65ca36e93e",
-          "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-28T14:50:22+00:00",
-          "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 21
         },
         {
           "id": "8122341a9ad8",
@@ -469,20 +483,6 @@
           "words": 45
         },
         {
-          "id": "2e918646667c",
-          "title": "[Correspondence] The PROFILE trial after 5 years",
-          "url": "https://www.thelancet.com/journals/langas/article/PIIS2468-1253(26)00275-X/fulltext?rss=yes",
-          "source": "The Lancet Gastroenterology & Hepatology",
-          "section": "gastroenterology",
-          "author": "Arno R Bourgonje, Marijn C Visschedijk, Eleonora A M Festen, Gerard Dijkstra",
-          "published": "2027-01-01T00:00:00+00:00",
-          "summary": "We congratulate Nurulamin M Noor and colleagues on reporting the 5-year PROFILE follow-up data.1 Previously, we highlighted the absence of long-term evidence.2 Now, the lower rates of abdominal surgery, disease progression, and hospital admission support long-term benefit of an immediate top-down infliximab plus immunomodulator strategy.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
           "id": "cc06cc6a7082",
           "title": "VPS34 Loss Disrupts Prostaglandin-E2 Metabolism to Destabilize ATG16L1 and Drives Crohn’s Disease Like Pathology",
           "url": "https://www.gastrojournal.org/article/S0016-5085(26)07940-0/fulltext?rss=yes",
@@ -523,6 +523,20 @@
           "license": "",
           "license_url": "",
           "words": 26
+        },
+        {
+          "id": "fc9c4125a652",
+          "title": "From fundamental knowledge to clinical research: intertwined steps forward in the gut microbiome",
+          "url": "https://www.nature.com/articles/s41575-026-01301-w",
+          "source": "Nature Reviews Gastroenterology & Hepatology",
+          "section": "gastroenterology",
+          "author": "Gianluca Ianiro",
+          "published": "2026-12-21T00:00:00+00:00",
+          "summary": "Nature Reviews Gastroenterology & Hepatology, Published online: 21 December 2026; doi:10.1038/s41575-026-01301-w Some of the key microbiome research in 2026 spanned the evolutionary history of our microbial community, mechanisms of antitumour immunity, and clinical interventions.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
         },
         {
           "id": "60ed44cef1d6",
@@ -616,6 +630,34 @@
           "words": 41
         },
         {
+          "id": "23690c643184",
+          "title": "Prognostic value of mRNA measurable residual disease during and after high-risk neuroblastoma treatment: systematic review and meta-analysis",
+          "url": "https://www.nature.com/articles/s41598-026-82893-w",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-24T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "c4a1413b93ad",
+          "title": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis",
+          "url": "https://www.nature.com/articles/s41598-026-77939-y",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-24T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
           "id": "a6ce6c799899",
           "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
           "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
@@ -686,18 +728,46 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "642a2208daf5",
-          "title": "Health economist discusses the annual influx in gym memberships in the new year",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year",
+          "id": "f02bbaf44f97",
+          "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
           "source": "NPR – Health",
           "section": "related-articles",
-          "author": "A Martínez",
-          "published": "2026-12-29T09:44:29+00:00",
-          "summary": "NPR's A Martinez speaks with Heather Royer, a health economist at UC Santa Barbara, about the financial boom for gyms in the new year.",
+          "author": "Scott Maucione",
+          "published": "2026-12-29T22:08:49+00:00",
+          "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 24
+        },
+        {
+          "id": "97bd7aa6a99a",
+          "title": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Gaby Hinsliff",
+          "published": "2026-12-29T16:00:04+00:00",
+          "summary": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
+          "id": "8e7437cb9d64",
+          "title": "Study examines the effect of ICE raids on healthcare providers",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6084166/study-examines-the-effect-of-ice-raids-on-health-care-providers",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "John Daley",
+          "published": "2026-12-29T09:44:39+00:00",
+          "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
         },
         {
           "id": "f7d43cd77201",
@@ -712,20 +782,6 @@
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "55797beeb190",
-          "title": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Polly Toynbee",
-          "published": "2026-12-29T06:00:43+00:00",
-          "summary": "We had it all – and we made sure we kept it. My peers became wealthier and healthier, but never gave a thought to those coming after us • Tell us: do you agree that 80-year-olds are the luckiest generation?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 40
         },
         {
           "id": "6620453c2c56",
@@ -754,20 +810,6 @@
           "license": "",
           "license_url": "",
           "words": 27
-        },
-        {
-          "id": "b8840b6eecaa",
-          "title": "New blood test can detect changes associated with Alzheimer's disease",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Jon Hamilton",
-          "published": "2026-12-28T22:04:32+00:00",
-          "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 29
         },
         {
           "id": "8e403875b50e",
@@ -872,6 +914,27 @@
       "full_text": false
     },
     {
+      "name": "Nature Medicine",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature Reviews Gastroenterology & Hepatology",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
+      "name": "Nature – Medical Research",
+      "site": "https://www.nature.com",
+      "license": "",
+      "license_url": "",
+      "full_text": false
+    },
+    {
       "name": "News-Medical – Gastroenterology",
       "site": "https://www.news-medical.net",
       "license": "",
@@ -964,19 +1027,16 @@
     }
   ],
   "errors": [
-    "Nature Medicine: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nm.rss",
     "eLife – Medicine: feed contained no entries",
     "NIH – News Releases: 403 Client Error: Forbidden for url: https://www.nih.gov/news-events/news-releases/rss.xml",
     "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
     "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
     "ScienceDaily – Surgery: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/surgery.xml",
     "Fierce Biotech – Medtech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/medtech/rss/xml",
-    "BMC Surgery: 503 Server Error: Backend is unhealthy for url: https://bmcsurg.biomedcentral.com/articles/most-recent/rss.xml",
-    "Nature Reviews Gastroenterology & Hepatology: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nrgastro.rss",
+    "BMC Surgery: feed contained no entries",
     "ScienceDaily – Digestive Disorders: 404 Client Error: Not Found for url: https://www.sciencedaily.com/rss/health_medicine/digestive_disorders.xml",
     "Healthcare IT News: 403 Client Error: Forbidden for url: https://www.healthcareitnews.com/feed",
-    "Nature – Medical Research: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/subjects/medical-research.rss",
-    "Nature Podcast: 503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nature/podcast/current",
+    "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
     "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
