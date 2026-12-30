@@ -5,7 +5,7 @@
     "date": "2026-12-30",
     "date_long": "Wednesday, 30 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-30T05:18+05:30",
+    "generated_at": "2026-12-30T20:04+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -25,42 +25,42 @@
     "keywords": [
       {
         "term": "health",
-        "count": 8
-      },
-      {
-        "term": "cancer",
-        "count": 8
+        "count": 9
       },
       {
         "term": "disease",
         "count": 7
       },
       {
+        "term": "cancer",
+        "count": 7
+      },
+      {
         "term": "treatment",
-        "count": 6
-      },
-      {
-        "term": "risk",
-        "count": 6
-      },
-      {
-        "term": "patients",
         "count": 5
       },
       {
-        "term": "drug",
+        "term": "trial",
         "count": 4
       },
       {
-        "term": "research",
+        "term": "cell",
         "count": 4
       },
       {
-        "term": "online december",
-        "count": 3
+        "term": "risk",
+        "count": 4
+      },
+      {
+        "term": "help",
+        "count": 4
       },
       {
         "term": "published online",
+        "count": 3
+      },
+      {
+        "term": "online december",
         "count": 3
       },
       {
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,061.00",
-        "change_pct": -2.16,
+        "display": "48,930.00",
+        "change_pct": 0.85,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,536.89",
-        "change_pct": -2.55,
+        "display": "1,586.73",
+        "change_pct": 1.84,
         "source": "CoinGecko"
       }
     ]
@@ -126,9 +126,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 29",
-    "definition": "edit · refresh · view Word of the day for December 29 firecracker n A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce a loud bang, primarily…",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261229000000/en",
+    "word": "Word of the day for December 30",
+    "definition": "edit · refresh · view Word of the day for December 30 Macca's proper n (Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261230000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -140,18 +140,18 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "439bfaec0c74",
-          "title": "3 questions about drug and addiction policy to watch",
-          "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+          "id": "314d40e97b4c",
+          "title": "8 charts that show just how broken the U.S. health insurance system really is",
+          "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Theresa Gaffney",
-          "published": "2026-12-29T09:30:00+00:00",
-          "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+          "author": "Bob Herman and J. Emory Parker",
+          "published": "2026-12-30T09:30:00+00:00",
+          "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 18
         },
         {
           "id": "bfec1f379936",
@@ -364,6 +364,20 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "193c64a7b625",
+          "title": "Bone-forming protein protects early joints yet fuels later OA sclerosis",
+          "url": "https://www.news-medical.net/news/20261230/Bone-forming-protein-protects-early-joints-yet-fuels-later-OA-sclerosis.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-30T05:14:38+00:00",
+          "summary": "Osteoarthritis (OA) involves changes in the bone beneath joint cartilage. Researchers found that Wnt1 has stage-dependent effects in mice: early activity limited bone loss, while later activity promoted bone sclerosis and worsened joint damage.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
           "id": "002e0600aaf9",
           "title": "Decoupling myogenesis and angiogenesis improves drug-screening tissue platforms",
           "url": "https://www.news-medical.net/news/20261229/Decoupling-myogenesis-and-angiogenesis-improves-drug-screening-tissue-platforms.aspx",
@@ -390,20 +404,6 @@
           "license": "",
           "license_url": "",
           "words": 24
-        },
-        {
-          "id": "a2ebc2e60505",
-          "title": "Colorectal cancer patients with more of these gut bacteria tended to live longer",
-          "url": "https://www.news-medical.net/news/20261227/Colorectal-cancer-patients-with-more-of-these-gut-bacteria-tended-to-live-longer.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-28T01:07:00+00:00",
-          "summary": "Among patients with colorectal cancer, greater abundance of Bacteroides was associated with longer survival, while higher Dialister levels were linked to increased mortality later in follow-up.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 26
         },
         {
           "id": "86928b7dc8fb",
@@ -574,32 +574,32 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "accbf86f428c",
-          "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-          "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+          "id": "c739d14fb574",
+          "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+          "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Jim Crotty",
-          "published": "2026-12-29T09:30:00+00:00",
-          "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+          "author": "Margaret Manto",
+          "published": "2026-12-30T09:30:00+00:00",
+          "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 18
         },
         {
-          "id": "9b94e9a1e625",
-          "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
-          "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+          "id": "21d667901b9e",
+          "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+          "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Katie Palmer",
-          "published": "2026-12-29T09:30:00+00:00",
-          "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+          "author": "Torie Bosch",
+          "published": "2026-12-30T09:30:00+00:00",
+          "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 22
+          "words": 25
         },
         {
           "id": "4e0628faa127",
@@ -728,18 +728,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "f02bbaf44f97",
-          "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-          "source": "NPR – Health",
+          "id": "d6e6190e7103",
+          "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
           "section": "related-articles",
-          "author": "Scott Maucione",
-          "published": "2026-12-29T22:08:49+00:00",
-          "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+          "author": "",
+          "published": "2026-12-30T10:54:55+00:00",
+          "summary": "Lis McLean MS shares her alcohol dependency story in the hope others will see support is available.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 24
+          "words": 17
+        },
+        {
+          "id": "dc568e2e3f01",
+          "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Scott Maucione",
+          "published": "2026-12-30T10:00:00+00:00",
+          "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
+        },
+        {
+          "id": "1d5125fb7e98",
+          "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+          "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Marc Silver",
+          "published": "2026-12-30T10:00:00+00:00",
+          "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
+          "id": "fa5b4f3856a2",
+          "title": "Living in my car meant I had to turn down bowel surgery",
+          "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-30T06:38:54+00:00",
+          "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 18
         },
         {
           "id": "97bd7aa6a99a",
@@ -754,48 +796,6 @@
           "license": "",
           "license_url": "",
           "words": 15
-        },
-        {
-          "id": "8e7437cb9d64",
-          "title": "Study examines the effect of ICE raids on healthcare providers",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6084166/study-examines-the-effect-of-ice-raids-on-health-care-providers",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "John Daley",
-          "published": "2026-12-29T09:44:39+00:00",
-          "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 31
-        },
-        {
-          "id": "f7d43cd77201",
-          "title": "I travelled six hours a day by bus to watch my husband die",
-          "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-29T07:10:25+00:00",
-          "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
-        },
-        {
-          "id": "6620453c2c56",
-          "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-29T03:21:17+00:00",
-          "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
         },
         {
           "id": "70e48da1a5c1",
