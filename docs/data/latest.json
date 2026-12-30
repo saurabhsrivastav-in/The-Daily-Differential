@@ -2,17 +2,17 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-30",
-    "date_long": "Wednesday, 30 December 2026",
+    "date": "2026-12-31",
+    "date_long": "Thursday, 31 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-30T20:04+05:30",
+    "generated_at": "2026-12-31T05:20+05:30",
     "is_sample": false
   },
   "dashboard": {
     "total_articles": 47,
-    "reading_minutes": 8,
-    "source_count": 26,
-    "full_text_count": 1,
+    "reading_minutes": 9,
+    "source_count": 27,
+    "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
       "medicine": 5,
@@ -28,15 +28,15 @@
         "count": 9
       },
       {
-        "term": "disease",
-        "count": 7
-      },
-      {
         "term": "cancer",
         "count": 7
       },
       {
         "term": "treatment",
+        "count": 6
+      },
+      {
+        "term": "cell",
         "count": 5
       },
       {
@@ -44,11 +44,7 @@
         "count": 4
       },
       {
-        "term": "cell",
-        "count": 4
-      },
-      {
-        "term": "risk",
+        "term": "patients",
         "count": 4
       },
       {
@@ -56,15 +52,19 @@
         "count": 4
       },
       {
-        "term": "published online",
-        "count": 3
-      },
-      {
         "term": "online december",
         "count": 3
       },
       {
-        "term": "medicine published",
+        "term": "published online",
+        "count": 3
+      },
+      {
+        "term": "work",
+        "count": 3
+      },
+      {
+        "term": "alzheimer disease",
         "count": 2
       },
       {
@@ -76,53 +76,52 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9379",
-        "change_pct": 0.14,
+        "display": "0.9437",
+        "change_pct": 0.61,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7824",
-        "change_pct": -0.01,
+        "display": "0.7875",
+        "change_pct": 0.65,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "93.58",
-        "change_pct": 0.09,
+        "display": "93.68",
+        "change_pct": 0.11,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "162.79",
-        "change_pct": 0.14,
+        "display": "162.53",
+        "change_pct": -0.16,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "48,930.00",
-        "change_pct": 0.85,
+        "display": "49,956.00",
+        "change_pct": 3.92,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,586.73",
-        "change_pct": 1.84,
+        "display": "1,591.30",
+        "change_pct": 3.56,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Differential diagnosis",
+    "term": "GLP-1 receptor agonist",
     "pos": "noun",
-    "domain": "Clinical reasoning",
-    "definition": "A ranked list of the conditions that could explain a patient's findings, narrowed by history, examination and tests.",
-    "example": "Chest pain has a differential that runs from reflux to pulmonary embolism.",
+    "domain": "Pharmacology",
+    "definition": "A drug class that mimics the gut hormone glucagon-like peptide-1 to raise insulin release, slow gastric emptying and reduce appetite; used in type 2 diabetes and obesity.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -238,6 +237,20 @@
           "words": 14
         },
         {
+          "id": "c40f09ffaf53",
+          "title": "A surviving beta cell subpopulation enriched in patients with T1D",
+          "url": "https://elifesciences.org/articles/112006",
+          "source": "eLife – Medicine",
+          "section": "vertical-thinking",
+          "author": "kevan.herold@yale.edu (Zuzuna Tobiasova)",
+          "published": "2026-12-16T00:00:00+00:00",
+          "summary": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset.",
+          "full_html": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset. Studying these surviving cells is challenging, and thus how they escape immune killing remains poorly understood. Here, we applied a gene regulatory network inference-based clustering approach on existing islet scRNAseq data from cadaveric donors with T1D, autoantibody-positive donors at risk for T1D, and non-diabetic donors to analyze beta cells from patients with established T1D. This approach identified a novel beta cell subtype enriched in T1D donors defined by the activity of several transcription factors which have well-characterized roles in beta cell survival, most notably IRF1. We found increased expression of immunomodulatory genes (e.g. <i>SOCS1/3</i>, <i>HLA-E</i>) as well as decreased expression of autoantigens and secretory genes, suggesting loss of cellular identity. We identified inflammatory cytokines as a driver of this phenotype by reanalyzing public data from primary human beta cells stimulated with inflammatory cytokines in vitro. We find a similar transcriptional program active in a subset of alpha cells, consistent with cell-extrinsic inflammatory cytokine signaling in vivo. We additionally use immunofluorescence to validate these findings. Overall, this study defines the features of surviving beta cells in patients with T1D, revealing several genes and pathways active in these cells as potential targets for T1D prevention and reversal.",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "words": 228
+        },
+        {
           "id": "b65654ba2d88",
           "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
           "url": "https://www.nature.com/articles/s41591-026-04802-y",
@@ -264,20 +277,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "724817b94b20",
-          "title": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy",
-          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2603021?af=R&rss=currentIssue",
-          "source": "NEJM",
-          "section": "vertical-thinking",
-          "author": "Ahmad Masri Martin S. Maron Ankit Bhatia Maria Luisa Peña-Peña Mark V. Sherrid Estevao Lanna Figueiredo Michael Arad Roberto Barriales-Villa Lubna Choudhury Brian L. Claggett Caroline J. Coats Edileide de Barros Correia Juan Pablo Costabel Perry M. Elliott Jorge E. Silva Enciso Pablo Garcia-Pavia Junbo Ge Sheila M. Hegde Gregory D. Lewis Renato D. Lopes Matthew W. Martinez Mathew S. Maurer Zi Michael Miao Michelle Michels Sumeet S. Mitter Jesus E. Pino Moreno Iacopo Olivotto Anjali T. Owens Steen H. Poulsen Florian Rader Ethan J. Rowin P. Christian Schulze Robert Sepp Nikhil Sikand Scott D. Solomon John A. Spertus Charles Teale Xiaoyan Zhao Punag H. Divanji Stephen B. Heitner Daniel L. Jacoby Stuart Kupfer Fady I. Malik Joel Salazar-Mendiguchía Amy Wohltman Shu Zhuo and Carolyn Y. Hothe ACACIA-HCM Investigators*",
-          "published": "2026-08-28T09:45:08+00:00",
-          "summary": "New England Journal of Medicine, Volume 395, Issue 24, Page 2412-2423, December 17, 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
         }
       ]
     },
@@ -287,46 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "fdc7896ae18d",
-          "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+          "id": "a43d9ad39ffc",
+          "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-29T16:28:00+00:00",
-          "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots.",
+          "published": "2026-12-30T14:13:57+00:00",
+          "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 31
+          "words": 45
         },
         {
-          "id": "56613ef1b62d",
-          "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+          "id": "a82d9704fae2",
+          "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-29T09:46:34+00:00",
-          "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+          "published": "2026-12-30T13:40:21+00:00",
+          "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 34
+          "words": 40
         },
         {
-          "id": "2b09a374e3b4",
-          "title": "How just 20 minutes of meditation could help you make fewer mistakes",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+          "id": "21d20f83d783",
+          "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-28T17:07:57+00:00",
-          "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+          "published": "2026-12-30T12:56:44+00:00",
+          "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 28
+          "words": 29
         },
         {
           "id": "8122341a9ad8",
@@ -728,6 +727,34 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "8b31d36d2646",
+          "title": "Black and Asian women in UK much less likely to have successful IVF, study finds",
+          "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Tobi Thomas Health and inequalities correspondent",
+          "published": "2026-12-30T23:44:12+00:00",
+          "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 42
+        },
+        {
+          "id": "67e88d84fce7",
+          "title": "Dignity lost as blood cancer patients isolate for weeks with just a commode",
+          "url": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-30T22:31:33+00:00",
+          "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
           "id": "d6e6190e7103",
           "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
           "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo?at_medium=RSS&at_campaign=rss",
@@ -768,34 +795,6 @@
           "license": "",
           "license_url": "",
           "words": 28
-        },
-        {
-          "id": "fa5b4f3856a2",
-          "title": "Living in my car meant I had to turn down bowel surgery",
-          "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2026-12-30T06:38:54+00:00",
-          "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "97bd7aa6a99a",
-          "title": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Gaby Hinsliff",
-          "published": "2026-12-29T16:00:04+00:00",
-          "summary": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 15
         },
         {
           "id": "70e48da1a5c1",
@@ -1024,10 +1023,16 @@
       "license": "",
       "license_url": "",
       "full_text": false
+    },
+    {
+      "name": "eLife – Medicine",
+      "site": "https://elifesciences.org",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "full_text": true
     }
   ],
   "errors": [
-    "eLife – Medicine: feed contained no entries",
     "NIH – News Releases: 403 Client Error: Forbidden for url: https://www.nih.gov/news-events/news-releases/rss.xml",
     "Medical News Today: 404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss",
     "Fierce Biotech: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
