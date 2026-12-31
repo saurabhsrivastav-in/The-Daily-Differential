@@ -2,10 +2,10 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2026-12-31",
-    "date_long": "Thursday, 31 December 2026",
+    "date": "2027-01-01",
+    "date_long": "Friday, 1 January 2027",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-31T20:15+05:30",
+    "generated_at": "2027-01-01T05:16+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -25,34 +25,34 @@
     "keywords": [
       {
         "term": "health",
-        "count": 9
+        "count": 10
       },
       {
         "term": "cancer",
-        "count": 7
+        "count": 8
       },
       {
-        "term": "cell",
-        "count": 5
-      },
-      {
-        "term": "help",
-        "count": 5
+        "term": "disease",
+        "count": 8
       },
       {
         "term": "treatment",
+        "count": 6
+      },
+      {
+        "term": "patients",
         "count": 5
       },
       {
-        "term": "found",
-        "count": 4
-      },
-      {
-        "term": "science",
-        "count": 4
+        "term": "rare",
+        "count": 5
       },
       {
         "term": "trial",
+        "count": 4
+      },
+      {
+        "term": "cell",
         "count": 4
       },
       {
@@ -64,11 +64,11 @@
         "count": 3
       },
       {
-        "term": "nature medicine",
+        "term": "medicine published",
         "count": 2
       },
       {
-        "term": "alzheimer disease",
+        "term": "nature medicine",
         "count": 2
       }
     ],
@@ -76,52 +76,52 @@
       {
         "label": "USD/EUR",
         "group": "Currencies",
-        "display": "0.9437",
-        "change_pct": 0.61,
+        "display": "0.9447",
+        "change_pct": 0.11,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/GBP",
         "group": "Currencies",
-        "display": "0.7875",
-        "change_pct": 0.65,
+        "display": "0.7870",
+        "change_pct": -0.06,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/INR",
         "group": "Currencies",
-        "display": "93.68",
-        "change_pct": 0.11,
+        "display": "93.53",
+        "change_pct": -0.16,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "USD/JPY",
         "group": "Currencies",
-        "display": "162.53",
-        "change_pct": -0.16,
+        "display": "162.60",
+        "change_pct": 0.04,
         "source": "ECB via Frankfurter"
       },
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "50,924.00",
-        "change_pct": 4.23,
+        "display": "49,218.00",
+        "change_pct": -1.34,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,641.83",
-        "change_pct": 3.75,
+        "display": "1,594.33",
+        "change_pct": 0.32,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "GLP-1 receptor agonist",
+    "term": "Polygenic risk score",
     "pos": "noun",
-    "domain": "Pharmacology",
-    "definition": "A drug class that mimics the gut hormone glucagon-like peptide-1 to raise insulin release, slow gastric emptying and reduce appetite; used in type 2 diabetes and obesity.",
+    "domain": "Genomics",
+    "definition": "A single number that sums the small effects of many genetic variants to estimate a person's inherited susceptibility to a disease.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -139,6 +139,48 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
+          "id": "7dcf0574e623",
+          "title": "[Editorial] Cybersecurity: a dimension of patient safety",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "The Lancet",
+          "published": "2027-01-02T00:00:00+00:00",
+          "summary": "Nearly one in seven cyber incidents globally in 2026 targeted the health sector—spanning hospitals to health insurance—according to the European Repository of Cyber Incidents. More than half of incidents have been aimed at health-related critical infrastructure including water and energy.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 40
+        },
+        {
+          "id": "922b649f0471",
+          "title": "[World Report] Medical neutrality declaration lacked health worker input",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02640-1/fulltext?rss=yes",
+          "source": "The Lancet",
+          "section": "vertical-thinking",
+          "author": "Saleyha Ahsan",
+          "published": "2027-01-02T00:00:00+00:00",
+          "summary": "Civil society organisations have criticised the development of the Declaration on Preserving Humanity in War for omitting health workers from consultation. Saleyha Ahsan reports.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 24
+        },
+        {
+          "id": "9dfaaa7ef36b",
+          "title": "Christmas flu admissions up 76% on last year, NHS data show",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101828.short?rss=1",
+          "source": "The BMJ",
+          "section": "vertical-thinking",
+          "author": "Rosa Furneaux",
+          "published": "2026-12-31T14:41:18+00:00",
+          "summary": "Daily admissions to hospital for flu over Christmas were 76% higher than last year, the latest NHS data show.An average of 4711 patients were in hospital with flu each day last week.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 32
+        },
+        {
           "id": "3982180177fb",
           "title": "Maradona: court convicts six health professionals over former footballer’s death",
           "url": "http://www.bmj.com/content/395/bmj-2026-101827.short?rss=1",
@@ -147,20 +189,6 @@
           "author": "Alessio Cozzolino",
           "published": "2026-12-31T13:11:21+00:00",
           "summary": "On 22 December 2026 a court in San Isidro, Argentina, convicted six health professionals over the death of the former footballer Diego Maradona.Judges found that the team failed to investigate signs of worsening health while Maradona was receiving care at home after neurosurgery.Three doctors received…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
-        },
-        {
-          "id": "c1eead7e0e42",
-          "title": "AI: NIH director vows to refer allegations of research fraud",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101825.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Brian Owens",
-          "published": "2026-12-31T13:10:52+00:00",
-          "summary": "Jay Bhattacharya, director of the US National Institutes of Health (NIH), says that allegations of research fraud, uncovered using AI, will be referred to authorities for action.Bhattacharya described the findings, uncovered by two scientists with AI tools, as an “avalanche” of new evidence about possible…",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -209,20 +237,6 @@
           "words": 24
         },
         {
-          "id": "ce4e31d5fdc3",
-          "title": "[Editorial] Science cannot be judged by volume or speed",
-          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02585-7/fulltext?rss=yes",
-          "source": "The Lancet",
-          "section": "vertical-thinking",
-          "author": "The Lancet",
-          "published": "2026-12-19T00:00:00+00:00",
-          "summary": "A recent report from Elsevier (The Lancet's publisher) and Jisc found that annual global research output has grown eight-fold from approximately 500 000 publications in 1975 to 4 million in 2025, and is showing no signs of slowing down.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
           "id": "d9413e47874c",
           "title": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial",
           "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005314",
@@ -263,20 +277,6 @@
           "license": "",
           "license_url": "",
           "words": 45
-        },
-        {
-          "id": "1e46b62ffdbb",
-          "title": "[Comment] OX40–OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place",
-          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01711-3/fulltext?rss=yes",
-          "source": "The Lancet",
-          "section": "vertical-thinking",
-          "author": "Maddalena Napolitano, Cataldo Patruno",
-          "published": "2026-11-30T23:30:02+00:00",
-          "summary": "The OX40–OX40 ligand (OX40L) pathway has attracted interest in atopic dermatitis because this costimulatory axis regulates T-cell activation, survival, and memory formation.1,2 The pathway promotes persistence of activated and memory T-cell populations and sustains T-cell-mediated inflammation across multiple immune pathways.3 In principle, modulating these responses…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         }
       ]
     },
@@ -286,46 +286,46 @@
       "kicker": "The Clinic",
       "articles": [
         {
-          "id": "a43d9ad39ffc",
-          "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "id": "afd61bf6be4e",
+          "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-30T14:13:57+00:00",
-          "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+          "published": "2026-12-31T14:14:30+00:00",
+          "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 37
         },
         {
-          "id": "a82d9704fae2",
-          "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+          "id": "17b1e1f185cd",
+          "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-30T13:40:21+00:00",
-          "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+          "published": "2026-12-31T10:27:35+00:00",
+          "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 40
+          "words": 33
         },
         {
-          "id": "21d20f83d783",
-          "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+          "id": "96b73c2568f6",
+          "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
           "source": "ScienceDaily – Health & Medicine",
           "section": "medicine",
           "author": "",
-          "published": "2026-12-30T12:56:44+00:00",
-          "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong.",
+          "published": "2026-12-31T04:05:50+00:00",
+          "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 29
+          "words": 37
         },
         {
           "id": "8122341a9ad8",
@@ -363,6 +363,20 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "25f72d1dd485",
+          "title": "Healthier habits linked to lower risk of three eye diseases, with one surprising exception",
+          "url": "https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-31T23:33:00+00:00",
+          "summary": "A UK Biobank study of 98,658 adults linked healthier lifestyle habits to lower risks of cataract, cataract surgery, age-related macular degeneration and diabetic retinopathy, with no clear association for glaucoma.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 30
+        },
+        {
           "id": "4528add52e15",
           "title": "Rare uterine sarcoma diagnosed after specialized tissue testing",
           "url": "https://www.news-medical.net/news/20261231/Rare-uterine-sarcoma-diagnosed-after-specialized-tissue-testing.aspx",
@@ -389,20 +403,6 @@
           "license": "",
           "license_url": "",
           "words": 27
-        },
-        {
-          "id": "193c64a7b625",
-          "title": "Bone-forming protein protects early joints yet fuels later OA sclerosis",
-          "url": "https://www.news-medical.net/news/20261230/Bone-forming-protein-protects-early-joints-yet-fuels-later-OA-sclerosis.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-30T05:14:38+00:00",
-          "summary": "Osteoarthritis (OA) involves changes in the bone beneath joint cartilage. Researchers found that Wnt1 has stage-dependent effects in mice: early activity limited bone loss, while later activity promoted bone sclerosis and worsened joint damage.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 34
         },
         {
           "id": "86928b7dc8fb",
@@ -727,18 +727,18 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "4a69fc0f08e3",
-          "title": "My ME diagnosis pushed me to understand the science behind it. Too many still think it’s ‘all in your head’ | JJ Fox",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/me-diagnosis-science-women-dismissed-medical-profession",
+          "id": "fb015ffa61d5",
+          "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "JJ Fox",
-          "published": "2026-12-31T13:00:52+00:00",
-          "summary": "People who have the illness, especially women, are routinely dismissed by the medical profession. That needs to stop Why does uncertainty about a woman’s biology so often become certainty about her psychology?",
+          "author": "Editorial",
+          "published": "2026-12-31T17:30:02+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 32
+          "words": 16
         },
         {
           "id": "1061733a6597",
@@ -769,6 +769,20 @@
           "words": 15
         },
         {
+          "id": "2128ad3113e1",
+          "title": "With few federal or state rules on kratom, counties make their own",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Michael Livingston",
+          "published": "2026-12-30T22:16:49+00:00",
+          "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
+        },
+        {
           "id": "20490e05be29",
           "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
           "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
@@ -795,20 +809,6 @@
           "license": "",
           "license_url": "",
           "words": 33
-        },
-        {
-          "id": "1d5125fb7e98",
-          "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
-          "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Marc Silver",
-          "published": "2026-12-30T10:00:00+00:00",
-          "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
         },
         {
           "id": "8e403875b50e",
@@ -1044,6 +1044,6 @@
     "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f00e18e8110>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
   ]
 }
