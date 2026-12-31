@@ -5,7 +5,7 @@
     "date": "2026-12-31",
     "date_long": "Thursday, 31 December 2026",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2026-12-31T05:20+05:30",
+    "generated_at": "2026-12-31T20:15+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -32,23 +32,27 @@
         "count": 7
       },
       {
-        "term": "treatment",
-        "count": 6
-      },
-      {
         "term": "cell",
         "count": 5
       },
       {
-        "term": "trial",
-        "count": 4
-      },
-      {
-        "term": "patients",
-        "count": 4
-      },
-      {
         "term": "help",
+        "count": 5
+      },
+      {
+        "term": "treatment",
+        "count": 5
+      },
+      {
+        "term": "found",
+        "count": 4
+      },
+      {
+        "term": "science",
+        "count": 4
+      },
+      {
+        "term": "trial",
         "count": 4
       },
       {
@@ -60,15 +64,11 @@
         "count": 3
       },
       {
-        "term": "work",
-        "count": 3
-      },
-      {
-        "term": "alzheimer disease",
+        "term": "nature medicine",
         "count": 2
       },
       {
-        "term": "nature medicine",
+        "term": "alzheimer disease",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,956.00",
-        "change_pct": 3.92,
+        "display": "50,924.00",
+        "change_pct": 4.23,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,591.30",
-        "change_pct": 3.56,
+        "display": "1,641.83",
+        "change_pct": 3.75,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 30",
-    "definition": "edit · refresh · view Word of the day for December 30 Macca's proper n (Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261230000000/en",
+    "word": "Word of the day for December 31",
+    "definition": "edit · refresh · view Word of the day for December 31 last-ditch adj (idiomatic) Done at or to the very end; final. Done in desperation as a last resort, to avoid bad consequences.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261231000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -139,46 +139,60 @@
       "kicker": "Depth Over Breadth",
       "articles": [
         {
-          "id": "314d40e97b4c",
-          "title": "8 charts that show just how broken the U.S. health insurance system really is",
-          "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
-          "source": "STAT – Research",
-          "section": "vertical-thinking",
-          "author": "Bob Herman and J. Emory Parker",
-          "published": "2026-12-30T09:30:00+00:00",
-          "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 18
-        },
-        {
-          "id": "bfec1f379936",
-          "title": "Consultant paediatrician who previously took laughing gas on shift is suspended after sexually harassing colleagues at Christmas parties",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101806.short?rss=1",
+          "id": "3982180177fb",
+          "title": "Maradona: court convicts six health professionals over former footballer’s death",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101827.short?rss=1",
           "source": "The BMJ",
           "section": "vertical-thinking",
-          "author": "Elisabeth Mahase",
-          "published": "2026-12-23T14:51:12+00:00",
-          "summary": "A consultant paediatrician has been suspended for a year after sexually harassing female colleagues during Christmas parties and work events.1Jonathan Chahal was a consultant at Alder Hey Children’s Hospital Trust in Liverpool from October 2015 to December 2023, at which point he was sacked.Chahal previously…",
+          "author": "Alessio Cozzolino",
+          "published": "2026-12-31T13:11:21+00:00",
+          "summary": "On 22 December 2026 a court in San Isidro, Argentina, convicted six health professionals over the death of the former footballer Diego Maradona.Judges found that the team failed to investigate signs of worsening health while Maradona was receiving care at home after neurosurgery.Three doctors received…",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 45
         },
         {
-          "id": "c3e10c69fa74",
-          "title": "Is AI about to repeat global health’s mistake: principles first, access never?",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101693.short?rss=1",
+          "id": "c1eead7e0e42",
+          "title": "AI: NIH director vows to refer allegations of research fraud",
+          "url": "http://www.bmj.com/content/395/bmj-2026-101825.short?rss=1",
           "source": "The BMJ",
           "section": "vertical-thinking",
-          "author": "Kent Buse",
-          "published": "2026-12-23T11:56:12+00:00",
-          "summary": "In November a mathematician at Anthropic, working with an unreleased AI model, announced a proof of the Riemann hypothesis.",
+          "author": "Brian Owens",
+          "published": "2026-12-31T13:10:52+00:00",
+          "summary": "Jay Bhattacharya, director of the US National Institutes of Health (NIH), says that allegations of research fraud, uncovered using AI, will be referred to authorities for action.Bhattacharya described the findings, uncovered by two scientists with AI tools, as an “avalanche” of new evidence about possible…",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 19
+          "words": 45
+        },
+        {
+          "id": "5c640b7ffae3",
+          "title": "3 trends to watch in trust in science",
+          "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+          "source": "STAT – Research",
+          "section": "vertical-thinking",
+          "author": "Nicholas Florko",
+          "published": "2026-12-31T09:30:00+00:00",
+          "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 20
+        },
+        {
+          "id": "0bfff830476a",
+          "title": "Zidesamtinib in Previously Treated ROS1 Fusion–Positive Non–Small-Cell Lung Cancer",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511031?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Alexander Drilon Byoung Chul Cho Jessica J. Lin Benjamin J. Solomon Chia-Chi Lin Adrianus Johannes de Langen Enriqueta Felip Joel W. Neal Stephen V. Liu Ross Andrew Soo Steven Kao Jürgen Wolf Geoffrey Liu Christina S. Baik Christophe Dooms Misako Nagasaka Anthonie J. van der Wekken D. Ross Camidge Tatsuya Yoshida Chien-Chung Lin Gee-Chen Chang Myung-Ju Ahn Jessica R. Bauman Shirish Gadgeel Antonio Calles Elvire Pons-Tostivint Daniel S.W. Tan Melissa Johnson Chiara Bennati Gianluca Spitaleri Saiama Waqar Sanjay Popat Hidetoshi Hayashi Daniel Haggstrom Maria de Miguel Luken Aurelie Swalduz Giulia Pasello Lorenza Landi Gilberto de Lima Lopes George Blumenschein Dong-Wan Kim Luis G. Paz-Ares Ryo Ariyasu Jonathan W. Riess Kiichiro Ninomiya Quincy Chu Dwight H. Owen Ji-Youn Han Julien Mazières Maria Rosario García Campelo Elaine Shum Santiago Viteri Manoj Samant Junwu Shen Viola W. Zhu Vivek A. Upadhyay and Benjamin Bessethe ARROS-1 Investigators*",
+          "published": "2026-12-30T10:00:01+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 25, Page 2525-2537, December 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
         },
         {
           "id": "b6c37a098b03",
@@ -221,20 +235,6 @@
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "words": 409
-        },
-        {
-          "id": "3474e3ee5499",
-          "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer",
-          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603?af=R&rss=currentIssue",
-          "source": "NEJM",
-          "section": "vertical-thinking",
-          "author": "Xiuning Le Lin Wu Gennaro Daniele Tsung-Ying Yang Shun Lu Herbert Loong Yuki Shinno Lin Li Silvia Novello Yong Fang Xiaorong Dong Gerrina Ruiter Jun Zhao Nicolas Girard Liyun Miao Seigo Katakura Kazumi Nishino Ingel Demedts Pasi A. Jänne Koichi Goto Hye Ryun Kim Boon Cher Goh Daniel S.W. Tan Rui Li Andreas Schlicker Vadim Bernard-Gauthier Paolo Grassi Tae Min Kim and Arsela Prelajthe SOHO-01 Investigators*",
-          "published": "2026-12-16T10:00:01+00:00",
-          "summary": "New England Journal of Medicine, Volume 395, Issue 24, Page 2424-2435, December 17, 2026.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 14
         },
         {
           "id": "c40f09ffaf53",
@@ -363,6 +363,34 @@
       "kicker": "The Theatre",
       "articles": [
         {
+          "id": "4528add52e15",
+          "title": "Rare uterine sarcoma diagnosed after specialized tissue testing",
+          "url": "https://www.news-medical.net/news/20261231/Rare-uterine-sarcoma-diagnosed-after-specialized-tissue-testing.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-31T05:58:41+00:00",
+          "summary": "A new case report was published in Volume 13 of Oncoscience on December 29, 2026, titled \"Rapidly enlarging post-menopausal uterine mass- undifferentiated uterine sarcoma: A case report.\"",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
+          "id": "a0075e5f908c",
+          "title": "Study links modifiable risks to abdominal wall hernias",
+          "url": "https://www.news-medical.net/news/20261231/Study-links-modifiable-risks-to-abdominal-wall-hernias.aspx",
+          "source": "News-Medical – Surgery",
+          "section": "surgery",
+          "author": "",
+          "published": "2026-12-31T05:42:10+00:00",
+          "summary": "Abdominal wall hernias are among the most common surgical conditions worldwide, with inguinal hernias accounting for the majority of repairs, followed by incisional, umbilical, and femoral hernias.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 27
+        },
+        {
           "id": "193c64a7b625",
           "title": "Bone-forming protein protects early joints yet fuels later OA sclerosis",
           "url": "https://www.news-medical.net/news/20261230/Bone-forming-protein-protects-early-joints-yet-fuels-later-OA-sclerosis.aspx",
@@ -375,34 +403,6 @@
           "license": "",
           "license_url": "",
           "words": 34
-        },
-        {
-          "id": "002e0600aaf9",
-          "title": "Decoupling myogenesis and angiogenesis improves drug-screening tissue platforms",
-          "url": "https://www.news-medical.net/news/20261229/Decoupling-myogenesis-and-angiogenesis-improves-drug-screening-tissue-platforms.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-29T05:19:33+00:00",
-          "summary": "Regenerative medicine has become an increasingly important field of modern healthcare.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 11
-        },
-        {
-          "id": "9f894bfa45e9",
-          "title": "Clinicians outline causes and treatments for male infertility",
-          "url": "https://www.news-medical.net/news/20261228/Clinicians-outline-causes-and-treatments-for-male-infertility.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-29T04:31:00+00:00",
-          "summary": "When couples struggle to become pregnant, infertility is often perceived as a female condition. However, about half of infertility cases involve a male factor.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 24
         },
         {
           "id": "86928b7dc8fb",
@@ -573,32 +573,32 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "c739d14fb574",
-          "title": "STAT+: 3 key issues to watch at the FDA in 2027",
-          "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+          "id": "7bf8f3cecc1a",
+          "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+          "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
-          "author": "Margaret Manto",
-          "published": "2026-12-30T09:30:00+00:00",
-          "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+          "author": "Naomi Martin — Boston Globe",
+          "published": "2026-12-31T09:30:00+00:00",
+          "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 28
         },
         {
-          "id": "21d667901b9e",
-          "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
-          "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+          "id": "17ac89bde933",
+          "title": "Opinion: The most-read First Opinions of 2026",
+          "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
           "source": "STAT",
           "section": "medical-trends",
           "author": "Torie Bosch",
-          "published": "2026-12-30T09:30:00+00:00",
-          "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+          "published": "2026-12-31T09:30:00+00:00",
+          "summary": "STAT’s most read First Opinion essay of 2026 was no surprise.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 25
+          "words": 11
         },
         {
           "id": "4e0628faa127",
@@ -727,27 +727,41 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "8b31d36d2646",
-          "title": "Black and Asian women in UK much less likely to have successful IVF, study finds",
-          "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+          "id": "4a69fc0f08e3",
+          "title": "My ME diagnosis pushed me to understand the science behind it. Too many still think it’s ‘all in your head’ | JJ Fox",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/me-diagnosis-science-women-dismissed-medical-profession",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Tobi Thomas Health and inequalities correspondent",
-          "published": "2026-12-30T23:44:12+00:00",
-          "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind.",
+          "author": "JJ Fox",
+          "published": "2026-12-31T13:00:52+00:00",
+          "summary": "People who have the illness, especially women, are routinely dismissed by the medical profession. That needs to stop Why does uncertainty about a woman’s biology so often become certainty about her psychology?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 42
+          "words": 32
+        },
+        {
+          "id": "1061733a6597",
+          "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
+          "section": "related-articles",
+          "author": "",
+          "published": "2026-12-31T10:50:55+00:00",
+          "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 23
         },
         {
           "id": "67e88d84fce7",
-          "title": "Dignity lost as blood cancer patients isolate for weeks with just a commode",
+          "title": "'Dehumanising' - Blood cancer patients isolate for weeks with just a commode",
           "url": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-30T22:31:33+00:00",
+          "published": "2026-12-31T06:08:22+00:00",
           "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
           "full_html": null,
           "license": "",
@@ -755,18 +769,18 @@
           "words": 15
         },
         {
-          "id": "d6e6190e7103",
-          "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
+          "id": "20490e05be29",
+          "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
+          "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+          "source": "The Conversation",
           "section": "related-articles",
-          "author": "",
-          "published": "2026-12-30T10:54:55+00:00",
-          "summary": "Lis McLean MS shares her alcohol dependency story in the hope others will see support is available.",
+          "author": "Darragh O'Sullivan, Assistant Professor of Exercise Psychology, University of Limerick",
+          "published": "2026-12-30T13:55:27+00:00",
+          "summary": "Strength training could be particularly beneficial for people with depression, and even short sessions with light weights may help.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 17
+          "words": 19
         },
         {
           "id": "dc568e2e3f01",
@@ -795,20 +809,6 @@
           "license": "",
           "license_url": "",
           "words": 28
-        },
-        {
-          "id": "70e48da1a5c1",
-          "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
-          "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
-          "source": "The Conversation",
-          "section": "related-articles",
-          "author": "Alan McPherson, Professor of History, Temple University",
-          "published": "2026-12-28T23:34:29+00:00",
-          "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of: ‘They will do as we say.’",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
         },
         {
           "id": "8e403875b50e",
@@ -1044,6 +1044,6 @@
     "Nature Podcast: 404 Client Error: Not Found for url: https://www.nature.com/nature/podcast/current",
     "The BMJ Podcast: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-bmj-podcast",
     "The Lancet Voice: 404 Client Error: Not Found for url: https://feeds.acast.com/public/shows/the-lancet-voice",
-    "Stooq indices: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv"
+    "Stooq indices: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/l/?s=%5Espx+%5Edji+%5Endq+%5Eukx+%5Edax+%5Enkx&f=sd2t2ohlcv&h&e=csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f00e18e8110>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
   ]
 }
