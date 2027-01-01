@@ -2,10 +2,10 @@
   "edition": {
     "name": "The Daily Differential",
     "tagline": "Think deep. Diagnose wide.",
-    "date": "2027-01-01",
-    "date_long": "Friday, 1 January 2027",
+    "date": "2027-01-02",
+    "date_long": "Saturday, 2 January 2027",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2027-01-01T20:41+05:30",
+    "generated_at": "2027-01-02T05:24+05:30",
     "is_sample": false
   },
   "dashboard": {
@@ -25,22 +25,14 @@
     "keywords": [
       {
         "term": "cancer",
-        "count": 7
+        "count": 9
       },
       {
         "term": "disease",
         "count": 7
       },
       {
-        "term": "help",
-        "count": 5
-      },
-      {
         "term": "patients",
-        "count": 4
-      },
-      {
-        "term": "nature",
         "count": 4
       },
       {
@@ -52,7 +44,15 @@
         "count": 4
       },
       {
+        "term": "treatment",
+        "count": 4
+      },
+      {
         "term": "rare",
+        "count": 4
+      },
+      {
+        "term": "human",
         "count": 4
       },
       {
@@ -68,7 +68,7 @@
         "count": 3
       },
       {
-        "term": "medicine published",
+        "term": "nature medicine",
         "count": 2
       }
     ],
@@ -104,24 +104,24 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,013.00",
-        "change_pct": -2.9,
+        "display": "47,364.00",
+        "change_pct": -4.0,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,612.58",
-        "change_pct": -0.96,
+        "display": "1,550.47",
+        "change_pct": -2.93,
         "source": "CoinGecko"
       }
     ]
   },
   "word_of_the_day": {
-    "term": "Polygenic risk score",
+    "term": "Liquid biopsy",
     "pos": "noun",
-    "domain": "Genomics",
-    "definition": "A single number that sums the small effects of many genetic variants to estimate a person's inherited susceptibility to a disease.",
+    "domain": "Oncology",
+    "definition": "A blood test that detects tumour-derived DNA or cells, enabling cancer screening and monitoring without surgical tissue sampling.",
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
@@ -195,18 +195,18 @@
           "words": 45
         },
         {
-          "id": "7bf8f3cecc1a",
-          "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
-          "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+          "id": "5c640b7ffae3",
+          "title": "3 trends to watch in trust in science",
+          "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Naomi Martin — Boston Globe",
+          "author": "Nicholas Florko",
           "published": "2026-12-31T09:30:00+00:00",
-          "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
+          "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 28
+          "words": 20
         },
         {
           "id": "0bfff830476a",
@@ -573,6 +573,20 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
+          "id": "7bf8f3cecc1a",
+          "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+          "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Naomi Martin — Boston Globe",
+          "published": "2026-12-31T09:30:00+00:00",
+          "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 28
+        },
+        {
           "id": "17ac89bde933",
           "title": "Opinion: The most-read First Opinions of 2026",
           "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
@@ -581,20 +595,6 @@
           "author": "Torie Bosch",
           "published": "2026-12-31T09:30:00+00:00",
           "summary": "STAT’s most read First Opinion essay of 2026 was no surprise.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 11
-        },
-        {
-          "id": "c0f9bdc01076",
-          "title": "STAT+: The top medical advances of 2026",
-          "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Matthew Herper",
-          "published": "2026-12-31T09:30:00+00:00",
-          "summary": "By any measure, 2026 was a banner year for medical innovation.",
           "full_html": null,
           "license": "",
           "license_url": "",
@@ -741,32 +741,32 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "79ed5fbfd52a",
-          "title": "‘Community is fundamental’: how to inspire young black people to give blood",
-          "url": "https://www.theguardian.com/society/2027/jan/01/how-to-inspire-young-black-people-give-blood",
-          "source": "The Guardian – Health",
+          "id": "2405720238f6",
+          "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+          "url": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – Health",
           "section": "related-articles",
-          "author": "Tobi Thomas Health and inequalities correspondent",
-          "published": "2027-01-01T15:00:22+00:00",
-          "summary": "Grassroots campaigns are trying to help the NHS remedy a chronic shortage of black donors Nnenna Ohaka was inspired to encourage more young black people to give blood by her passion for raising awareness on health disparities, especially regarding conditions that disproportionately affect black communities.",
+          "author": "",
+          "published": "2027-01-01T21:49:30+00:00",
+          "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 45
+          "words": 21
         },
         {
-          "id": "e5001ce3a918",
-          "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
-          "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+          "id": "bea80968eec1",
+          "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Amelia Hill",
-          "published": "2027-01-01T14:00:20+00:00",
-          "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair.",
+          "author": "Editorial",
+          "published": "2027-01-01T17:30:25+00:00",
+          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 12
+          "words": 16
         },
         {
           "id": "e8bcd02a083e",
@@ -781,20 +781,6 @@
           "license": "",
           "license_url": "",
           "words": 17
-        },
-        {
-          "id": "24972c06808b",
-          "title": "Lifelong smoking ban for under-18s starts in UK",
-          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – Health",
-          "section": "related-articles",
-          "author": "",
-          "published": "2027-01-01T00:03:29+00:00",
-          "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 25
         },
         {
           "id": "2128ad3113e1",
@@ -823,6 +809,20 @@
           "license": "",
           "license_url": "",
           "words": 19
+        },
+        {
+          "id": "dc568e2e3f01",
+          "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Scott Maucione",
+          "published": "2026-12-30T10:00:00+00:00",
+          "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 33
         },
         {
           "id": "8e403875b50e",
