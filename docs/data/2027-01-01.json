@@ -5,11 +5,11 @@
     "date": "2027-01-01",
     "date_long": "Friday, 1 January 2027",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2027-01-01T05:16+05:30",
+    "generated_at": "2027-01-01T20:41+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 47,
+    "total_articles": 48,
     "reading_minutes": 9,
     "source_count": 27,
     "full_text_count": 2,
@@ -19,33 +19,29 @@
       "surgery": 6,
       "gastroenterology": 8,
       "medical-trends": 8,
-      "lectures": 2,
+      "lectures": 3,
       "related-articles": 8
     },
     "keywords": [
       {
-        "term": "health",
-        "count": 10
-      },
-      {
         "term": "cancer",
-        "count": 8
+        "count": 7
       },
       {
         "term": "disease",
-        "count": 8
+        "count": 7
       },
       {
-        "term": "treatment",
-        "count": 6
+        "term": "help",
+        "count": 5
       },
       {
         "term": "patients",
-        "count": 5
+        "count": 4
       },
       {
-        "term": "rare",
-        "count": 5
+        "term": "nature",
+        "count": 4
       },
       {
         "term": "trial",
@@ -56,19 +52,23 @@
         "count": 4
       },
       {
-        "term": "online december",
-        "count": 3
+        "term": "rare",
+        "count": 4
       },
       {
         "term": "published online",
         "count": 3
       },
       {
-        "term": "medicine published",
-        "count": 2
+        "term": "online december",
+        "count": 3
       },
       {
-        "term": "nature medicine",
+        "term": "mental health",
+        "count": 3
+      },
+      {
+        "term": "medicine published",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "49,218.00",
-        "change_pct": -1.34,
+        "display": "49,013.00",
+        "change_pct": -2.9,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,594.33",
-        "change_pct": 0.32,
+        "display": "1,612.58",
+        "change_pct": -0.96,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for December 31",
-    "definition": "edit · refresh · view Word of the day for December 31 last-ditch adj (idiomatic) Done at or to the very end; final. Done in desperation as a last resort, to avoid bad consequences.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20261231000000/en",
+    "word": "Word of the day for January 1",
+    "definition": "edit · refresh · view Word of the day for January 1 a good beginning makes a good ending proverb Start off on a good basis to enjoy the benefits at the end.",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20270101000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -195,18 +195,18 @@
           "words": 45
         },
         {
-          "id": "5c640b7ffae3",
-          "title": "3 trends to watch in trust in science",
-          "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+          "id": "7bf8f3cecc1a",
+          "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+          "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
           "source": "STAT – Research",
           "section": "vertical-thinking",
-          "author": "Nicholas Florko",
+          "author": "Naomi Martin — Boston Globe",
           "published": "2026-12-31T09:30:00+00:00",
-          "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+          "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 20
+          "words": 28
         },
         {
           "id": "0bfff830476a",
@@ -286,6 +286,20 @@
       "kicker": "The Clinic",
       "articles": [
         {
+          "id": "ee544ee98e61",
+          "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+          "source": "ScienceDaily – Health & Medicine",
+          "section": "medicine",
+          "author": "",
+          "published": "2027-01-01T12:53:41+00:00",
+          "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 41
+        },
+        {
           "id": "afd61bf6be4e",
           "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
           "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
@@ -312,20 +326,6 @@
           "license": "",
           "license_url": "",
           "words": 33
-        },
-        {
-          "id": "96b73c2568f6",
-          "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-31T04:05:50+00:00",
-          "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 37
         },
         {
           "id": "8122341a9ad8",
@@ -573,20 +573,6 @@
       "kicker": "Frontiers & Phrases",
       "articles": [
         {
-          "id": "7bf8f3cecc1a",
-          "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
-          "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
-          "source": "STAT",
-          "section": "medical-trends",
-          "author": "Naomi Martin — Boston Globe",
-          "published": "2026-12-31T09:30:00+00:00",
-          "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 28
-        },
-        {
           "id": "17ac89bde933",
           "title": "Opinion: The most-read First Opinions of 2026",
           "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
@@ -599,6 +585,48 @@
           "license": "",
           "license_url": "",
           "words": 11
+        },
+        {
+          "id": "c0f9bdc01076",
+          "title": "STAT+: The top medical advances of 2026",
+          "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+          "source": "STAT",
+          "section": "medical-trends",
+          "author": "Matthew Herper",
+          "published": "2026-12-31T09:30:00+00:00",
+          "summary": "By any measure, 2026 was a banner year for medical innovation.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 11
+        },
+        {
+          "id": "c5b9dd97bf74",
+          "title": "Tau accumulation in temporal lobe epilepsy related to network changes and memory",
+          "url": "https://www.nature.com/articles/s41593-026-02527-2",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-29T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
+        },
+        {
+          "id": "7d782dbc3d14",
+          "title": "nnDetection: a self-configuring method for volumetric 3D object detection",
+          "url": "https://www.nature.com/articles/s41592-026-03370-w",
+          "source": "Nature – Medical Research",
+          "section": "medical-trends",
+          "author": "",
+          "published": "2026-12-28T00:00:00+00:00",
+          "summary": "",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 0
         },
         {
           "id": "4e0628faa127",
@@ -627,34 +655,6 @@
           "license": "",
           "license_url": "",
           "words": 41
-        },
-        {
-          "id": "23690c643184",
-          "title": "Prognostic value of mRNA measurable residual disease during and after high-risk neuroblastoma treatment: systematic review and meta-analysis",
-          "url": "https://www.nature.com/articles/s41598-026-82893-w",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-24T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
-        },
-        {
-          "id": "c4a1413b93ad",
-          "title": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis",
-          "url": "https://www.nature.com/articles/s41598-026-77939-y",
-          "source": "Nature – Medical Research",
-          "section": "medical-trends",
-          "author": "",
-          "published": "2026-12-24T00:00:00+00:00",
-          "summary": "",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 0
         },
         {
           "id": "a6ce6c799899",
@@ -692,32 +692,46 @@
       "kicker": "The Lecture Hall",
       "articles": [
         {
-          "id": "43b2f72bfa12",
-          "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-          "url": "http://go.ted.com/mayahiga",
+          "id": "6c4650bc68d4",
+          "title": "Sitting all day is killing you — here's what to do about it | Manoush Zomorodi (re-release)",
+          "url": "http://go.ted.com/manoushzomorodi26",
           "source": "TED Talks (health & science)",
           "section": "lectures",
           "author": "",
-          "published": "2026-12-23T05:00:00+00:00",
-          "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists.",
+          "published": "2027-01-01T07:06:00+00:00",
+          "summary": "You've heard that too much time online is bad for your mental health, but what is it doing to your body?",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 18
+          "words": 21
         },
         {
-          "id": "aed0fe5889be",
-          "title": "My $60 million science experiment | Mark Rober (re-release)",
-          "url": "http://go.ted.com/markrober",
+          "id": "e4c87bd13ec1",
+          "title": "Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)",
+          "url": "http://ted.com/podcasts",
           "source": "TED Talks (health & science)",
           "section": "lectures",
           "author": "",
-          "published": "2026-12-22T16:00:00+00:00",
-          "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers.",
+          "published": "2027-01-01T07:05:00+00:00",
+          "summary": "Stress is contagious — but so is calm.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 37
+          "words": 8
+        },
+        {
+          "id": "10bd1133e4df",
+          "title": "I taught rats to drive. They taught me to enjoy the ride | Kelly Lambert (re-release)",
+          "url": "http://go.ted.com/kellylambert",
+          "source": "TED Talks (health & science)",
+          "section": "lectures",
+          "author": "",
+          "published": "2027-01-01T07:04:00+00:00",
+          "summary": "What can happy rats teach us about human joy? Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something surprising about how effort and anticipation affect the brain.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 39
         }
       ]
     },
@@ -727,46 +741,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
-          "id": "fb015ffa61d5",
-          "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old",
+          "id": "79ed5fbfd52a",
+          "title": "‘Community is fundamental’: how to inspire young black people to give blood",
+          "url": "https://www.theguardian.com/society/2027/jan/01/how-to-inspire-young-black-people-give-blood",
           "source": "The Guardian – Health",
           "section": "related-articles",
-          "author": "Editorial",
-          "published": "2026-12-31T17:30:02+00:00",
-          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
+          "author": "Tobi Thomas Health and inequalities correspondent",
+          "published": "2027-01-01T15:00:22+00:00",
+          "summary": "Grassroots campaigns are trying to help the NHS remedy a chronic shortage of black donors Nnenna Ohaka was inspired to encourage more young black people to give blood by her passion for raising awareness on health disparities, especially regarding conditions that disproportionately affect black communities.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 16
+          "words": 45
         },
         {
-          "id": "1061733a6597",
-          "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-          "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+          "id": "e5001ce3a918",
+          "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
+          "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Amelia Hill",
+          "published": "2027-01-01T14:00:20+00:00",
+          "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 12
+        },
+        {
+          "id": "e8bcd02a083e",
+          "title": "Why your hangover might feel especially bad - and food swaps to try today",
+          "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-31T10:50:55+00:00",
-          "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+          "published": "2027-01-01T01:43:13+00:00",
+          "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 23
+          "words": 17
         },
         {
-          "id": "67e88d84fce7",
-          "title": "'Dehumanising' - Blood cancer patients isolate for weeks with just a commode",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
+          "id": "24972c06808b",
+          "title": "Lifelong smoking ban for under-18s starts in UK",
+          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2026-12-31T06:08:22+00:00",
-          "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
+          "published": "2027-01-01T00:03:29+00:00",
+          "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
           "full_html": null,
           "license": "",
           "license_url": "",
-          "words": 15
+          "words": 25
         },
         {
           "id": "2128ad3113e1",
@@ -795,20 +823,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "dc568e2e3f01",
-          "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Scott Maucione",
-          "published": "2026-12-30T10:00:00+00:00",
-          "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
         },
         {
           "id": "8e403875b50e",
