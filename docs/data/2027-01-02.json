@@ -5,18 +5,18 @@
     "date": "2027-01-02",
     "date_long": "Saturday, 2 January 2027",
     "timezone": "Asia/Kolkata",
-    "generated_at": "2027-01-02T05:24+05:30",
+    "generated_at": "2027-01-02T19:26+05:30",
     "is_sample": false
   },
   "dashboard": {
-    "total_articles": 48,
-    "reading_minutes": 9,
+    "total_articles": 45,
+    "reading_minutes": 8,
     "source_count": 27,
     "full_text_count": 2,
     "per_section": {
       "vertical-thinking": 10,
-      "medicine": 5,
-      "surgery": 6,
+      "medicine": 4,
+      "surgery": 4,
       "gastroenterology": 8,
       "medical-trends": 8,
       "lectures": 3,
@@ -32,7 +32,15 @@
         "count": 7
       },
       {
+        "term": "help",
+        "count": 5
+      },
+      {
         "term": "patients",
+        "count": 4
+      },
+      {
+        "term": "medicine",
         "count": 4
       },
       {
@@ -48,19 +56,11 @@
         "count": 4
       },
       {
-        "term": "rare",
-        "count": 4
-      },
-      {
-        "term": "human",
-        "count": 4
-      },
-      {
-        "term": "published online",
+        "term": "online december",
         "count": 3
       },
       {
-        "term": "online december",
+        "term": "published online",
         "count": 3
       },
       {
@@ -68,7 +68,7 @@
         "count": 3
       },
       {
-        "term": "nature medicine",
+        "term": "volume issue",
         "count": 2
       }
     ],
@@ -104,15 +104,15 @@
       {
         "label": "Bitcoin (USD)",
         "group": "Crypto",
-        "display": "47,364.00",
-        "change_pct": -4.0,
+        "display": "46,832.00",
+        "change_pct": -5.38,
         "source": "CoinGecko"
       },
       {
         "label": "Ethereum (USD)",
         "group": "Crypto",
-        "display": "1,550.47",
-        "change_pct": -2.93,
+        "display": "1,523.18",
+        "change_pct": -6.01,
         "source": "CoinGecko"
       }
     ]
@@ -125,9 +125,9 @@
     "source": "The Daily Differential glossary"
   },
   "dictionary_word": {
-    "word": "Word of the day for January 1",
-    "definition": "edit · refresh · view Word of the day for January 1 a good beginning makes a good ending proverb Start off on a good basis to enjoy the benefits at the end.",
-    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20270101000000/en",
+    "word": "Word of the day for January 2",
+    "definition": "edit · refresh · view Word of the day for January 2 moon proper n (singular only) The Earth's only natural satellite, which completes an orbit in one lunar month and can generally be seen at night by the light…",
+    "url": "https://en.wiktionary.org/wiki/Special:FeedItem/wotd/20270102000000/en",
     "source": "Wiktionary",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -179,20 +179,6 @@
           "license": "",
           "license_url": "",
           "words": 32
-        },
-        {
-          "id": "3982180177fb",
-          "title": "Maradona: court convicts six health professionals over former footballer’s death",
-          "url": "http://www.bmj.com/content/395/bmj-2026-101827.short?rss=1",
-          "source": "The BMJ",
-          "section": "vertical-thinking",
-          "author": "Alessio Cozzolino",
-          "published": "2026-12-31T13:11:21+00:00",
-          "summary": "On 22 December 2026 a court in San Isidro, Argentina, convicted six health professionals over the death of the former footballer Diego Maradona.Judges found that the team failed to investigate signs of worsening health while Maradona was receiving care at home after neurosurgery.Three doctors received…",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 45
         },
         {
           "id": "5c640b7ffae3",
@@ -277,6 +263,20 @@
           "license": "",
           "license_url": "",
           "words": 45
+        },
+        {
+          "id": "325289f203ae",
+          "title": "Community and EMS Interventions to Improve Survival in Cardiac Arrest",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612757?af=R&rss=currentIssue",
+          "source": "NEJM",
+          "section": "vertical-thinking",
+          "author": "Carolina Malta Hansen Konstantin A. Krychtiuk Monique A. Starks Hussein R. Al-Khalidi Daniel B. Mark Lisa Monk Lisa Kaltenbach James G. Jollis Sana M. Al-Khatib Hayden B. Bosworth Kimberly Ward Sarah Smith Tyler Cope Steve Vandeventer Jyotsna Garg Audrey L. Blewer Edward Sharpe Thomas D. Rea R. Darrell Nelson Bryan McNally and Christopher B. Grangerthe RACE-CARS Trial Investigators*",
+          "published": "2026-11-08T10:15:01+00:00",
+          "summary": "New England Journal of Medicine, Volume 395, Issue 25, Page 2514-2524, December 2026.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 13
         }
       ]
     },
@@ -312,20 +312,6 @@
           "license": "",
           "license_url": "",
           "words": 37
-        },
-        {
-          "id": "17b1e1f185cd",
-          "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
-          "source": "ScienceDaily – Health & Medicine",
-          "section": "medicine",
-          "author": "",
-          "published": "2026-12-31T10:27:35+00:00",
-          "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
         },
         {
           "id": "8122341a9ad8",
@@ -375,34 +361,6 @@
           "license": "",
           "license_url": "",
           "words": 30
-        },
-        {
-          "id": "4528add52e15",
-          "title": "Rare uterine sarcoma diagnosed after specialized tissue testing",
-          "url": "https://www.news-medical.net/news/20261231/Rare-uterine-sarcoma-diagnosed-after-specialized-tissue-testing.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-31T05:58:41+00:00",
-          "summary": "A new case report was published in Volume 13 of Oncoscience on December 29, 2026, titled \"Rapidly enlarging post-menopausal uterine mass- undifferentiated uterine sarcoma: A case report.\"",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
-        },
-        {
-          "id": "a0075e5f908c",
-          "title": "Study links modifiable risks to abdominal wall hernias",
-          "url": "https://www.news-medical.net/news/20261231/Study-links-modifiable-risks-to-abdominal-wall-hernias.aspx",
-          "source": "News-Medical – Surgery",
-          "section": "surgery",
-          "author": "",
-          "published": "2026-12-31T05:42:10+00:00",
-          "summary": "Abdominal wall hernias are among the most common surgical conditions worldwide, with inguinal hernias accounting for the majority of repairs, followed by incisional, umbilical, and femoral hernias.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 27
         },
         {
           "id": "86928b7dc8fb",
@@ -741,32 +699,60 @@
       "kicker": "Further Reading",
       "articles": [
         {
+          "id": "2d3a89d7276c",
+          "title": "Meet Nova, the AI guard dog designed to keep vulnerable people safe",
+          "url": "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
+          "source": "The Guardian – Health",
+          "section": "related-articles",
+          "author": "Rachel Hall",
+          "published": "2027-01-02T13:00:50+00:00",
+          "summary": "Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive decline Nova is an adorable puppy – and like all good dogs, keeps guard for her owner.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 34
+        },
+        {
+          "id": "d04034d5c32b",
+          "title": "FDA approves a record 61 novel drugs in 2026, from cancer to weight loss",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6095446/fda-approves-a-record-61-novel-drugs-in-2026-from-cancer-to-weight-loss",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Sydney Lupkin",
+          "published": "2027-01-02T12:40:28+00:00",
+          "summary": "The Food and Drug Administration approved more novel drugs in 2026 than any other year: 61. These are new molecular entities that span cancer treatments, weight loss drugs and rare diseases.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 31
+        },
+        {
+          "id": "133c02f1bc3e",
+          "title": "What to do if you're having trouble getting your estrogen patch",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+          "source": "NPR – Health",
+          "section": "related-articles",
+          "author": "Shannon Firth",
+          "published": "2027-01-02T10:00:00+00:00",
+          "summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+          "full_html": null,
+          "license": "",
+          "license_url": "",
+          "words": 15
+        },
+        {
           "id": "2405720238f6",
           "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
           "url": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News – Health",
           "section": "related-articles",
           "author": "",
-          "published": "2027-01-01T21:49:30+00:00",
+          "published": "2027-01-02T07:42:58+00:00",
           "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
           "full_html": null,
           "license": "",
           "license_url": "",
           "words": 21
-        },
-        {
-          "id": "bea80968eec1",
-          "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
-          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
-          "source": "The Guardian – Health",
-          "section": "related-articles",
-          "author": "Editorial",
-          "published": "2027-01-01T17:30:25+00:00",
-          "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 16
         },
         {
           "id": "e8bcd02a083e",
@@ -783,20 +769,6 @@
           "words": 17
         },
         {
-          "id": "2128ad3113e1",
-          "title": "With few federal or state rules on kratom, counties make their own",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Michael Livingston",
-          "published": "2026-12-30T22:16:49+00:00",
-          "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 39
-        },
-        {
           "id": "20490e05be29",
           "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
           "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
@@ -809,20 +781,6 @@
           "license": "",
           "license_url": "",
           "words": 19
-        },
-        {
-          "id": "dc568e2e3f01",
-          "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
-          "source": "NPR – Health",
-          "section": "related-articles",
-          "author": "Scott Maucione",
-          "published": "2026-12-30T10:00:00+00:00",
-          "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
-          "full_html": null,
-          "license": "",
-          "license_url": "",
-          "words": 33
         },
         {
           "id": "8e403875b50e",
